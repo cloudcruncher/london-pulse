@@ -1,0 +1,16 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-11-29,rating_changed,687114,Phoenix Sports Club,Pub/bar/nightclub,Bexley,DA7 6JT,5,4,0.171006,51.45795
+2026-11-29,rating_changed,1979526,Jus Dutchie's Catering,Mobile caterer,Croydon,CR0,AwaitingInspection,4,,
+2026-11-29,rating_changed,1960009,Pinto,Mobile caterer,Croydon,SE25,AwaitingInspection,4,,
+2026-11-29,rating_changed,469856,Chicken Express,Takeaway/sandwich shop,Hackney,N1 5LG,4,1,-0.0803768,51.5330549
+2026-11-29,rating_changed,469700,The Barrel Boulangerie,Restaurant/Cafe/Canteen,Hackney,N1 6SH,3,4,-0.0799747,51.5313037
+2026-11-29,rating_changed,1998805,Haru,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT3 4EZ,AwaitingInspection,2,-0.2559122,51.4019139
+2026-11-29,rating_changed,1997981,SPICE HUT,Takeaway/sandwich shop,Lewisham,SE6 4BD,AwaitingInspection,3,-0.0195386,51.4448034
+2026-11-29,rating_changed,1988099,AZ HALAL MEAT & GROCERY,Retailers - other,Merton,SW19 8DZ,AwaitingInspection,4,-0.1972142,51.4400073
+2026-11-29,rating_changed,1990431,Pravalia De La Ferma,Retailers - other,Newham,E15 3ET,AwaitingInspection,4,0.012565,51.533636
+2026-11-29,rating_changed,1987667,Sufi Grill And Pizza,Takeaway/sandwich shop,Newham,E13 9HH,AwaitingInspection,1,0.024712,51.529542
+2026-11-29,rating_changed,1961962,Dixy Fried Chicken,Takeaway/sandwich shop,Waltham Forest,E17 8DH,1,4,-0.0298776,51.5775764
+2026-11-29,rating_changed,1091799,Koz Restaurant,Restaurant/Cafe/Canteen,Waltham Forest,E10 7DN,1,4,-0.0134833,51.5745573
+2026-11-29,rating_changed,1683361,Papa John's,Takeaway/sandwich shop,Waltham Forest,E10 6AW,3,1,-0.009302,51.5771123
+2026-11-29,rating_changed,2001630,Pradas Mediterranean Restaurant,Restaurant/Cafe/Canteen,Waltham Forest,E17 4AT,AwaitingInspection,3,-0.0060864,51.5915713
+2026-11-29,rating_changed,766875,Zoilo,Restaurant/Cafe/Canteen,Westminster,W1U 3EF,5,1,-0.152076,51.5160772
