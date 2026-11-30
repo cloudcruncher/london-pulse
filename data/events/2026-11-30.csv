@@ -1,0 +1,13 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-11-30,rating_changed,1560270,Chilli Cha Cha,Takeaway/sandwich shop,Kingston-Upon-Thames,KT1 2HT,5,3,-0.304132,51.4011649
+2026-11-30,rating_changed,1389526,Fika,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT2 5JH,5,3,-0.28923,51.4198597
+2026-11-30,rating_changed,1385523,Flame And Frappe,Takeaway/sandwich shop,Kingston-Upon-Thames,KT6 7AA,5,4,-0.2951009,51.3853595
+2026-11-30,rating_changed,2006232,Gogi Box,Manufacturers/packers,Kingston-Upon-Thames,KT3 3ST,AwaitingInspection,2,-0.2709902,51.4020115
+2026-11-30,rating_changed,2008324,Prithi,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT6 7AB,AwaitingInspection,3,-0.2936155,51.384861
+2026-11-30,rating_changed,1955495,The Olive Tree,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT6 5BZ,AwaitingInspection,3,-0.3037048,51.3761499
+2026-11-30,rating_changed,1600391,Forest Cafe & Bistro,Restaurant/Cafe/Canteen,Lewisham,SE23 2JF,3,4,-0.0438267,51.435454
+2026-11-30,rating_changed,1599840,Lazy Chef,Restaurant/Cafe/Canteen,Lewisham,SE23 3HA,5,3,-0.0535379,51.4395276
+2026-11-30,rating_changed,1599694,Three Kings Food & Wine Ltd,Retailers - other,Lewisham,SE23 3HT,4,2,-0.0549362,51.4360796
+2026-11-30,rating_changed,1931491,Badboyz Diner Limited,Takeaway/sandwich shop,Newham,E13 9BA,AwaitingInspection,4,0.0348443,51.5343944
+2026-11-30,rating_changed,2001232,Urban Eats Continental Food,Mobile caterer,Newham,"",AwaitingInspection,4,-0.001962443374028,51.5418534586361
+2026-11-30,rating_changed,1574458,Heathfield Convenience Store,Retailers - other,Richmond-Upon-Thames,TW4 5NR,3,4,-0.3786925,51.4506447
