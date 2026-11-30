@@ -1,4 +1,31 @@
 event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-11-30,new,2020236,Big Bites London,Restaurant/Cafe/Canteen,Havering,RM11 1SU,,AwaitingInspection,,
+2026-11-30,new,2020239,Burger HQ,Restaurant/Cafe/Canteen,Havering,RM13 9TR,,AwaitingInspection,,
+2026-11-30,new,2020241,Cakes & Bakes Franchise,Retailers - other,Havering,RM3 8SB,,AwaitingInspection,,
+2026-11-30,new,2020233,Chimneys and the Pie,Restaurant/Cafe/Canteen,Havering,RM13,,AwaitingInspection,,
+2026-11-30,new,2020230,Goose Romford,Pub/bar/nightclub,Havering,RM1 1PL,,AwaitingInspection,,
+2026-11-30,new,2020234,Jona Bakeshop,Restaurant/Cafe/Canteen,Havering,RM13,,AwaitingInspection,,
+2026-11-30,new,2020238,Lost Angles,Takeaway/sandwich shop,Havering,RM4 1QH,,AwaitingInspection,,
+2026-11-30,new,2020235,Mini Bloom Box,Retailers - other,Havering,RM7,,AwaitingInspection,,
+2026-11-30,new,2020240,New Kenya Halal Butchers,Retailers - other,Havering,RM1 2JH,,AwaitingInspection,,
+2026-11-30,new,2020232,Nisa Corner,Retailers - other,Havering,RM2 5HA,,AwaitingInspection,,
+2026-11-30,new,2020244,Padel4everyone,Retailers - other,Havering,RM3 9LB,,AwaitingInspection,,
+2026-11-30,new,2020245,Paradise Drinks,Retailers - other,Havering,RM12 5AB,,AwaitingInspection,,
+2026-11-30,new,2020231,RM1 Store,Retailers - other,Havering,RM1 1ED,,AwaitingInspection,,
+2026-11-30,new,2020242,Roneo Cafe,Restaurant/Cafe/Canteen,Havering,RM12 4TN,,AwaitingInspection,,
+2026-11-30,new,2020237,Singh & Spice,Takeaway/sandwich shop,Havering,RM7 8JB,,AwaitingInspection,,
+2026-11-30,new,2020243,Smiths Fish & Chicken,Restaurant/Cafe/Canteen,Havering,RM5 3PH,,AwaitingInspection,,
+2026-11-30,new,2020210,Beans and Bowls,Restaurant/Cafe/Canteen,Hillingdon,HA5 1QZ,,AwaitingInspection,,
+2026-11-30,rating_changed,926274,OIE Truly Thai,Takeaway/sandwich shop,City of London Corporation,EC3M 6BL,3,5,,
+2026-11-30,rating_changed,1756312,Social Pantry,Other catering premises,City of London Corporation,EC4N 8BH,4,5,,
+2026-11-30,rating_changed,1986014,Chef Jomon's Veedu,Restaurant/Cafe/Canteen,Havering,RM11 3XT,AwaitingInspection,5,,
+2026-11-30,rating_changed,2000503,Fly Chicken Ltd,Mobile caterer,Havering,RM1,AwaitingInspection,5,,
+2026-11-30,rating_changed,2009996,Lime Academy Ravensbourne,School/college/university,Havering,RM3 8HN,AwaitingInspection,5,,
+2026-11-30,rating_changed,1918571,Merlin Butcher and Grocery,Retailers - other,Havering,RM11 1UR,3,5,,
+2026-11-30,rating_changed,2000502,Save Room,Restaurant/Cafe/Canteen,Havering,RM14 3BT,AwaitingInspection,5,,
+2026-11-30,rating_changed,1763117,Shish Meze,Restaurant/Cafe/Canteen,Havering,RM11 3HS,4,5,,
+2026-11-30,rating_changed,2000494,Sugarbird Bakery,Retailers - other,Havering,RM14 1XN,AwaitingInspection,5,,
+2026-11-30,rating_changed,2000513,The Hornchurch Care Home,Caring Premises,Havering,RM12,AwaitingInspection,5,,
 2026-11-30,rating_changed,1560270,Chilli Cha Cha,Takeaway/sandwich shop,Kingston-Upon-Thames,KT1 2HT,5,3,-0.304132,51.4011649
 2026-11-30,rating_changed,1389526,Fika,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT2 5JH,5,3,-0.28923,51.4198597
 2026-11-30,rating_changed,1385523,Flame And Frappe,Takeaway/sandwich shop,Kingston-Upon-Thames,KT6 7AA,5,4,-0.2951009,51.3853595
@@ -11,3 +38,13 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-11-30,rating_changed,1931491,Badboyz Diner Limited,Takeaway/sandwich shop,Newham,E13 9BA,AwaitingInspection,4,0.0348443,51.5343944
 2026-11-30,rating_changed,2001232,Urban Eats Continental Food,Mobile caterer,Newham,"",AwaitingInspection,4,-0.001962443374028,51.5418534586361
 2026-11-30,rating_changed,1574458,Heathfield Convenience Store,Retailers - other,Richmond-Upon-Thames,TW4 5NR,3,4,-0.3786925,51.4506447
+2026-11-30,rating_changed,913728,The Italian Gelatto Co.,Restaurant/Cafe/Canteen,Tower Hamlets,E1 1HH,AwaitingPublication,4,,
+2026-11-30,rating_changed,1314595,Kotta Sushi,Takeaway/sandwich shop,Westminster,NW8 9EB,5,AwaitingPublication,-0.1811815,51.532575
+2026-11-30,removed,1896120,Cakes & Bakes,Retailers - other,Havering,RM5 3AH,5,,0.1704542,51.5860593
+2026-11-30,removed,1944004,Doctor Han,Retailers - other,Havering,RM1 3EE,Exempt,,0.1856868,51.5794371
+2026-11-30,removed,854626,Elm Park Food & Wine,Retailers - other,Havering,RM12 5AB,4,,0.199107,51.548956
+2026-11-30,removed,1876430,Mio Yatai,Restaurant/Cafe/Canteen,Havering,RM11 1SU,1,,0.220269,51.567659
+2026-11-30,removed,722042,Smokin Griddle,Restaurant/Cafe/Canteen,Havering,RM2 5XJ,3,,0.206448,51.578135
+2026-11-30,removed,1751494,Sweet Basil,Takeaway/sandwich shop,Havering,RM1 1PS,3,,0.184301,51.573801
+2026-11-30,removed,373887,The Goose,Pub/bar/nightclub,Havering,RM1 1PL,5,,0.184046,51.574508
+2026-11-30,removed,1782440,Feza's Eastcote Bakery,Restaurant/Cafe/Canteen,Hillingdon,HA5 1QZ,5,,-0.3977011,51.5771316
