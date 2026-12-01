@@ -1,0 +1,30 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-01,rating_changed,1615843,Pera,Restaurant/Cafe/Canteen,Bromley,BR3 1AG,5,3,-0.0270212,51.4074023
+2026-12-01,rating_changed,1224791,Xentro Kitchen,Takeaway/sandwich shop,Bromley,BR3 1EB,5,3,-0.0265576,51.4078172
+2026-12-01,rating_changed,1545432,Blank Street Coffee,Restaurant/Cafe/Canteen,City of London Corporation,EC4M 7LF,5,4,-0.104815,51.513892
+2026-12-01,rating_changed,294131,Caffe Nero,Restaurant/Cafe/Canteen,City of London Corporation,EC1A 7AE,5,4,-0.1011958,51.516119
+2026-12-01,rating_changed,1032664,Devi Superstore,Retailers - other,Ealing,UB6 0HY,2,4,-0.33677,51.556032
+2026-12-01,rating_changed,896562,Grand Cafe UK,Restaurant/Cafe/Canteen,Enfield,N13 6BG,3,2,-0.109194,51.612017
+2026-12-01,rating_changed,1998950,Swedish Doner2,Mobile caterer,Enfield,N9 0AL,AwaitingInspection,1,-0.0595415,51.6224791
+2026-12-01,rating_changed,470217,Best American Pizza,Takeaway/sandwich shop,Hackney,N1 6EY,5,2,-0.0835237,51.5271353
+2026-12-01,rating_changed,277326,Aumkar,Retailers - other,Harrow,HA1 2AA,5,4,-0.334325,51.580699
+2026-12-01,rating_changed,1246861,De Quilox Lounge,Restaurant/Cafe/Canteen,Havering,RM1 2JA,5,4,0.184531,51.574076
+2026-12-01,rating_changed,373704,Pettits Lane Convenience Store,Retailers - other,Havering,RM1 4NU,3,4,0.180867,51.593101
+2026-12-01,rating_changed,1024893,Romford Snooker Club,Restaurant/Cafe/Canteen,Havering,RM1 1RS,5,1,0.181678,51.576287
+2026-12-01,rating_changed,1689417,Paji da Dhaba,Mobile caterer,Hillingdon,UB10,4,1,,
+2026-12-01,rating_changed,1627163,Shahi Grill & Shake,Takeaway/sandwich shop,Hounslow,TW3 1RH,4,3,-0.3551114,51.4703323
+2026-12-01,rating_changed,1348955,Il Guscio Highbury,Restaurant/Cafe/Canteen,Islington,N5 2LL,5,3,-0.0983158,51.5585985
+2026-12-01,rating_changed,2006415,Laksa Ramen,Takeaway/sandwich shop,Islington,N7 8HG,AwaitingInspection,1,-0.1112882,51.5515603
+2026-12-01,rating_changed,1984767,The Golden Grill,Takeaway/sandwich shop,Merton,SW16 6PB,AwaitingInspection,3,-0.1490541,51.4180986
+2026-12-01,rating_changed,849289,Damla Supermarket,Retailers - other,Newham,E13 8EQ,1,3,0.017774,51.520354
+2026-12-01,rating_changed,1867329,Green Gate Kebabish Limited,Takeaway/sandwich shop,Newham,E13 9EZ,2,1,0.031002,51.527365
+2026-12-01,rating_changed,1286596,Paradise Biryani Pointe,Restaurant/Cafe/Canteen,Newham,E12 6SL,3,1,0.049921,51.542539
+2026-12-01,rating_changed,1985906,Tropical House Events,Restaurant/Cafe/Canteen,Redbridge,IG8,AwaitingInspection,4,,
+2026-12-01,rating_changed,570998,Southdown Nursing Home,Caring Premises,Sutton,SM2 6JA,5,3,-0.203307,51.347785
+2026-12-01,rating_changed,1132041,The Ottoman Doner,Restaurant/Cafe/Canteen,Tower Hamlets,E1 2LX,3,2,-0.0618555,51.5138924
+2026-12-01,rating_changed,514367,Beaumont News,Retailers - other,Waltham Forest,E10 5BJ,4,1,-0.0129684,51.5711404
+2026-12-01,rating_changed,514943,Ezgi Supermarket,Retailers - other,Waltham Forest,E10 7DT,4,1,-0.0178605,51.5724642
+2026-12-01,rating_changed,1154093,Favorite N Tasty,Takeaway/sandwich shop,Waltham Forest,E17 5JN,0,1,-0.029976,51.5889983
+2026-12-01,rating_changed,1707354,Forest Kebab,Takeaway/sandwich shop,Waltham Forest,E17 6HD,1,3,-0.0307691,51.5890206
+2026-12-01,rating_changed,1927648,KG Burgers,Other catering premises,Wandsworth,SW18 1SH,AwaitingInspection,4,-0.1917065,51.4593408
+2026-12-01,rating_changed,1991799,THAI HOUSE,Takeaway/sandwich shop,Westminster,SW1W 9SJ,AwaitingInspection,4,,
