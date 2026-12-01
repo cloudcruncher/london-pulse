@@ -6,7 +6,11 @@ const fmt = n => Number(n).toLocaleString('en-GB');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const api = {};
-const getApi = name => (api[name] ??= fetch(`api/v1/${name}.json`).then(r => { if (!r.ok) throw new Error(name); return r.json(); }));
+const fetchJson = name => fetch(`api/v1/${name}.json`).then(r => { if (!r.ok) throw new Error(name); return r.json(); });
+// Retry once (a Pages deploy can briefly miss a file) and never cache a failure, so a blip does not break a tab for the session.
+const getApi = name => (api[name] ??= fetchJson(name)
+  .catch(() => new Promise(ok => setTimeout(ok, 1500)).then(() => fetchJson(name)))
+  .catch(e => { delete api[name]; throw e; }));
 // Pooled London share rated 5: all rated eating and drinking premises counted together (not a mean of borough percentages).
 const pooledFive = sum => { const t = sum.rating_distribution.filter(x => /^[0-5]$/.test(x.rating)), all = t.reduce((a, x) => a + x.n, 0); return all ? (t.find(x => x.rating === '5')?.n || 0) / all * 100 : null; };
 const dateLong = iso => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
