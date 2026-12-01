@@ -34,10 +34,43 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-01,rating_changed,514943,Ezgi Supermarket,Retailers - other,Waltham Forest,E10 7DT,4,1,-0.0178605,51.5724642
 2026-12-01,rating_changed,1154093,Favorite N Tasty,Takeaway/sandwich shop,Waltham Forest,E17 5JN,0,1,-0.029976,51.5889983
 2026-12-01,rating_changed,1707354,Forest Kebab,Takeaway/sandwich shop,Waltham Forest,E17 6HD,1,3,-0.0307691,51.5890206
+2026-12-01,rating_changed,1964425,Admiral,Retailers - other,Wandsworth,SW17 9NA,Exempt,AwaitingInspection,-0.167297,51.4272971
+2026-12-01,rating_changed,1931835,Champagnes & Chateaux Ltd,Manufacturers/packers,Wandsworth,SW11 3TN,Exempt,AwaitingInspection,-0.1814658,51.4668072
+2026-12-01,rating_changed,1958392,City St George's Students' Union,Retailers - other,Wandsworth,SW17 0RE,Exempt,AwaitingInspection,-0.1757211,51.426718
+2026-12-01,rating_changed,1788209,Code.194 Coffee Roasters,Manufacturers/packers,Wandsworth,SW11 3RD,Exempt,AwaitingInspection,-0.1784182,51.4674065
+2026-12-01,rating_changed,1895844,"ELMO Feed, Unit 3375",Distributors/Transporters,Wandsworth,SW18 5EB,Exempt,AwaitingInspection,-0.1989484,51.4484849
+2026-12-01,rating_changed,1662150,Entremettier Ltd,Distributors/Transporters,Wandsworth,SW8 5EN,Exempt,AwaitingInspection,-0.1356554,51.4781138
+2026-12-01,rating_changed,1904162,Fone and Vape Southfields LTD,Distributors/Transporters,Wandsworth,SW18 5RJ,Exempt,AwaitingInspection,-0.2060327,51.4450273
+2026-12-01,rating_changed,1905589,GOMO,Distributors/Transporters,Wandsworth,SW18 4DZ,Exempt,AwaitingInspection,,
+2026-12-01,rating_changed,1885835,Hangov,Distributors/Transporters,Wandsworth,SW18,Exempt,AwaitingInspection,,
 2026-12-01,rating_changed,1927648,KG Burgers,Other catering premises,Wandsworth,SW18 1SH,AwaitingInspection,4,-0.1917065,51.4593408
+2026-12-01,rating_changed,1616430,Majestic Wine,Retailers - other,Wandsworth,SW11 8NP,Exempt,AwaitingInspection,-0.1482068,51.4789214
+2026-12-01,rating_changed,1572322,Mencap Homes Foundation,Caring Premises,Wandsworth,SW19 6HN,Exempt,4,-0.2167316,51.4426365
+2026-12-01,rating_changed,1782308,Nespresso Kiosk,Retailers - other,Wandsworth,SW11 8BJ,Exempt,AwaitingInspection,,
+2026-12-01,rating_changed,1571334,Nu Moi,Restaurant/Cafe/Canteen,Wandsworth,SW18,Exempt,AwaitingInspection,,
+2026-12-01,rating_changed,1931850,Nua Skin Studio,Other catering premises,Wandsworth,SW18 1TQ,Exempt,AwaitingInspection,-0.1893758,51.4595956
+2026-12-01,rating_changed,1588890,Oliver Bonas (Shop And Premises Grou,Retailers - other,Wandsworth,SW11 1NG,Exempt,5,-0.1663292,51.4600968
+2026-12-01,rating_changed,1788207,Peppa Pig Battersea,Distributors/Transporters,Wandsworth,SW11 8BU,Exempt,AwaitingInspection,-0.1453653,51.4813846
+2026-12-01,rating_changed,1862801,Robert Dyas,Retailers - other,Wandsworth,SW18 4TQ,Exempt,AwaitingInspection,-0.194057,51.4568936
+2026-12-01,rating_changed,1782323,SipUp - Battersea,Retailers - other,Wandsworth,SW11 3SJ,Exempt,AwaitingInspection,-0.1828002,51.4651103
+2026-12-01,rating_changed,1694002,South London Drinks And Snacks Supermarket,Retailers - other,Wandsworth,SW11 3SJ,Exempt,AwaitingInspection,-0.1828002,51.4651103
+2026-12-01,rating_changed,1693440,Spy Wines & Spirits,Retailers - other,Wandsworth,SW11 5RN,Exempt,5,-0.152079001069069,51.4663925170898
+2026-12-01,rating_changed,1684044,St Georges University Food Donations,Restaurant/Cafe/Canteen,Wandsworth,SW17 0BD,Exempt,AwaitingInspection,-0.1769803,51.4366477
+2026-12-01,rating_changed,1662155,The London Herb Company,Distributors/Transporters,Wandsworth,SW8 5JJ,Exempt,AwaitingInspection,-0.1353593,51.477189
 2026-12-01,rating_changed,1991799,THAI HOUSE,Takeaway/sandwich shop,Westminster,SW1W 9SJ,AwaitingInspection,4,,
+2026-12-01,removed,1573999,Eclectic Wines,Other catering premises,Wandsworth,SW15 5FB,Exempt,,-0.2409755,51.452454
+2026-12-01,removed,1927615,Georgie & Toms,Retailers - other,Wandsworth,SW8 5EL,Exempt,,-0.1325742,51.479311
+2026-12-01,removed,1927557,Islamic Culture & Education Centre,Retailers - other,Wandsworth,SW11 2PF,Exempt,,-0.1701881,51.4676389
 2026-12-01,removed,1885844,Koha Matcha,Other catering premises,Wandsworth,SW18,AwaitingInspection,,,
+2026-12-01,removed,1927549,Majestic Wine Warehouse,Retailers - other,Wandsworth,SW15 2RD,Exempt,,-0.2075138,51.4578242
 2026-12-01,removed,1768194,Matcha Plus Limited,Restaurant/Cafe/Canteen,Wandsworth,SW8 5EL,5,,-0.1325742,51.479311
+2026-12-01,removed,1927611,OCA COMMUNITY KITCHEN,Retailers - other,Wandsworth,SW18 4TF,Exempt,,-0.193478,51.454295
+2026-12-01,removed,1758662,OVUM,Distributors/Transporters,Wandsworth,SW18 1LJ,Exempt,,-0.2077674,51.4544145
+2026-12-01,removed,1927610,Olive Branch Aid,Distributors/Transporters,Wandsworth,SW11 5QR,Exempt,,-0.1530951,51.4702036
 2026-12-01,removed,1937929,Sonny's,Other catering premises,Wandsworth,SW18,AwaitingInspection,,,
 2026-12-01,removed,1877780,Studio Marrone,Manufacturers/packers,Wandsworth,SW15,AwaitingInspection,,,
+2026-12-01,removed,1676062,TK Maxx,Retailers - other,Wandsworth,SW12 9BW,Exempt,,-0.1524221,51.4444519
+2026-12-01,removed,1927558,The Avenue Cookery School,Other catering premises,Wandsworth,SW18 1FZ,Exempt,,-0.1964397,51.4615254
+2026-12-01,removed,1902114,The Olde Pharmacy,Retailers - other,Wandsworth,SW11 3UJ,Exempt,,-0.182108,51.4658639
+2026-12-01,removed,1970417,The Source Bulk Foods,Distributors/Transporters,Wandsworth,SW18 4GQ,Exempt,,-0.1966561,51.4561965
 2026-12-01,removed,1967249,Vannam Akka and Laxmi,Manufacturers/packers,Wandsworth,SW17 0BQ,AwaitingInspection,,-0.1846016,51.4324044
