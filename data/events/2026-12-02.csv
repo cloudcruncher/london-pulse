@@ -1,0 +1,716 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-02,new,531150,A E Stanton & Co,Manufacturers/packers,Brent,NW10 7AT,,Exempt,-0.2640179,51.5339229
+2026-12-02,new,533906,A H Empire Limited,Manufacturers/packers,Brent,HA9 0JH,,Exempt,-0.2700627,51.5589649
+2026-12-02,new,2021091,A-Z NEWS AND OFF LICENCE,Retailers - other,Brent,W10 4AE,,AwaitingInspection,-0.2162025,51.5285445
+2026-12-02,new,2021027,ARTISIAN PIE FACTORY/Wings Kult (Unit 7),Takeaway/sandwich shop,Brent,NW2 7JR,,AwaitingInspection,,
+2026-12-02,new,2021046,ASTHA GROUP UK LTD,Distributors/Transporters,Brent,HA9 7NE,,AwaitingInspection,-0.3010339,51.5639799
+2026-12-02,new,1203944,Acumedic Ltd,Distributors/Transporters,Brent,NW9 0HJ,,Exempt,,
+2026-12-02,new,2021054,Adam's Biryani/MacJunk/Caesar/ChihuaT/Dona/Built/Fueld/YouV,Takeaway/sandwich shop,Brent,HA0 4LL,,4,-0.2980984,51.5414688
+2026-12-02,new,531745,Amazon UK Services Ltd,Retailers - other,Brent,NW10 0UP,,5,-0.2649875,51.5570267
+2026-12-02,new,2021035,An Pho,Takeaway/sandwich shop,Brent,NW9 6NB,,2,-0.2533236,51.5888222
+2026-12-02,new,2021073,Ashiq Foods Ltd,Restaurant/Cafe/Canteen,Brent,HA0 4PE,,AwaitingInspection,-0.2984423,51.5395516
+2026-12-02,new,2021049,Asmara Cafe,Takeaway/sandwich shop,Brent,NW10 4TD,,AwaitingInspection,-0.240637,51.533086
+2026-12-02,new,533907,BRITISH PREMIUM MEATS,Distributors/Transporters,Brent,HA9 0JH,,5,-0.2686319,51.5590678
+2026-12-02,new,1292735,Banana Split,Distributors/Transporters,Brent,NW9 0HN,,5,-0.2666217,51.5948281
+2026-12-02,new,1560818,BaxterStorey - WEM Tower,Restaurant/Cafe/Canteen,Brent,HA9 6FA,,5,-0.2739828,51.5446238
+2026-12-02,new,533063,Beijing Tong Ren Tang UK,Distributors/Transporters,Brent,NW10 7XF,,3,,
+2026-12-02,new,679091,Biryani Addict,Restaurant/Cafe/Canteen,Brent,HA0 4BD,,AwaitingInspection,-0.2972377,51.5467528
+2026-12-02,new,1750594,Biryani Box,Takeaway/sandwich shop,Brent,NW10 1QG,,4,-0.249915,51.5592041
+2026-12-02,new,2021067,Bishops Lodge Hotel,Hotel/bed & breakfast/guest house,Brent,NW6 7QU,,AwaitingInspection,-0.2065594,51.5446291
+2026-12-02,new,2021070,Bonbon Pottery,Restaurant/Cafe/Canteen,Brent,HA9 0HP,,AwaitingInspection,-0.280788,51.5580686
+2026-12-02,new,850993,Brent Food Bank -Trussell Trust,Distributors/Transporters,Brent,NW10 2TS,,Exempt,-0.2495074,51.5487847
+2026-12-02,new,532015,Brent Magistrate Court,Retailers - other,Brent,NW10 2DZ,,Exempt,-0.2477544,51.549361
+2026-12-02,new,2021099,Bun Burger Club / House of Biryani,Restaurant/Cafe/Canteen,Brent,HA0 1JX,,AwaitingInspection,,
+2026-12-02,new,2021050,CAVA Centre of Excellence,Restaurant/Cafe/Canteen,Brent,NW10 4JJ,,AwaitingInspection,-0.2454322,51.5366199
+2026-12-02,new,532502,Caledonan Supply Company/Mehadrin Wholesale Ltd,Distributors/Transporters,Brent,HA0 1QG,,4,-0.2863719,51.5373146
+2026-12-02,new,533328,Cathay Importers,Distributors/Transporters,Brent,NW10 9ST,,4,-0.2436435,51.5474921
+2026-12-02,new,1408504,Centre of Help and Hope- Food Bank / Community Kitchen,Manufacturers/packers,Brent,NW10 2JD,,5,,
+2026-12-02,new,2021044,Chaiiwaryaa,Restaurant/Cafe/Canteen,Brent,NW10 4SP,,AwaitingInspection,-0.2443901,51.5355971
+2026-12-02,new,2021047,Chicken Hub,Restaurant/Cafe/Canteen,Brent,HA3 0AN,,AwaitingInspection,-0.3183123,51.5810927
+2026-12-02,new,533488,Childminder,Restaurant/Cafe/Canteen,Brent,HA3 0XS,,Exempt,-0.3052713,51.5867232
+2026-12-02,new,626644,Childminder,Restaurant/Cafe/Canteen,Brent,NW10 5BJ,,Exempt,-0.2195756,51.5307719
+2026-12-02,new,626641,Childminder,Restaurant/Cafe/Canteen,Brent,NW2 7NE,,Exempt,-0.2414703,51.5653099
+2026-12-02,new,626649,Childminder,Restaurant/Cafe/Canteen,Brent,HA0 2BB,,Exempt,-0.3024606,51.5587257
+2026-12-02,new,533486,Childminder,Restaurant/Cafe/Canteen,Brent,NW10 9DB,,Exempt,-0.256148,51.5505201
+2026-12-02,new,626648,Childminder,Restaurant/Cafe/Canteen,Brent,NW2 6YQ,,Exempt,-0.2326261,51.5623264
+2026-12-02,new,1278499,Childminder,Restaurant/Cafe/Canteen,Brent,HA3,,5,,
+2026-12-02,new,533164,Childminder,Restaurant/Cafe/Canteen,Brent,NW10,,4,,
+2026-12-02,new,533500,Childminding Services,Restaurant/Cafe/Canteen,Brent,NW10 9BR,,Exempt,-0.255746,51.5467013
+2026-12-02,new,532097,Chinese Emporium,Distributors/Transporters,Brent,HA9 0LB,,5,,
+2026-12-02,new,2021058,Chopstix Noodle Bar,Restaurant/Cafe/Canteen,Brent,HA9 7BH,,AwaitingInspection,-0.2949001,51.5533464
+2026-12-02,new,2021040,Comfry Eats,Takeaway/sandwich shop,Brent,HA0 1NR,,AwaitingInspection,-0.2921419,51.5391791
+2026-12-02,new,2021069,Cusina Ko,Restaurant/Cafe/Canteen,Brent,NW6 7SR,,AwaitingInspection,-0.198958,51.5417339
+2026-12-02,new,2021056,D's Delightful Bakes,Takeaway/sandwich shop,Brent,HA9 8RB,,AwaitingInspection,-0.3080618,51.5710723
+2026-12-02,new,2021071,Delightfully Fresh,Manufacturers/packers,Brent,HA9 8JU,,5,-0.2922605,51.5625974
+2026-12-02,new,531703,Dhamecha,Manufacturers/packers,Brent,HA9 0TU,,5,,
+2026-12-02,new,1780184,Dhillons Flour Mill,Manufacturers/packers,Brent,HA0 1HX,,5,-0.2885872,51.5401435
+2026-12-02,new,2021038,Dual Arts Fusion,Restaurant/Cafe/Canteen,Brent,HA9 9FX,,AwaitingInspection,-0.2765283,51.5638961
+2026-12-02,new,533846,Eudoxius,Manufacturers/packers,Brent,HA9 7UR,,5,-0.3049804,51.5662349
+2026-12-02,new,2021060,First Choice Care Services Ltd,Caring Premises,Brent,HA0 3AZ,,AwaitingInspection,-0.3120281,51.5574788
+2026-12-02,new,2021061,Food 4 Less,Retailers - other,Brent,HA9 8PA,,5,-0.2945504,51.570418
+2026-12-02,new,1564155,Food Vending Machine,Retailers - other,Brent,HA0 3HG,,Exempt,-0.3167365,51.5596776
+2026-12-02,new,1792009,Furqan Mini Market,Distributors/Transporters,Brent,HA9 7NG,,Exempt,-0.3023211,51.5648026
+2026-12-02,new,1560835,GATE GOURMET HEATHROW LIMITED,Manufacturers/packers,Brent,NW9 8XG,,Exempt,-0.2595141,51.5820977
+2026-12-02,new,2021085,Gen Z (Unit 4),Takeaway/sandwich shop,Brent,HA0 2LW,,AwaitingInspection,-0.3161507,51.5552179
+2026-12-02,new,532690,Golden Oriental Foods,Distributors/Transporters,Brent,HA0 1HX,,3,-0.2866485,51.538011
+2026-12-02,new,626571,Greencore Food to Go,Distributors/Transporters,Brent,NW10 7AQ,,Exempt,-0.2717,51.535
+2026-12-02,new,769610,Greenfields,Distributors/Transporters,Brent,HA0 1HX,,Exempt,-0.2856785,51.5381138
+2026-12-02,new,2021072,Groupon Enterprise Limit TA Namaste Wembley,Restaurant/Cafe/Canteen,Brent,HA0 2DJ,,5,-0.3001158,51.5519562
+2026-12-02,new,2021053,HEARTSDESSERTLOVERS,Takeaway/sandwich shop,Brent,HA8 5NR,,AwaitingInspection,-0.2842203,51.594106
+2026-12-02,new,2021063,Hot Kebab/Hot Fried Chicken,Takeaway/sandwich shop,Brent,HA9 8JU,,AwaitingInspection,-0.2924168,51.5622759
+2026-12-02,new,1824667,IV Season PVT Ltd,Manufacturers/packers,Brent,HA0,,3,,
+2026-12-02,new,679100,Ippudo London Co. Limited (Unit 103-107),Manufacturers/packers,Brent,NW10 7NH,,Exempt,-0.2639852,51.5325883
+2026-12-02,new,626723,J Gourmet (Soju Kitchen Limited),Manufacturers/packers,Brent,HA9 7UR,,Exempt,,
+2026-12-02,new,2021077,JK FOODS AND SNACKS,Takeaway/sandwich shop,Brent,HA9 7UR,,AwaitingInspection,-0.3049804,51.5662349
+2026-12-02,new,2021104,Japan Centre Retail Ltd,Distributors/Transporters,Brent,HA0 1SS,,AwaitingInspection,-0.278264,51.5420069
+2026-12-02,new,533489,Jennys Childcare Services,Restaurant/Cafe/Canteen,Brent,HA0 3LR,,Exempt,-0.3130734,51.5654972
+2026-12-02,new,532409,John & Pascalis,Distributors/Transporters,Brent,NW2 7AX,,5,,
+2026-12-02,new,2021065,Jolly Paan Parlour,Takeaway/sandwich shop,Brent,HA0 2LW,,AwaitingInspection,-0.3159277,51.5550078
+2026-12-02,new,2021041,Kappuccino,Restaurant/Cafe/Canteen,Brent,HA9 8PA,,5,-0.2945394,51.5703279
+2026-12-02,new,532503,Katsouris Brothers,Distributors/Transporters,Brent,HA0 1QG,,5,-0.2850366,51.5383112
+2026-12-02,new,532692,Katsouris Brothers Ltd T/A Cypressa,Manufacturers/packers,Brent,HA0 1HX,,Exempt,-0.2878963,51.5393421
+2026-12-02,new,532546,Kilburn Police Station,Retailers - other,Brent,NW6 6LT,,5,-0.205175,51.5347341
+2026-12-02,new,2021045,Kokodoo,Takeaway/sandwich shop,Brent,HA9 0JT,,AwaitingInspection,-0.2803927,51.5605177
+2026-12-02,new,2021055,Kurinji Kitchen,Takeaway/sandwich shop,Brent,HA0 3EP,,3,-0.3170541,51.5569304
+2026-12-02,new,2021086,Lee Valley Care Services Ltd,Caring Premises,Brent,HA9 7QU,,AwaitingInspection,-0.2930367,51.5603606
+2026-12-02,new,2021087,Little Haven,Restaurant/Cafe/Canteen,Brent,NW10 2SL,,AwaitingInspection,-0.2302684,51.5468775
+2026-12-02,new,1278496,Little Kittens,Restaurant/Cafe/Canteen,Brent,HA9,,5,,
+2026-12-02,new,2021062,Londis @ Esso Park Royal Service Station- MVSN Ltd,Retailers - supermarkets/hypermarkets,Brent,NW10 7BX,,5,,
+2026-12-02,new,2021082,London Health Supplies/Naba Enterprises,Restaurant/Cafe/Canteen,Brent,NW9,,AwaitingInspection,,
+2026-12-02,new,1811344,Londonhampers.com (Unit 131),Manufacturers/packers,Brent,HA0 1HD,,5,-0.2979261,51.5348838
+2026-12-02,new,2021057,Lyon Park School Kitchen- Taylor Shaw,School/college/university,Brent,HA0 4HH,,5,-0.2879445,51.5434344
+2026-12-02,new,533861,M&S Foods (Europe) Ltd,Manufacturers/packers,Brent,HA0 1TW,,Exempt,-0.2842613,51.5386056
+2026-12-02,new,2021042,M.A.K Halal,Takeaway/sandwich shop,Brent,HA9 7HU,,5,-0.2965952,51.5535329
+2026-12-02,new,1750591,MENA Distribution,Distributors/Transporters,Brent,NW10 7JB,,5,-0.2662873,51.5346096
+2026-12-02,new,2021097,MMV,Restaurant/Cafe/Canteen,Brent,HA0 4BD,,5,-0.2972377,51.5467528
+2026-12-02,new,626705,Maa Krupa Limited,Manufacturers/packers,Brent,HA9 7NQ,,Exempt,-0.2988121,51.56504
+2026-12-02,new,2021036,Macaroni Penguin,Restaurant/Cafe/Canteen,Brent,HA9 0UH,,AwaitingInspection,-0.2808243,51.560551
+2026-12-02,new,533574,Master Traders,Distributors/Transporters,Brent,HA9 7NG,,4,-0.2982528,51.5651753
+2026-12-02,new,2021088,Mcdonalds,Takeaway/sandwich shop,Brent,NW6 6JJ,,AwaitingInspection,-0.1956251,51.5395875
+2026-12-02,new,869554,Mother Goose Childminding Services,Restaurant/Cafe/Canteen,Brent,HA0 3NR,,Exempt,-0.3100549,51.5612903
+2026-12-02,new,2021051,Mr Pizza & Grill,Takeaway/sandwich shop,Brent,NW10 3JD,,AwaitingInspection,-0.2166432,51.5305475
+2026-12-02,new,1415459,Mummy Snacks Limited,Manufacturers/packers,Brent,HA9 0HF,,4,-0.2756554,51.5553135
+2026-12-02,new,2021096,NSAP Enterprises Ltd Multiple Brands/Atari-tei (Kitchen 4),Takeaway/sandwich shop,Brent,NW2 7JR,,AwaitingInspection,,
+2026-12-02,new,532649,Naira Grill,Restaurant/Cafe/Canteen,Brent,HA9 8JU,,2,-0.2922652,51.5624715
+2026-12-02,new,2021043,New Dawn Nursery,Restaurant/Cafe/Canteen,Brent,HA0 4BY,,5,,
+2026-12-02,new,2021052,NewsFare,Retailers - other,Brent,NW10 8SE,,AwaitingInspection,-0.249986,51.5381986
+2026-12-02,new,533683,Nosh London Ltd,Distributors/Transporters,Brent,HA9 0LB,,4,-0.2693696,51.5574961
+2026-12-02,new,2021048,Olive Branch,Restaurant/Cafe/Canteen,Brent,NW10 4JT,,AwaitingInspection,-0.2499711,51.5389627
+2026-12-02,new,532898,PRODUCTS FROM SPAIN,Distributors/Transporters,Brent,NW10 7RT,,5,-0.2778942,51.5300325
+2026-12-02,new,533763,Paddy Power,Retailers - other,Brent,HA0 4TL,,Exempt,-0.299119,51.5516091
+2026-12-02,new,2021100,Pancakes Bar,Restaurant/Cafe/Canteen,Brent,HA0 4BD,,AwaitingInspection,-0.2972377,51.5467528
+2026-12-02,new,1890197,Pickle Project,Manufacturers/packers,Brent,HA9 7UR,,5,-0.3049804,51.5662349
+2026-12-02,new,2021083,Pop & Chill Limited (Unit 2),Takeaway/sandwich shop,Brent,HA0 2LW,,AwaitingInspection,-0.3161507,51.5552179
+2026-12-02,new,533308,Portugalia Wines (UK) Ltd,Distributors/Transporters,Brent,NW10 7SE,,5,-0.2767295,51.5326232
+2026-12-02,new,2021068,Remedy Kitchen / YACOB's (K7),Takeaway/sandwich shop,Brent,NW2 7LN,,AwaitingInspection,-0.2383954,51.5670297
+2026-12-02,new,532325,SS Convenience Distribution,Distributors/Transporters,Brent,HA9 0YJ,,Exempt,,
+2026-12-02,new,2021105,Shana Foods,Importers/Exporters,Brent,HA9 0YJ,,5,,
+2026-12-02,new,1346365,Snuggle Bunnies,Restaurant/Cafe/Canteen,Brent,NW9,,3,,
+2026-12-02,new,1044984,Speenghar UK Ltd,Manufacturers/packers,Brent,NW10 7RT,,3,,
+2026-12-02,new,2021089,Taco Town,Takeaway/sandwich shop,Brent,NW9 6NB,,AwaitingInspection,-0.2538426,51.5892166
+2026-12-02,new,533033,Tasty Plc Central Kitchen,Manufacturers/packers,Brent,NW10 7SF,,5,-0.2761953,51.5326423
+2026-12-02,new,533245,Temple Wines Cash & Carry,Distributors/Transporters,Brent,NW9 8UA,,5,-0.261432,51.5817664
+2026-12-02,new,1531246,Thai Tana Limited,Distributors/Transporters,Brent,HA9 0YJ,,5,,
+2026-12-02,new,1471663,The Angel's Home (The Angels Homes London Ltd),Restaurant/Cafe/Canteen,Brent,NW9 9PE,,Exempt,-0.269729,51.5848742
+2026-12-02,new,533134,The Banana Tree Restaurant,Manufacturers/packers,Brent,NW10 2XA,,5,-0.2454652,51.5500013
+2026-12-02,new,930180,"The Dot Bakery (Units 203, C713, C728)",Manufacturers/packers,Brent,NW10 7QL,,5,-0.2731491,51.5300797
+2026-12-02,new,532637,The Leadership Training Centre (Food Parcels),Manufacturers/packers,Brent,HA9,,5,,
+2026-12-02,new,543055,The Real Greek,Manufacturers/packers,Brent,NW10 7QZ,,5,,
+2026-12-02,new,1611167,Torre London Ltd,Manufacturers/packers,Brent,HA9 7UR,,5,-0.3049804,51.5662349
+2026-12-02,new,626639,Tri-Circle Food Trading Ltd,Manufacturers/packers,Brent,HA9 0LQ,,Exempt,-0.2711022,51.5563166
+2026-12-02,new,1095526,Twerk'N'Jerk,Takeaway/sandwich shop,Brent,HA9 0JT,,2,-0.2803927,51.5605177
+2026-12-02,new,2021103,UNITED BiRYANI KINGDOM / BIRYANI ADDICT,Restaurant/Cafe/Canteen,Brent,HA0 4BD,,AwaitingInspection,-0.2972377,51.5467528
+2026-12-02,new,532787,V B & Sons (Velji Bhovan & Sons),Distributors/Transporters,Brent,HA0 1UR,,Exempt,-0.2942609,51.539201
+2026-12-02,new,2021037,Vico Sandwich Bar & Coffee,Restaurant/Cafe/Canteen,Brent,HA3 0AZ,,AwaitingInspection,-0.3176623,51.5814971
+2026-12-02,new,2021064,Wembley Food and Wine,Retailers - supermarkets/hypermarkets,Brent,HA9 8JU,,AwaitingInspection,-0.2927092,51.5621723
+2026-12-02,new,1128881,World Nutrition Ltd,Retailers - other,Brent,HA0,,3,,
+2026-12-02,new,2021066,flame fish grill,Restaurant/Cafe/Canteen,Brent,NW9 6LU,,5,-0.2530443,51.5885753
+2026-12-02,new,2020953,Athalia's Catering,Other catering premises,Enfield,EN3,,AwaitingInspection,,
+2026-12-02,new,1435768,Champs Chicken and Pizza,Restaurant/Cafe/Canteen,Enfield,EN2 6BA,,AwaitingInspection,-0.084269,51.652052
+2026-12-02,new,2020955,Cin City/Go Bam Bam,Other catering premises,Enfield,EN3,,AwaitingInspection,,
+2026-12-02,new,2020957,DOSTLAR OCAKBASI,Restaurant/Cafe/Canteen,Enfield,N9 7ET,,AwaitingInspection,-0.0533191,51.6342607
+2026-12-02,new,2020954,Hertfordshire Catering LTD,School/college/university,Enfield,N14 7HE,,5,,
+2026-12-02,new,2020956,Tiramissme,Other catering premises,Enfield,N18,,AwaitingInspection,,
+2026-12-02,new,1435771,UCKG Edmonton,Other catering premises,Enfield,N18 2XZ,,5,-0.0652024,51.6142589
+2026-12-02,new,2020958,WINGS 15 LIMITED,Mobile caterer,Enfield,N9 0AL,,AwaitingInspection,-0.0595415,51.6224791
+2026-12-02,new,2021122,KT3 SHOP,Retailers - other,Kingston-Upon-Thames,KT3 4BH,,AwaitingInspection,-0.2558573,51.3997346
+2026-12-02,new,2021120,Thinnai,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT3 4NT,,AwaitingInspection,-0.2493729,51.3988398
+2026-12-02,new,2021121,Vus Vietnamese Kitchen,Other catering premises,Kingston-Upon-Thames,KT9,,AwaitingInspection,,
+2026-12-02,new,2021020,Richmond Coffee Co,Retailers - other,Richmond-Upon-Thames,TW2,,AwaitingInspection,,
+2026-12-02,new,1695986,Big canteen,Restaurant/Cafe/Canteen,Southwark,SE15 1ED,,AwaitingInspection,-0.0564503,51.4810692
+2026-12-02,new,2021128,Blooms london bridge,Retailers - other,Southwark,SE1 1NL,,AwaitingInspection,-0.0909562,51.5038523
+2026-12-02,new,2021137,C g hacking & sons ltd,Distributors/Transporters,Southwark,SE1 1XW,,Exempt,-0.091127,51.5042559
+2026-12-02,new,2021132,Di fresh catch limited,Retailers - other,Southwark,SE15 5EX,,AwaitingInspection,-0.069169,51.471369
+2026-12-02,new,2021125,Faith kitchen,Restaurant/Cafe/Canteen,Southwark,SE1 5TJ,,3,-0.074665,51.492673
+2026-12-02,new,2021123,Family life christian centre,Retailers - other,Southwark,SE1 5AG,,5,-0.0710528,51.485522
+2026-12-02,new,2021127,Go cake shop,Takeaway/sandwich shop,Southwark,SE15 5SL,,AwaitingInspection,-0.066488,51.474167
+2026-12-02,new,2021129,Hagen blackfriars,Restaurant/Cafe/Canteen,Southwark,SE1 9AX,,AwaitingInspection,-0.1048789,51.5078712
+2026-12-02,new,2021126,Hakka village,Takeaway/sandwich shop,Southwark,SE1 6GN,,AwaitingInspection,-0.0997429,51.4938132
+2026-12-02,new,2021134,Meplace,Other catering premises,Southwark,SE16 3DH,,5,-0.0600309,51.4849325
+2026-12-02,new,2021131,Mian noodle bar,Restaurant/Cafe/Canteen,Southwark,SE5 8TR,,AwaitingInspection,-0.089604,51.47406
+2026-12-02,new,2021124,Oseyo,Retailers - other,Southwark,SE1 9SU,,5,-0.0884248,51.505874
+2026-12-02,new,2021133,Rotherhithe community kitchen,Retailers - other,Southwark,SE16 7LW,,AwaitingInspection,,
+2026-12-02,new,2021136,Rotherhithe community kitchen,Other catering premises,Southwark,SE16 5SW,,AwaitingInspection,-0.0434997,51.5063574
+2026-12-02,new,2021130,Second helpings,Retailers - other,Southwark,SE15,,AwaitingInspection,,
+2026-12-02,new,362852,The globe tavern,Pub/bar/nightclub,Southwark,SE1 9AL,,4,-0.090252,51.505428
+2026-12-02,new,2021135,Tre house,Takeaway/sandwich shop,Southwark,SE1 2HG,,5,-0.0741473,51.5002822
+2026-12-02,new,1019430,Kanchan Sharma,Manufacturers/packers,Sutton,SM1,,5,,
+2026-12-02,new,1573999,Eclectic Wines,Other catering premises,Wandsworth,SW15 5FB,,Exempt,-0.2409755,51.452454
+2026-12-02,new,1927615,Georgie & Toms,Retailers - other,Wandsworth,SW8 5EL,,Exempt,-0.1325742,51.479311
+2026-12-02,new,1927557,Islamic Culture & Education Centre,Retailers - other,Wandsworth,SW11 2PF,,Exempt,-0.1701881,51.4676389
+2026-12-02,new,1927549,Majestic Wine Warehouse,Retailers - other,Wandsworth,SW15 2RD,,Exempt,-0.2075138,51.4578242
+2026-12-02,new,1927611,OCA COMMUNITY KITCHEN,Retailers - other,Wandsworth,SW18 4TF,,Exempt,-0.193478,51.454295
+2026-12-02,new,1758662,OVUM,Distributors/Transporters,Wandsworth,SW18 1LJ,,Exempt,-0.2077674,51.4544145
+2026-12-02,new,1927610,Olive Branch Aid,Distributors/Transporters,Wandsworth,SW11 5QR,,Exempt,-0.1530951,51.4702036
+2026-12-02,new,1676062,TK Maxx,Retailers - other,Wandsworth,SW12 9BW,,Exempt,-0.1524221,51.4444519
+2026-12-02,new,1927558,The Avenue Cookery School,Other catering premises,Wandsworth,SW18 1FZ,,Exempt,-0.1964397,51.4615254
+2026-12-02,new,1902114,The Olde Pharmacy,Retailers - other,Wandsworth,SW11 3UJ,,Exempt,-0.182108,51.4658639
+2026-12-02,new,1970417,The Source Bulk Foods,Distributors/Transporters,Wandsworth,SW18 4GQ,,Exempt,-0.1966561,51.4561965
+2026-12-02,rating_changed,1987829,Cafe Brake,Restaurant/Cafe/Canteen,Barking and Dagenham,RM9 5QP,AwaitingInspection,3,0.1308035,51.5513684
+2026-12-02,rating_changed,757266,KFC,Takeaway/sandwich shop,Barnet,NW4 3JL,5,4,-0.227984,51.583215
+2026-12-02,rating_changed,532032,Alishba News & Wines,Retailers - supermarkets/hypermarkets,Brent,NW10 4SJ,3,Exempt,-0.2469409,51.5356353
+2026-12-02,rating_changed,1987298,Argos,Retailers - other,Brent,HA3 0JA,5,Exempt,-0.3152337,51.5815971
+2026-12-02,rating_changed,533653,Ashford Place,Restaurant/Cafe/Canteen,Brent,NW2 6TU,5,Exempt,-0.2189041,51.5564626
+2026-12-02,rating_changed,533196,Asian People's Disability Alliance Ltd,Restaurant/Cafe/Canteen,Brent,NW10 8RA,5,Exempt,-0.2577926,51.5444746
+2026-12-02,rating_changed,533174,BAPS Swaminarayan Sanstha,Restaurant/Cafe/Canteen,Brent,NW10 8HW,5,Exempt,,
+2026-12-02,rating_changed,533176,BRONDESBURY BOWLING CLUB,Restaurant/Cafe/Canteen,Brent,NW2 4BL,4,Exempt,,
+2026-12-02,rating_changed,1495912,Bear With Me Coffee,Mobile caterer,Brent,HA0 1HX,AwaitingInspection,5,-0.2885872,51.5401435
+2026-12-02,rating_changed,532542,Best One,Retailers - other,Brent,NW6 6NL,5,Exempt,-0.2047594,51.534305
+2026-12-02,rating_changed,1262101,Bhakti Dharma Centre,Restaurant/Cafe/Canteen,Brent,NW2 4DE,5,Exempt,-0.2148523,51.5464642
+2026-12-02,rating_changed,531899,Boots,Retailers - supermarkets/hypermarkets,Brent,HA9 7BH,5,Exempt,-0.2954975,51.5531842
+2026-12-02,rating_changed,532446,Brahma Kumaris Community Centre,Restaurant/Cafe/Canteen,Brent,NW10 2HH,5,Exempt,-0.2375714,51.5452519
+2026-12-02,rating_changed,532010,Brent Mencap,Restaurant/Cafe/Canteen,Brent,NW10 2JR,5,Exempt,-0.2413693,51.5484923
+2026-12-02,rating_changed,636278,Brent River College (formerly Poplar Grove School),School/college/university,Brent,HA9 9DB,5,Exempt,-0.2622555,51.5628404
+2026-12-02,rating_changed,1518889,Brent Sikh Centre,Restaurant/Cafe/Canteen,Brent,NW9 0EF,3,Exempt,-0.2642327,51.5927336
+2026-12-02,rating_changed,532383,Brentfield Newsagents,Retailers - other,Brent,NW10 0JU,5,Exempt,-0.2610357,51.55133
+2026-12-02,rating_changed,532311,Bubbly Day Nursery,Restaurant/Cafe/Canteen,Brent,NW10 2LH,5,Exempt,,
+2026-12-02,rating_changed,533336,COLES GREEN TENNIS CLUB,Restaurant/Cafe/Canteen,Brent,NW2 7HR,3,Exempt,-0.2316147,51.5634803
+2026-12-02,rating_changed,801361,Card Factory,Retailers - other,Brent,NW6 6JE,5,Exempt,-0.1940486,51.5382503
+2026-12-02,rating_changed,679085,Card Factory,Retailers - other,Brent,HA9 7BH,5,Exempt,-0.2955874,51.5530956
+2026-12-02,rating_changed,531949,Chinese Health Clinic,Retailers - other,Brent,NW10 2SL,5,Exempt,-0.2296307,51.5469579
+2026-12-02,rating_changed,533121,Chinese Healthcare Centre,Retailers - other,Brent,NW10 3ND,5,Exempt,-0.21892,51.5342691
+2026-12-02,rating_changed,532165,Chinese Medical Centre of London,Retailers - other,Brent,NW6 7QB,4,Exempt,-0.2017052,51.5448426
+2026-12-02,rating_changed,532949,Corner 4 News & Booze,Retailers - other,Brent,HA8 5HX,4,Exempt,-0.2637234,51.5970064
+2026-12-02,rating_changed,532971,Corner Shop,Retailers - supermarkets/hypermarkets,Brent,NW10 4AG,3,4,-0.2526527,51.5397311
+2026-12-02,rating_changed,531782,Corner Shop Food and Wine,Retailers - other,Brent,HA9 6PG,5,Exempt,-0.2725474,51.5452052
+2026-12-02,rating_changed,533740,Coronation Food and Wine,Retailers - other,Brent,NW10 4EN,5,Exempt,-0.2442016,51.5401176
+2026-12-02,rating_changed,533257,Craven Park Service Station,Retailers - supermarkets/hypermarkets,Brent,NW10 9PX,5,Exempt,-0.25436,51.5422204
+2026-12-02,rating_changed,1152753,Cricklewood Islamic Bookshop (Confectionery),Retailers - other,Brent,NW2 3HS,5,Exempt,,
+2026-12-02,rating_changed,1518887,Delle Gemelle Gelateria Italiana,Restaurant/Cafe/Canteen,Brent,HA3 0HD,AwaitingInspection,5,-0.3138605,51.5836007
+2026-12-02,rating_changed,1894960,Desi Nasta House,Takeaway/sandwich shop,Brent,HA0 3NE,0,4,-0.3045502,51.5626676
+2026-12-02,rating_changed,532101,Dhillons Newsagents,Retailers - other,Brent,HA3 0AN,4,Exempt,-0.3182391,51.5811187
+2026-12-02,rating_changed,532527,Dolly's Newsagent - Dolly’s News Limited,Retailers - other,Brent,NW10 9TU,4,Exempt,-0.2492239,51.5471528
+2026-12-02,rating_changed,769595,ESTAÇAO DO SABOR,Restaurant/Cafe/Canteen,Brent,NW10 2PJ,AwaitingInspection,4,-0.2327868,51.5473921
+2026-12-02,rating_changed,533781,Ealing Newsagent,Retailers - other,Brent,HA0 4PY,4,Exempt,-0.2976756,51.5462286
+2026-12-02,rating_changed,533568,Eelaptheeswarar Aalayam,Restaurant/Cafe/Canteen,Brent,HA0 4AU,5,Exempt,-0.2978447,51.5501968
+2026-12-02,rating_changed,532318,Elders Voice-Community Centre,Restaurant/Cafe/Canteen,Brent,NW10 5TN,5,Exempt,-0.2249976,51.5307462
+2026-12-02,rating_changed,532080,Elmwood Tennis Club,Restaurant/Cafe/Canteen,Brent,NW10 5AJ,4,Exempt,,
+2026-12-02,rating_changed,531837,Everyday Food and Wine,Retailers - other,Brent,HA0 3EL,4,Exempt,-0.3157941,51.5555005
+2026-12-02,rating_changed,531814,Fairview Club,Restaurant/Cafe/Canteen,Brent,HA0 2EF,5,Exempt,-0.3046975,51.5517078
+2026-12-02,rating_changed,532530,Family & Wellbeing Centre,Restaurant/Cafe/Canteen,Brent,NW10 0TS,5,Exempt,,
+2026-12-02,rating_changed,533075,Fawood Children Centre,Restaurant/Cafe/Canteen,Brent,NW10 8DX,5,Exempt,-0.2618867,51.5422512
+2026-12-02,rating_changed,1432022,Fusion House,Restaurant/Cafe/Canteen,Brent,HA0 4BD,AwaitingInspection,4,-0.2972377,51.5467528
+2026-12-02,rating_changed,532332,GLOBAL FUELS,Retailers - supermarkets/hypermarkets,Brent,NW10 2UE,5,Exempt,,
+2026-12-02,rating_changed,532674,Galaxy Newsagents,Retailers - other,Brent,NW2 4QU,5,Exempt,-0.2217154,51.5487356
+2026-12-02,rating_changed,532296,Good News,Retailers - other,Brent,NW10 8TR,4,Exempt,-0.247103,51.533419
+2026-12-02,rating_changed,1193339,Gout Kitchen,Takeaway/sandwich shop,Brent,HA0 1NR,AwaitingInspection,5,-0.2921419,51.5391791
+2026-12-02,rating_changed,532578,H & S Newsagent,Retailers - other,Brent,W9 2EX,1,Exempt,-0.1967414,51.5277703
+2026-12-02,rating_changed,532978,Harlesden Baptist Church,Restaurant/Cafe/Canteen,Brent,NW10 8UX,5,Exempt,-0.2510831,51.5355351
+2026-12-02,rating_changed,532388,Harrow District Masonic Centre,Restaurant/Cafe/Canteen,Brent,HA3 0EL,5,Exempt,-0.3102716,51.5819036
+2026-12-02,rating_changed,532241,Health First,Retailers - other,Brent,NW9 9HN,5,Exempt,-0.2802753,51.5850289
+2026-12-02,rating_changed,532644,Hendon FC,Restaurant/Cafe/Canteen,Brent,NW9 7NE,5,Exempt,,
+2026-12-02,rating_changed,533068,Holland & Barrett,Retailers - other,Brent,HA9 7BH,5,Exempt,-0.2950603,51.5533038
+2026-12-02,rating_changed,738120,Holy Moly Spice Co.,Takeaway/sandwich shop,Brent,HA0 1NR,AwaitingInspection,5,-0.2921419,51.5391791
+2026-12-02,rating_changed,769586,IGBADUN London,Restaurant/Cafe/Canteen,Brent,NW10 2RY,AwaitingInspection,5,-0.2364405,51.5476449
+2026-12-02,rating_changed,532174,Internet Food Stores,Retailers - supermarkets/hypermarkets,Brent,NW6 7QE,3,Exempt,-0.2030421,51.5460501
+2026-12-02,rating_changed,532349,Jackmans/Shop and Save,Retailers - other,Brent,NW10 1QJ,4,Exempt,-0.2515943,51.5598046
+2026-12-02,rating_changed,532279,Jamies News & Convenience Store,Retailers - other,Brent,HA0 4HG,4,Exempt,,
+2026-12-02,rating_changed,532083,Jay Bhavani Vadapav,Restaurant/Cafe/Canteen,Brent,NW9 9QD,AwaitingInspection,1,-0.2817329,51.5854189
+2026-12-02,rating_changed,532168,Jumbos Newsagents,Retailers - other,Brent,NW6 7QB,4,Exempt,-0.2019413,51.545071
+2026-12-02,rating_changed,532772,Just Cravings,Takeaway/sandwich shop,Brent,NW6 7TH,5,Exempt,-0.2054148,51.5414642
+2026-12-02,rating_changed,532742,K K Food & Wine,Retailers - other,Brent,HA9 8HQ,5,Exempt,-0.2817908,51.5620849
+2026-12-02,rating_changed,532232,Kaveet News Agent,Retailers - other,Brent,NW9 9HH,1,Exempt,-0.2779173,51.585543
+2026-12-02,rating_changed,533132,Kensal Rise Constitutional Club,Restaurant/Cafe/Canteen,Brent,NW10 3JU,5,Exempt,-0.2226948,51.5376716
+2026-12-02,rating_changed,532963,Kilburn Christian Fellowship,Restaurant/Cafe/Canteen,Brent,NW6 7LG,5,Exempt,-0.2001496,51.540772
+2026-12-02,rating_changed,531749,Kings Hall Community Centre,Restaurant/Cafe/Canteen,Brent,NW10 2BS,5,Exempt,-0.2343636,51.5446641
+2026-12-02,rating_changed,533614,Kingsbury Newsbox,Retailers - other,Brent,NW9 8JU,5,Exempt,-0.2624913,51.5733021
+2026-12-02,rating_changed,532633,Kingsbury Services Club,Restaurant/Cafe/Canteen,Brent,NW9 0EF,5,Exempt,-0.265063,51.5921613
+2026-12-02,rating_changed,533228,Krish News & Grocery,Retailers - other,Brent,NW9 8LU,5,Exempt,-0.2620785,51.5746629
+2026-12-02,rating_changed,532386,Krishna News,Retailers - other,Brent,NW9 8RS,5,Exempt,-0.2628592,51.5647917
+2026-12-02,rating_changed,531920,Krishna Pan Centre,Retailers - other,Brent,HA0 2AF,2,Exempt,-0.3003636,51.5522746
+2026-12-02,rating_changed,532305,L N E R Sports and Social Club,Restaurant/Cafe/Canteen,Brent,HA0 2TE,2,Exempt,-0.3235294,51.5550177
+2026-12-02,rating_changed,532259,Lancelot Road Newsagents,Retailers - other,Brent,HA0 2AJ,4,Exempt,-0.2993588,51.5525298
+2026-12-02,rating_changed,1687335,Learie Constantine Centre,Restaurant/Cafe/Canteen,Brent,NW2 5QB,5,Exempt,,
+2026-12-02,rating_changed,532658,Legionnaire Club,Restaurant/Cafe/Canteen,Brent,NW2 5PU,3,Exempt,-0.2398848,51.5503315
+2026-12-02,rating_changed,531869,MK Devi Food & Wine,Retailers - supermarkets/hypermarkets,Brent,HA9 6AA,3,4,-0.2916516,51.5534251
+2026-12-02,rating_changed,531975,MYCakeology (also trading as....),Takeaway/sandwich shop,Brent,NW10 2SB,AwaitingInspection,5,-0.2354676,51.5474415
+2026-12-02,rating_changed,945780,Mama Top Pizza,Takeaway/sandwich shop,Brent,NW10 2PB,AwaitingInspection,4,-0.2353046,51.5476455
+2026-12-02,rating_changed,1871510,Martin News,Retailers - other,Brent,NW2 3HS,1,3,-0.2167658,51.5576531
+2026-12-02,rating_changed,532018,Meera's Health Food Centre,Retailers - other,Brent,NW10 4LX,5,Exempt,-0.2492068,51.5374586
+2026-12-02,rating_changed,532219,Mepani News,Retailers - other,Brent,NW9 9EG,5,Exempt,-0.2788988,51.584784
+2026-12-02,rating_changed,531791,Monks Newsagents,Retailers - other,Brent,HA9 6PL,5,Exempt,-0.2739066,51.546637
+2026-12-02,rating_changed,532047,Mr Shawarmary,Takeaway/sandwich shop,Brent,NW10 4SL,AwaitingInspection,5,-0.2453415,51.5359801
+2026-12-02,rating_changed,532359,Neasden Charcoal Grill,Takeaway/sandwich shop,Brent,NW10 0AD,AwaitingInspection,1,-0.2506917,51.560016
+2026-12-02,rating_changed,532393,Neasden L T Depot,Restaurant/Cafe/Canteen,Brent,NW10 0LN,5,Exempt,-0.2607451,51.5578093
+2026-12-02,rating_changed,531898,Newsmart,Retailers - other,Brent,HA0 2DH,5,Exempt,-0.2970468,51.5522535
+2026-12-02,rating_changed,532012,Nisa Today Day 1- Dandra Limited,Retailers - other,Brent,NW10 2JN,4,Exempt,-0.2428329,51.5490627
+2026-12-02,rating_changed,533829,North Wembley News,Retailers - other,Brent,HA9 7PB,3,Exempt,-0.3008302,51.5626049
+2026-12-02,rating_changed,532712,Original Biriyaniwala,Restaurant/Cafe/Canteen,Brent,HA9 8AF,AwaitingInspection,5,-0.2868255,51.5540292
+2026-12-02,rating_changed,533799,Panachand,Retailers - other,Brent,HA0 4QL,5,Exempt,-0.2973965,51.5436618
+2026-12-02,rating_changed,532234,Patel's Food and Chaat - Kingsbury,Restaurant/Cafe/Canteen,Brent,NW9 9EL,AwaitingInspection,4,-0.2803204,51.584598
+2026-12-02,rating_changed,1026351,Pavilion,Restaurant/Cafe/Canteen,Brent,NW10 8LW,AwaitingInspection,4,-0.2662726,51.5410661
+2026-12-02,rating_changed,532214,Pizza Hut Delivery (Exultant Ltd),Takeaway/sandwich shop,Brent,NW9 9ED,AwaitingInspection,1,-0.277686,51.5851709
+2026-12-02,rating_changed,533494,Pizza Space,Takeaway/sandwich shop,Brent,NW2 3JG,AwaitingInspection,3,-0.2142635,51.5556097
+2026-12-02,rating_changed,1921700,Port Royal Takeaway,Takeaway/sandwich shop,Brent,HA0 1HX,AwaitingInspection,5,-0.2859224,51.538531
+2026-12-02,rating_changed,532423,Pound Parade,Retailers - other,Brent,NW10 4JH,5,Exempt,-0.2448427,51.5365751
+2026-12-02,rating_changed,532533,Poundstretcher,Retailers - other,Brent,HA9 7JX,5,Exempt,-0.2964644,51.5531713
+2026-12-02,rating_changed,533224,Premier / Party Shop,Retailers - supermarkets/hypermarkets,Brent,NW9 8SL,4,Exempt,,
+2026-12-02,rating_changed,532853,Preston Manor High School Kitchen,School/college/university,Brent,HA9 8NA,5,4,-0.288875,51.5659202
+2026-12-02,rating_changed,626675,Preston Park Primary School - Breakfast & After School Club,School/college/university,Brent,HA9 8RJ,5,Exempt,-0.2997395,51.5713476
+2026-12-02,rating_changed,531901,Primark,Retailers - other,Brent,HA9 7BS,5,Exempt,-0.2962113,51.5529968
+2026-12-02,rating_changed,532854,Princess Frederica Primary & Nursery-Harrison Catering,School/college/university,Brent,NW10 5TP,AwaitingInspection,5,,
+2026-12-02,rating_changed,532021,Quality Fresh Fish,Retailers - other,Brent,NW10 4LX,4,3,-0.249001,51.5371857
+2026-12-02,rating_changed,532481,Quick Pick,Retailers - other,Brent,HA3 0PY,5,Exempt,-0.2944348,51.5723497
+2026-12-02,rating_changed,533789,RJ Pharmacy,Retailers - other,Brent,HA0 4QG,5,Exempt,-0.2971058,51.5444938
+2026-12-02,rating_changed,532999,Redemption Roasters,Restaurant/Cafe/Canteen,Brent,HA9 7NE,AwaitingInspection,3,,
+2026-12-02,rating_changed,531933,Revital,Retailers - other,Brent,NW10 2TE,5,Exempt,-0.2262093,51.5474098
+2026-12-02,rating_changed,1648504,Royaals Handi,Takeaway/sandwich shop,Brent,NW9 9EL,AwaitingInspection,2,-0.2796554,51.5846242
+2026-12-02,rating_changed,532715,Ruksans Food and Wine,Retailers - other,Brent,HA9 8AS,4,Exempt,-0.2866282,51.5546738
+2026-12-02,rating_changed,531851,S N B News,Retailers - other,Brent,NW9 0NH,5,Exempt,-0.2635957,51.5882369
+2026-12-02,rating_changed,1921705,SARAVANAA BHAVAN,Restaurant/Cafe/Canteen,Brent,HA0 4QH,5,4,-0.2971631,51.544117
+2026-12-02,rating_changed,533199,Salvation Army Church,Restaurant/Cafe/Canteen,Brent,NW6 5QW,5,Exempt,-0.194264,51.5346296
+2026-12-02,rating_changed,532370,Sea Cadet Corps,Restaurant/Cafe/Canteen,Brent,NW9 8SA,5,Exempt,-0.2577167,51.5683395
+2026-12-02,rating_changed,626632,Shaam Hall,Restaurant/Cafe/Canteen,Brent,HA0 3HU,3,5,-0.3195133,51.5622353
+2026-12-02,rating_changed,1377459,Shah's Desserts,Restaurant/Cafe/Canteen,Brent,NW10 0AD,AwaitingInspection,5,-0.2505344,51.5599777
+2026-12-02,rating_changed,532120,Shell Kenton Road Service Station,Retailers - other,Brent,HA3 9RT,5,Exempt,-0.284645,51.5851378
+2026-12-02,rating_changed,532792,Shree Swaminarayan Temple,Restaurant/Cafe/Canteen,Brent,NW2 5RG,5,Exempt,,
+2026-12-02,rating_changed,917021,Sports Direct,Retailers - other,Brent,HA9 7AJ,5,Exempt,,
+2026-12-02,rating_changed,532725,St Christopher School Kitchen- The Inspired Learning Group,School/college/university,Brent,HA9 8HE,5,Exempt,-0.2858384,51.5618743
+2026-12-02,rating_changed,532532,St Johns Mini-Market,Retailers - other,Brent,NW10 4EG,5,Exempt,-0.2479137,51.5410903
+2026-12-02,rating_changed,533852,Subway & Shell Service Station-HKS Retail Ltd Staples Corner,Takeaway/sandwich shop,Brent,NW2 6LD,5,Exempt,-0.2257824,51.5657933
+2026-12-02,rating_changed,531817,Sudbury A-Z Newsagents,Retailers - other,Brent,HA0 2LL,4,Exempt,-0.3145294,51.5530274
+2026-12-02,rating_changed,533714,TFL Neasden Depot Staff Canteen,Restaurant/Cafe/Canteen,Brent,NW10 1PH,5,Exempt,-0.2497534,51.554022
+2026-12-02,rating_changed,533545,TKMaxx,Retailers - other,Brent,HA9 7FA,5,Exempt,-0.2955378,51.5521057
+2026-12-02,rating_changed,1104450,Tamu Samak UK Nepalese Community Centre,Restaurant/Cafe/Canteen,Brent,HA0 2HB,5,Exempt,-0.311073,51.5520964
+2026-12-02,rating_changed,533113,Taste of Chamberlayne,Retailers - other,Brent,NW10 3ND,5,3,-0.2182901,51.5334142
+2026-12-02,rating_changed,531794,Temur Halal Meat,Retailers - supermarkets/hypermarkets,Brent,HA9 6PL,3,Exempt,-0.2743158,51.5468768
+2026-12-02,rating_changed,1008099,The Best Broasted,Restaurant/Cafe/Canteen,Brent,NW2 5SJ,5,3,-0.2232527,51.5481474
+2026-12-02,rating_changed,532784,The Haridham Hindu Swaminarayan Temple-Yogi Divine Society,Restaurant/Cafe/Canteen,Brent,HA3 0JH,5,Exempt,-0.3060613,51.5821756
+2026-12-02,rating_changed,532892,The Leaves (Voyage Care Homes),Caring Premises,Brent,NW10 1TH,5,Exempt,-0.2507559,51.5579667
+2026-12-02,rating_changed,532475,The London Postal Sports & Social Association,Restaurant/Cafe/Canteen,Brent,HA1 3QL,5,Exempt,-0.3337527,51.5586592
+2026-12-02,rating_changed,533226,The Pied Piper,Retailers - other,Brent,NW9 8SL,5,Exempt,-0.2620033,51.574365
+2026-12-02,rating_changed,533720,The Short Break Centre,Caring Premises,Brent,NW9 0JY,5,Exempt,,
+2026-12-02,rating_changed,1667680,Urban Rose Beauty Limited,Retailers - supermarkets/hypermarkets,Brent,HA9 0GX,5,Exempt,-0.2807915,51.5595074
+2026-12-02,rating_changed,532436,Villa Country Club,Restaurant/Cafe/Canteen,Brent,NW10 4HT,5,Exempt,-0.2446366,51.5363112
+2026-12-02,rating_changed,532133,WHSmith,Retailers - other,Brent,NW6 6JH,5,Exempt,-0.1947214,51.5387372
+2026-12-02,rating_changed,532657,WILLESDEN WORKING MENS CLUB,Restaurant/Cafe/Canteen,Brent,NW2 5PU,5,Exempt,-0.2395933,51.550408
+2026-12-02,rating_changed,531916,Walli's Chicken,Takeaway/sandwich shop,Brent,HA0 2AA,AwaitingInspection,3,-0.2978689,51.5522564
+2026-12-02,rating_changed,533758,Wazir Food & Wine,Retailers - supermarkets/hypermarkets,Brent,NW10 1BD,2,5,-0.2413453,51.5509828
+2026-12-02,rating_changed,532368,Welsh Harp Sailing Club,Restaurant/Cafe/Canteen,Brent,NW9 8SA,4,Exempt,-0.2574451,51.5678949
+2026-12-02,rating_changed,1067279,Wembley Central Masjid,Restaurant/Cafe/Canteen,Brent,HA0 4AE,3,Exempt,-0.2979042,51.5503059
+2026-12-02,rating_changed,531812,Wembley Hill Post Office,Retailers - other,Brent,HA9 6BA,3,Exempt,-0.2862112,51.553103
+2026-12-02,rating_changed,532630,Wembley Sudbury Tennis Club,Restaurant/Cafe/Canteen,Brent,HA0 3AB,4,Exempt,,
+2026-12-02,rating_changed,532593,Willesden Best Kebab Grill,Takeaway/sandwich shop,Brent,NW2 4NH,4,2,-0.2208207,51.5494864
+2026-12-02,rating_changed,1050785,Willesden Centre for Health & Care -Kitchen & Cafe -OCS Ltd,Restaurant/Cafe/Canteen,Brent,NW10 3RY,5,Exempt,,
+2026-12-02,rating_changed,532224,William Hill,Retailers - other,Brent,NW9 9HH,5,Exempt,-0.2772867,51.5858035
+2026-12-02,rating_changed,532781,Windermere Nursery,Restaurant/Cafe/Canteen,Brent,HA9 8QT,5,Exempt,-0.3077511,51.5705013
+2026-12-02,rating_changed,533106,Wine Market,Retailers - other,Brent,NW10 3ND,5,Exempt,-0.2180304,51.5330506
+2026-12-02,rating_changed,533248,Wise Day Centre,Restaurant/Cafe/Canteen,Brent,NW10 8RA,5,Exempt,-0.2577926,51.5444746
+2026-12-02,rating_changed,1866082,Yash Chef (Unit 3),Takeaway/sandwich shop,Brent,HA0 2AA,AwaitingInspection,5,-0.297723,51.5522993
+2026-12-02,rating_changed,533264,Yew Supermarket Ltd,Retailers - supermarkets/hypermarkets,Brent,NW10 9NG,3,Exempt,-0.2512072,51.5462112
+2026-12-02,rating_changed,1086493,Agra,Restaurant/Cafe/Canteen,Bromley,BR3 3HG,3,4,-0.0280534,51.3904234
+2026-12-02,rating_changed,2002070,Bask,Other catering premises,Bromley,SE20,AwaitingInspection,4,,
+2026-12-02,rating_changed,1063908,Shell - Park And Shop - Hayes Service Station,Retailers - other,Bromley,BR2 7EQ,5,4,0.01119,51.377285
+2026-12-02,rating_changed,1934437,BEST-ONE,Retailers - other,Camden,NW1 1DE,0,4,-0.1368002,51.532616
+2026-12-02,rating_changed,1029697,Kozzy Cafe  Fast Break,Restaurant/Cafe/Canteen,Camden,WC1R 4PD,3,0,-0.1173721,51.5195002
+2026-12-02,rating_changed,1755289,MARAKESH GRILL LTD,Restaurant/Cafe/Canteen,Camden,EC1N 7TS,3,0,-0.1104331,51.5217268
+2026-12-02,rating_changed,929308,Origin Coffee Roaster,Restaurant/Cafe/Canteen,Camden,NW1 2DB,4,2,-0.1270028,51.529987
+2026-12-02,rating_changed,15596,Londis,Retailers - other,Croydon,CR7 8NE,3,4,-0.0990109965205193,51.4029083251953
+2026-12-02,rating_changed,1578916,Aroma,Takeaway/sandwich shop,Ealing,W13 8JP,2,3,-0.319501,51.5137556
+2026-12-02,rating_changed,2013572,Mini Mart Horn Lane,Retailers - other,Ealing,W3 9NJ,AwaitingInspection,2,-0.271662,51.508601
+2026-12-02,rating_changed,1525099,TFC,Restaurant/Cafe/Canteen,Ealing,UB1 3DA,3,2,-0.37477,51.510956
+2026-12-02,rating_changed,2013565,The Grosvenor,Pub/bar/nightclub,Ealing,W7 2DT,AwaitingInspection,2,-0.329174,51.506233
+2026-12-02,rating_changed,1521873,Breakfast Club,School/college/university,Enfield,EN2 0SX,3,5,-0.0781240016222,51.665153503418
+2026-12-02,rating_changed,1859319,Brgr Lab,Takeaway/sandwich shop,Enfield,EN3 5JF,1,4,-0.047182,51.656575
+2026-12-02,rating_changed,1707274,Fireaway Pizza Enfeld,Restaurant/Cafe/Canteen,Enfield,EN2 6AN,5,1,-0.0858769,51.6524037
+2026-12-02,rating_changed,2019520,Honey Bug,Restaurant/Cafe/Canteen,Enfield,EN1 2AA,AwaitingInspection,5,-0.07977,51.6518723
+2026-12-02,rating_changed,317085,Humphreys Newsagent,Retailers - other,Enfield,N14 5BH,3,2,-0.127782,51.632386
+2026-12-02,rating_changed,1998956,Jolly kids day nursery LTD,School/college/university,Enfield,EN2 6TG,AwaitingInspection,5,-0.085479,51.65146
+2026-12-02,rating_changed,1983336,My Bundle of Fun,Retailers - other,Enfield,EN4 0DB,AwaitingInspection,5,,
+2026-12-02,rating_changed,2014946,North.Treatss,Other catering premises,Enfield,N9 9,AwaitingInspection,5,,
+2026-12-02,rating_changed,1990848,Nourish Contract Catering,School/college/university,Enfield,EN2 0SX,AwaitingInspection,5,-0.0781240016222,51.665153503418
+2026-12-02,rating_changed,517094,Palmers Green Post Office,Retailers - other,Enfield,N13 5XL,AwaitingInspection,5,-0.106004,51.620652
+2026-12-02,rating_changed,2011810,Pho City,Restaurant/Cafe/Canteen,Greenwich,SE10 8NW,AwaitingInspection,4,-0.0120327,51.477513
+2026-12-02,rating_changed,509214,Eight Members Club,Restaurant/Cafe/Canteen,Hackney,EC2A 2BX,5,3,,
+2026-12-02,rating_changed,1986019,Sal's Brasserie,Restaurant/Cafe/Canteen,Havering,RM14 2AH,AwaitingInspection,4,0.247915,51.553292
+2026-12-02,rating_changed,1985978,CakeCo,Retailers - other,Hillingdon,HA5 1QR,AwaitingInspection,2,-0.3984496,51.5779212
+2026-12-02,rating_changed,1707322,Fresh Bites Pizza & Grill,Takeaway/sandwich shop,Hillingdon,UB7 7BY,1,0,-0.474237,51.509145
+2026-12-02,rating_changed,572000,Central Way Cafe,Restaurant/Cafe/Canteen,Hounslow,TW14 0RX,5,4,-0.405716985464096,51.4614906311035
+2026-12-02,rating_changed,553411,DeJandos,Takeaway/sandwich shop,Hounslow,TW7 6AA,2,0,-0.3286823,51.4708756
+2026-12-02,rating_changed,754466,Bedford Tavern,Pub/bar/nightclub,Islington,N7 7PT,3,4,-0.1121242,51.5613307
+2026-12-02,rating_changed,2014540,Big Bun@The Junction,Mobile caterer,Islington,N7 7QP,AwaitingInspection,4,-0.1153004,51.5602308
+2026-12-02,rating_changed,2010119,Centrestagestudios,Other catering premises,Islington,N1 8HZ,AwaitingInspection,4,-0.10052,51.5361618
+2026-12-02,rating_changed,1764771,Christian Community of London-New Wo,Restaurant/Cafe/Canteen,Islington,N7 7RY,5,4,,
+2026-12-02,rating_changed,2010747,A Fibre Story,Other catering premises,Kingston-Upon-Thames,KT3,AwaitingInspection,5,,
+2026-12-02,rating_changed,2006240,Accept All Cookies,Other catering premises,Kingston-Upon-Thames,KT2,AwaitingInspection,5,,
+2026-12-02,rating_changed,2001379,Adonis Dough,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT6 4HS,AwaitingInspection,5,-0.311795,51.395836
+2026-12-02,rating_changed,1963620,Braai Diba,Takeaway/sandwich shop,Kingston-Upon-Thames,KT1 1PB,AwaitingInspection,5,-0.3075283,51.4108915
+2026-12-02,rating_changed,2010744,MelloWell,Retailers - other,Kingston-Upon-Thames,KT9,AwaitingInspection,5,,
+2026-12-02,rating_changed,1998800,Mugshot,Mobile caterer,Kingston-Upon-Thames,KT5,AwaitingInspection,5,,
+2026-12-02,rating_changed,1386067,Red Rose Of Surbiton,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT6 5PQ,5,2,-0.3095566,51.391666
+2026-12-02,rating_changed,2013348,Sai Smash,Takeaway/sandwich shop,Kingston-Upon-Thames,KT1 1PB,AwaitingInspection,5,-0.3065434,51.410949
+2026-12-02,rating_changed,2013349,Wild Pitta,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT1 1PB,AwaitingInspection,5,-0.3065434,51.410949
+2026-12-02,rating_changed,1827617,Eastern Delight Kebab House,Restaurant/Cafe/Canteen,Newham,E13 9JU,4,3,0.030125,51.52613
+2026-12-02,rating_changed,851156,Eastern European Butchers Rear Of 564,Retailers - other,Newham,E13 9JU,1,3,0.030125,51.52613
+2026-12-02,rating_changed,1806336,Pizzano Pizza,Takeaway/sandwich shop,Newham,E13 8EB,3,2,0.022377,51.523054
+2026-12-02,rating_changed,1679936,Yaalavan Stores,Retailers - other,Newham,E6 2BX,5,1,0.057704,51.53636
+2026-12-02,rating_changed,443491,Breakfast Box,Restaurant/Cafe/Canteen,Redbridge,IG6 3UJ,1,4,0.121001,51.608452
+2026-12-02,rating_changed,1015143,Sakura Sushi & Bao Buns,Takeaway/sandwich shop,Redbridge,E18 1QH,5,1,0.028311,51.588427
+2026-12-02,rating_changed,442863,Soul Stop Cafe,Restaurant/Cafe/Canteen,Redbridge,E18 1AY,4,1,0.024567,51.593842
+2026-12-02,rating_changed,1977028,Accent Catering @ Kew College Preparatory School,School/college/university,Richmond-Upon-Thames,TW9 3HQ,AwaitingInspection,5,-0.2847128,51.4805653
+2026-12-02,rating_changed,1574666,Caterlink,School/college/university,Richmond-Upon-Thames,SW13 9AE,2,5,,
+2026-12-02,rating_changed,1574558,Neighbourhood Cafe Yukari,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW9 4HJ,4,5,-0.2845854,51.4769028
+2026-12-02,rating_changed,1692075,Ali's halal butchers ltd t/a tariq halal,Retailers - supermarkets/hypermarkets,Southwark,SE1 5UE,2,4,-0.0780898,51.4886419
+2026-12-02,rating_changed,1974450,Bep me,Retailers - other,Southwark,SE1,AwaitingInspection,5,,
+2026-12-02,rating_changed,1020263,Caffe nero,Restaurant/Cafe/Canteen,Southwark,SE1 1NP,4,5,-0.0911339968442917,51.5036163330078
+2026-12-02,rating_changed,365045,Distriandina,Retailers - other,Southwark,SE17 1LB,5,3,-0.098659,51.493838
+2026-12-02,rating_changed,1719542,Gujarati rasoi,Takeaway/sandwich shop,Southwark,SE1 9AH,5,4,-0.090768,51.50549
+2026-12-02,rating_changed,362664,Hot munchies,Restaurant/Cafe/Canteen,Southwark,SE1 1TU,5,3,-0.09166,51.504839
+2026-12-02,rating_changed,1974459,Kindred forest,Importers/Exporters,Southwark,SE5 0NP,AwaitingInspection,5,-0.096376,51.482938
+2026-12-02,rating_changed,1979984,La casita,Takeaway/sandwich shop,Southwark,SE1 3PA,AwaitingInspection,5,-0.07578186,51.49815923
+2026-12-02,rating_changed,1979994,Murasaki coffee limited,Takeaway/sandwich shop,Southwark,SE1 3JE,AwaitingInspection,5,-0.0797257,51.498789
+2026-12-02,rating_changed,1971302,Nori productions ltd,Other catering premises,Southwark,SE16 3DH,AwaitingInspection,5,-0.0600309,51.4849325
+2026-12-02,rating_changed,2010199,Papa john's,Takeaway/sandwich shop,Southwark,SE1 4AG,AwaitingInspection,5,-0.0921560004353523,51.4943351745605
+2026-12-02,rating_changed,1979974,Teaki,Retailers - other,Southwark,SE16,AwaitingInspection,5,,
+2026-12-02,rating_changed,867665,The garrison public house,Restaurant/Cafe/Canteen,Southwark,SE1 3XB,4,5,-0.08159,51.500646
+2026-12-02,rating_changed,363381,The swan,Restaurant/Cafe/Canteen,Southwark,SE1 9DT,4,5,-0.096609,51.508121
+2026-12-02,rating_changed,2010198,Winemasters,Retailers - other,Southwark,SE1 6SF,AwaitingInspection,5,-0.100612,51.492602
+2026-12-02,rating_changed,922533,Caffe Nero,Restaurant/Cafe/Canteen,Sutton,KT4 8HL,4,5,-0.243061,51.379529
+2026-12-02,rating_changed,2001376,Figs & Zaitoon Caterers,Other catering premises,Sutton,SM6,Exempt,5,,
+2026-12-02,rating_changed,2018873,Meadow Lodge,School/college/university,Sutton,SM5 2SG,AwaitingInspection,5,-0.173081994056702,51.3737640380859
+2026-12-02,rating_changed,1992171,Nourish Contract Catering Limited,Caring Premises,Sutton,SM6 8NQ,AwaitingInspection,5,-0.1241536,51.3646114
+2026-12-02,rating_changed,1551048,Arch,Other catering premises,Tower Hamlets,E2 6JG,4,3,-0.0605454,51.5238692
+2026-12-02,rating_changed,42208,Bismillah Hotel,Takeaway/sandwich shop,Tower Hamlets,E1 1JE,2,0,-0.063769,51.517961
+2026-12-02,rating_changed,1437584,Charista Limited,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6LA,4,2,-0.0738071,51.5240533
+2026-12-02,rating_changed,514556,Coban Cafe,Restaurant/Cafe/Canteen,Waltham Forest,E4 8LP,5,1,-0.0177304,51.6156074
+2026-12-02,rating_changed,1964425,Admiral,Retailers - other,Wandsworth,SW17 9NA,AwaitingInspection,Exempt,-0.167297,51.4272971
+2026-12-02,rating_changed,1931835,Champagnes & Chateaux Ltd,Manufacturers/packers,Wandsworth,SW11 3TN,AwaitingInspection,Exempt,-0.1814658,51.4668072
+2026-12-02,rating_changed,1958392,City St George's Students' Union,Retailers - other,Wandsworth,SW17 0RE,AwaitingInspection,Exempt,-0.1757211,51.426718
+2026-12-02,rating_changed,1788209,Code.194 Coffee Roasters,Manufacturers/packers,Wandsworth,SW11 3RD,AwaitingInspection,Exempt,-0.1784182,51.4674065
+2026-12-02,rating_changed,1895844,"ELMO Feed, Unit 3375",Distributors/Transporters,Wandsworth,SW18 5EB,AwaitingInspection,Exempt,-0.1989484,51.4484849
+2026-12-02,rating_changed,1662150,Entremettier Ltd,Distributors/Transporters,Wandsworth,SW8 5EN,AwaitingInspection,Exempt,,
+2026-12-02,rating_changed,1904162,Fone and Vape Southfields LTD,Distributors/Transporters,Wandsworth,SW18 5RJ,AwaitingInspection,Exempt,-0.2060327,51.4450273
+2026-12-02,rating_changed,1905589,GOMO,Distributors/Transporters,Wandsworth,"",AwaitingInspection,Exempt,-0.18941802,51.44617629
+2026-12-02,rating_changed,1885835,Hangov,Distributors/Transporters,Wandsworth,SW18 1FE,AwaitingInspection,Exempt,,
+2026-12-02,rating_changed,1573472,Kokoro,Restaurant/Cafe/Canteen,Wandsworth,SW17 9NA,5,2,-0.1663611,51.4264795
+2026-12-02,rating_changed,1877781,MMG/Panza Mia/Putcha/VP/WMS/LG,Other catering premises,Wandsworth,SW8 4DE,1,5,-0.14039,51.47488
+2026-12-02,rating_changed,1616430,Majestic Wine,Retailers - other,Wandsworth,SW11 8NP,AwaitingInspection,Exempt,-0.1482068,51.4789214
+2026-12-02,rating_changed,1572322,Mencap Homes Foundation,Caring Premises,Wandsworth,SW19,4,Exempt,,
+2026-12-02,rating_changed,1782308,Nespresso Kiosk,Retailers - other,Wandsworth,SW11 8BJ,AwaitingInspection,Exempt,,
+2026-12-02,rating_changed,1571334,Nu Moi,Other catering premises,Wandsworth,SW18,AwaitingInspection,Exempt,,
+2026-12-02,rating_changed,1931850,Nua Skin Studio,Other catering premises,Wandsworth,SW18 1TQ,AwaitingInspection,Exempt,-0.1893758,51.4595956
+2026-12-02,rating_changed,1588890,Oliver Bonas,Retailers - other,Wandsworth,SW11 1NG,5,Exempt,-0.1663934,51.4600917
+2026-12-02,rating_changed,1788207,Peppa Pig Battersea,Distributors/Transporters,Wandsworth,SW11 8BU,AwaitingInspection,Exempt,-0.145443,51.4815083
+2026-12-02,rating_changed,1572132,RIO's Piri Piri,Takeaway/sandwich shop,Wandsworth,SW17 7PG,4,2,-0.1606402,51.4354483
+2026-12-02,rating_changed,1862801,Robert Dyas,Retailers - other,Wandsworth,SW18 4TQ,AwaitingInspection,Exempt,-0.194057,51.4568936
+2026-12-02,rating_changed,1782323,SipUp - Battersea,Retailers - other,Wandsworth,SW11 3SJ,AwaitingInspection,Exempt,-0.1828002,51.4651103
+2026-12-02,rating_changed,1694002,South London Drinks And Snacks Supermarket,Retailers - other,Wandsworth,SW11 3SJ,AwaitingInspection,Exempt,-0.1828002,51.4651103
+2026-12-02,rating_changed,1693440,Spy Wines & Spirits,Retailers - other,Wandsworth,SW11 5RN,5,Exempt,-0.1518756,51.4663699
+2026-12-02,rating_changed,1684044,St Georges University Food Donations,Other catering premises,Wandsworth,SW17 0BD,AwaitingInspection,Exempt,-0.1769803,51.4366477
+2026-12-02,rating_changed,1662155,The London Herb Company,Distributors/Transporters,Wandsworth,"",AwaitingInspection,Exempt,,
+2026-12-02,rating_changed,412964,Radisson Blu Hotel - London Leicester Square,Hotel/bed & breakfast/guest house,Westminster,WC2H 7LH,5,4,-0.1296974,51.5099762
+2026-12-02,rating_changed,952022,The Ivy Soho Brasserie,Restaurant/Cafe/Canteen,Westminster,W1F 8JB,5,4,-0.1358073,51.5137341
+2026-12-02,removed,1560821,84 EXPRESS / FUSION EXPRESS BY 84,Takeaway/sandwich shop,Brent,NW9 8XG,AwaitingInspection,,-0.2595141,51.5820977
+2026-12-02,removed,1704338,9 TEA 9/Boba Stick,Takeaway/sandwich shop,Brent,HA9 8AF,AwaitingInspection,,-0.2868504,51.5537508
+2026-12-02,removed,1438043,A&M Caterers-Sabline Services LTD,Takeaway/sandwich shop,Brent,HA9 7UR,AwaitingInspection,,-0.3049804,51.5662349
+2026-12-02,removed,1630725,ACT Foundation UK - Community Kitchen,Other catering premises,Brent,HA9 7SG,AwaitingInspection,,,
+2026-12-02,removed,533808,ADAM'S BIRYANI & INDO CHINESE,Takeaway/sandwich shop,Brent,HA0 4LL,AwaitingInspection,,-0.298133,51.541495
+2026-12-02,removed,1987303,AGAN,Restaurant/Cafe/Canteen,Brent,NW6 7JR,AwaitingInspection,,-0.1998117,51.5431229
+2026-12-02,removed,533469,AL QAMAR GRILL,Takeaway/sandwich shop,Brent,NW2 3JX,AwaitingInspection,,-0.211542,51.553129
+2026-12-02,removed,1944691,ASMARA CAFE,Restaurant/Cafe/Canteen,Brent,NW10 4TD,AwaitingInspection,,-0.240637,51.533086
+2026-12-02,removed,1408515,ASTHA GROUP UK LTD,Distributors/Transporters,Brent,HA9 7NE,AwaitingInspection,,-0.3000761,51.5638709
+2026-12-02,removed,532495,Abilities Development,Caring Premises,Brent,HA3 0QH,5,,-0.293078,51.574459
+2026-12-02,removed,532248,Ablegrange Supported Living,Caring Premises,Brent,HA9 7QP,5,,-0.293825,51.558365
+2026-12-02,removed,532771,Achieve Together,Caring Premises,Brent,NW6 6RY,5,,-0.203096,51.535393
+2026-12-02,removed,1021671,Afgani Bakery Ltd,Manufacturers/packers,Brent,HA9 0HB,5,,-0.275525987148285,51.5551223754883
+2026-12-02,removed,1408499,Airlinen Limited,Retailers - other,Brent,NW9 8RW,AwaitingInspection,,-0.2598661,51.5823277
+2026-12-02,removed,1909478,Alint Dulce Rasfat,Other catering premises,Brent,NW9,AwaitingInspection,,,
+2026-12-02,removed,533897,An Pho,Takeaway/sandwich shop,Brent,NW9 6NB,AwaitingInspection,,-0.253997,51.589189
+2026-12-02,removed,532263,Aroma Lounge,Restaurant/Cafe/Canteen,Brent,HA9 7LT,AwaitingInspection,,-0.3021384,51.5619583
+2026-12-02,removed,1854853,Ashiq Foods Ltd,Retailers - other,Brent,HA0 4PE,AwaitingInspection,,-0.2987497,51.5398596
+2026-12-02,removed,533549,Ashton Lodge Care Home (Lukka Care Homes Ltd),Caring Premises,Brent,NW9 6LL,5,,-0.250271,51.585843
+2026-12-02,removed,1845622,Ayesha's Restaurant,Other catering premises,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,1770134,BaxterStorey,Restaurant/Cafe/Canteen,Brent,HA9 0AF,AwaitingInspection,,-0.2748539,51.5581973
+2026-12-02,removed,1780186,Bergice,Other catering premises,Brent,NW6,AwaitingInspection,,,
+2026-12-02,removed,1795617,Bing & Bite,Mobile caterer,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,532450,Birchwood Grange Nursing Home,Caring Premises,Brent,HA3 9UY,5,,-0.291159,51.577147
+2026-12-02,removed,1526232,"Blondies Kitchen Ltd (Unit 102-103, 109 ,  C706,  C708)",Manufacturers/packers,Brent,NW10 7QL,5,,-0.2731491,51.5300797
+2026-12-02,removed,1926908,Brewsual,Mobile caterer,Brent,NW6,AwaitingInspection,,,
+2026-12-02,removed,531718,Brook House Nursing Home - LCH Brook Ltd,Caring Premises,Brent,HA9 8UU,5,,-0.287533,51.564955
+2026-12-02,removed,533823,Bun Burger Club / House of Biryani,Takeaway/sandwich shop,Brent,HA0 1JX,AwaitingInspection,,-0.298286,51.536228
+2026-12-02,removed,532297,CAVA Centre of Excellence,Other catering premises,Brent,NW10 4JJ,AwaitingInspection,,-0.245989,51.53696
+2026-12-02,removed,833779,Cafe Delight,Restaurant/Cafe/Canteen,Brent,HA3 0AZ,5,,-0.317403,51.581644
+2026-12-02,removed,1845621,Cake Me Happie,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,532716,California Kitchen,Manufacturers/packers,Brent,HA9 8AS,5,,-0.286633,51.554735
+2026-12-02,removed,1596916,Care Expertise Group Limited,Caring Premises,Brent,HA9 6LU,4,,-0.2824432,51.5535695
+2026-12-02,removed,532387,Carrick Nursing Home,Caring Premises,Brent,HA3 0AU,5,,-0.316629,51.579161
+2026-12-02,removed,1770141,CaveroUK Limited,Other catering premises,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,1854850,Celtic Castle (Trailer),Mobile caterer,Brent,NW9,AwaitingInspection,,,
+2026-12-02,removed,1178786,Central Mandi and Mazbi Kitchens,Takeaway/sandwich shop,Brent,HA0 1NR,AwaitingInspection,,-0.291846990585327,51.5399284362793
+2026-12-02,removed,1909481,Ceylon Recepe,Takeaway/sandwich shop,Brent,HA9 7XX,AwaitingInspection,,-0.3049804,51.5662349
+2026-12-02,removed,532113,Chai & Chaat,Restaurant/Cafe/Canteen,Brent,HA3 0XS,AwaitingInspection,,-0.305045,51.586781
+2026-12-02,removed,1377453,Chaii & Spice,Restaurant/Cafe/Canteen,Brent,NW9 0FH,5,,-0.2595171,51.5933473
+2026-12-02,removed,738107,Chaiiwaryaa,Restaurant/Cafe/Canteen,Brent,NW10 4SP,AwaitingInspection,,-0.244174,51.535394
+2026-12-02,removed,1829774,Chatpata Junction,Takeaway/sandwich shop,Brent,HA0 4YA,AwaitingInspection,,-0.298316,51.550876
+2026-12-02,removed,801371,Chicken Delight- BT Frying Kitchen Limited,Takeaway/sandwich shop,Brent,HA0 1UR,AwaitingInspection,,-0.293262,51.5395
+2026-12-02,removed,1838460,Chowpaati Chaat,Takeaway/sandwich shop,Brent,HA0 2DJ,2,,-0.3001158,51.5519562
+2026-12-02,removed,1875836,Clove & Cardamom,Other catering premises,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,688503,Coco and Vanilla Cocktails,Other catering premises,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,1398257,College of North West London Willesden- Waterfall Elior,School/college/university,Brent,NW10 2XD,AwaitingInspection,,-0.243028998374939,51.5517158508301
+2026-12-02,removed,988750,Comfy Eats,Takeaway/sandwich shop,Brent,HA0 1NR,AwaitingInspection,,,
+2026-12-02,removed,1841438,Cool Planners,Takeaway/sandwich shop,Brent,NW9 6LU,AwaitingInspection,,-0.252906,51.5880426
+2026-12-02,removed,533369,Coplands Nursing Home,Caring Premises,Brent,HA0 2EN,5,,-0.306733,51.553013
+2026-12-02,removed,1415460,Costa Coffee Kenton,Restaurant/Cafe/Canteen,Brent,HA3 0AZ,5,,-0.3175442,51.5815673
+2026-12-02,removed,1921702,CrazyPops UK Ltd,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,1730351,Creative Genies,Other catering premises,Brent,HA0 2HB,AwaitingInspection,,-0.311402,51.5521731
+2026-12-02,removed,1966079,Crisis Skylight Brent,Other catering premises,Brent,NW10 4LT,AwaitingInspection,,,
+2026-12-02,removed,1854852,Crumput Cartel,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,532753,Cusina Ko,Restaurant/Cafe/Canteen,Brent,NW6 7SR,AwaitingInspection,,-0.199023,51.54176
+2026-12-02,removed,1950304,D's Delightful Bakes,Other catering premises,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,1811348,DFamilia-Paes Especiais-Homemade Special Breads,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,1921707,DIY and houseware and coffee shop,Restaurant/Cafe/Canteen,Brent,NW9 6LP,AwaitingInspection,,-0.2513029,51.5869307
+2026-12-02,removed,1667688,DUNKIN' Wembley,Restaurant/Cafe/Canteen,Brent,HA9 7BH,5,,-0.2949001,51.5533464
+2026-12-02,removed,1775123,Daisies And Dot,Other catering premises,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,532512,Dalina's,Restaurant/Cafe/Canteen,Brent,HA8 5NR,AwaitingInspection,,-0.284576,51.594056
+2026-12-02,removed,626562,Dana House,Caring Premises,Brent,NW9 0PR,5,,-0.262968,51.58676
+2026-12-02,removed,1806820,Delhi Street Food,Mobile caterer,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,1859223,Deliciously Small,Other catering premises,Brent,NW6,AwaitingInspection,,,
+2026-12-02,removed,532261,Dimensions UK Ltd,Caring Premises,Brent,HA9 8EP,5,,-0.288674,51.561851
+2026-12-02,removed,1987296,Donersty (K2),Takeaway/sandwich shop,Brent,NW2 7LN,AwaitingInspection,,-0.2383883,51.5670263
+2026-12-02,removed,1909474,DrinkBee (Unit 2065),Retailers - other,Brent,HA7 1EE,AwaitingInspection,,-0.2874621,51.5927505
+2026-12-02,removed,1687333,Dudden Hill Centre,Other catering premises,Brent,NW10 2ET,5,,-0.239243,51.5493956
+2026-12-02,removed,1581230,DumDum Donutterie,Takeaway/sandwich shop,Brent,HA9 0TG,AwaitingInspection,,-0.2842208,51.5573185
+2026-12-02,removed,1845624,Emi & Bon Ltd,Other catering premises,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,1770140,Erbil Supermarket,Retailers - supermarkets/hypermarkets,Brent,NW10 2QD,AwaitingInspection,,-0.2260111,51.5476855
+2026-12-02,removed,533312,Esso Park Royal Service Station - ACWIN LTD,Retailers - other,Brent,NW10 7BX,5,,,
+2026-12-02,removed,1582321,Europa Gaming,Retailers - other,Brent,HA9 8NF,5,,-0.2950784,51.5705786
+2026-12-02,removed,1950305,Everything Pastry,Other catering premises,Brent,NW9,AwaitingInspection,,,
+2026-12-02,removed,1203945,Fateera w Mangoosha,Restaurant/Cafe/Canteen,Brent,NW10 2PJ,AwaitingInspection,,-0.2331898,51.5474162
+2026-12-02,removed,532445,Fire Station,Restaurant/Cafe/Canteen,Brent,NW10 2HH,4,,-0.236683,51.544571
+2026-12-02,removed,532911,First Choice Care Home- Mosaic House,Caring Premises,Brent,HA0 2QD,5,,-0.323753,51.560496
+2026-12-02,removed,533021,First Choice Care Ltd - Medway House,Caring Premises,Brent,HA0 2RJ,5,,-0.3247449,51.5576699
+2026-12-02,removed,532455,Food 4 Less,Retailers - other,Brent,HA9 8PA,5,,-0.294529,51.570389
+2026-12-02,removed,532454,Food 4 Less,Retailers - supermarkets/hypermarkets,Brent,HA9 8PA,5,,-0.294529,51.570389
+2026-12-02,removed,531735,Franklyn Lodge,Caring Premises,Brent,HA9 6LS,5,,-0.281053,51.552765
+2026-12-02,removed,533020,Franklyn Lodge,Caring Premises,Brent,HA0 2LF,5,,-0.319328,51.552942
+2026-12-02,removed,531720,Franklyn Lodge,Caring Premises,Brent,HA9 9EB,5,,-0.266874,51.566036
+2026-12-02,removed,533860,Franklyn Lodge -The Farm House,Caring Premises,Brent,HA0 2NP,5,,-0.3216121,51.5600891
+2026-12-02,removed,532185,Franklyn Lodge Residental Care Home,Caring Premises,Brent,NW10 2BN,5,,-0.23328,51.544556
+2026-12-02,removed,532278,Franklyn Lodge The Bungalow-Residential Care Services Ltd,Caring Premises,Brent,HA0 4DN,5,,-0.296671,51.5491816
+2026-12-02,removed,1753666,Freads Breads,Other catering premises,Brent,NW6,AwaitingInspection,,,
+2026-12-02,removed,1671993,Freshñsmoked/the rice and stew bowl,Takeaway/sandwich shop,Brent,HA9 6JE,AwaitingInspection,,-0.271762,51.548223
+2026-12-02,removed,1913459,Fritterly,Other catering premises,Brent,HA0,AwaitingInspection,,,
+2026-12-02,removed,1921699,GJ 5 Aalupuri and Omlet Center,Takeaway/sandwich shop,Brent,HA0 4LL,0,,-0.2980438,51.5417737
+2026-12-02,removed,1648500,Go Mezze (Unit 26),Takeaway/sandwich shop,Brent,NW9 8XG,AwaitingInspection,,-0.2595141,51.5820977
+2026-12-02,removed,531867,Goan Taste Buds,Takeaway/sandwich shop,Brent,HA9 6AA,AwaitingInspection,,-0.29225,51.553433
+2026-12-02,removed,1651816,Grandpa sky juice,Mobile caterer,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,531914,Groupon Enterprises Ltd T/A Namaste Wembley,Restaurant/Cafe/Canteen,Brent,HA0 2DJ,AwaitingInspection,,-0.299779,51.551905
+2026-12-02,removed,532511,HEARTSDESSERTLOVERS,Restaurant/Cafe/Canteen,Brent,HA8 5NR,AwaitingInspection,,-0.284576,51.594056
+2026-12-02,removed,1780185,Habaryar's,Other catering premises,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,533124,Hoffman Foundation for Autism,Caring Premises,Brent,HA0 3RG,5,,-0.309662,51.566607
+2026-12-02,removed,1253230,Homeless Breakfast Ministry,Other catering premises,Brent,HA0 4LW,AwaitingInspection,,-0.297704994678497,51.5411834716797
+2026-12-02,removed,533167,Honeyrose Bakery Ltd,Manufacturers/packers,Brent,NW10 7AX,5,,-0.26359,51.534443
+2026-12-02,removed,1901659,HookNFry,Takeaway/sandwich shop,Brent,NW10 7RT,AwaitingInspection,,-0.2777934,51.5292666
+2026-12-02,removed,532652,Hot Kebab,Restaurant/Cafe/Canteen,Brent,HA9 8JU,AwaitingInspection,,-0.292343,51.562489
+2026-12-02,removed,1436666,Hungry Birdzzz  (Unit 2),Takeaway/sandwich shop,Brent,HA9 7XX,4,,-0.3049804,51.5662349
+2026-12-02,removed,533680,Icing Gems,Other catering premises,Brent,NW9,4,,,
+2026-12-02,removed,1692880,JK FOODS AND SNACKS,Takeaway/sandwich shop,Brent,HA9 7XX,AwaitingInspection,,,
+2026-12-02,removed,533806,Jade Pharmacy,Retailers - other,Brent,HA0 4LL,Exempt,,-0.298133,51.541495
+2026-12-02,removed,1838459,Jimmy's Street Food,Restaurant/Cafe/Canteen,Brent,HA0 2TE,AwaitingInspection,,-0.322893,51.555619
+2026-12-02,removed,1730357,Jubilee Court,Other catering premises,Brent,"",AwaitingInspection,,,
+2026-12-02,removed,533074,Jude House,Caring Premises,Brent,NW2 7SU,4,,-0.247447,51.563194
+2026-12-02,removed,1935013,Juices4Life,Restaurant/Cafe/Canteen,Brent,NW10 4SJ,AwaitingInspection,,-0.2464028,51.5357531
+2026-12-02,removed,533480,KHAYAL HOUSE,Restaurant/Cafe/Canteen,Brent,NW9 8UA,AwaitingInspection,,-0.262343,51.581193
+2026-12-02,removed,1104451,KOKODOO,Takeaway/sandwich shop,Brent,HA9 0JT,AwaitingInspection,,-0.2803927,51.5605177
+2026-12-02,removed,532953,Kala's Curry Paste,Other catering premises,Brent,NW2,4,,,
+2026-12-02,removed,532406,Kebab Express. / Grill&GO / Kebab Korner,Takeaway/sandwich shop,Brent,NW10 0EA,AwaitingInspection,,-0.259175,51.563234
+2026-12-02,removed,1659874,Kelaty House Propco Ltd,Retailers - other,Brent,HA9 0PE,AwaitingInspection,,-0.2751109,51.5586507
+2026-12-02,removed,531709,Kenbrook- Methodist Homes (MHA),Caring Premises,Brent,HA9 9PF,5,,-0.28216,51.565488
+2026-12-02,removed,1762365,Kumiho Cafe,Other catering premises,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,532702,Kurinji Kitchen,Takeaway/sandwich shop,Brent,HA0 3EP,AwaitingInspection,,-0.316771,51.556565
+2026-12-02,removed,532934,Lawnfield Care Home- Methodist Homes (MHA),Caring Premises,Brent,NW2 4DJ,5,,-0.21482,51.544177
+2026-12-02,removed,1885495,Loaf,Takeaway/sandwich shop,Brent,HA9 7NG,AwaitingInspection,,,
+2026-12-02,removed,1940067,London desi kitchen,Other catering premises,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,1677619,London venison,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,1987294,Look Ahead Care and Support- Food Bank,Caring Premises,Brent,NW10 8BU,AwaitingInspection,,-0.2623673,51.5443985
+2026-12-02,removed,532837,Lyon Park School Kitchen - TaylorShaw,School/college/university,Brent,HA0 4HH,AwaitingInspection,,-0.288508,51.54399
+2026-12-02,removed,1095510,M&S Lounge,Restaurant/Cafe/Canteen,Brent,NW9 6LU,AwaitingInspection,,-0.2524326,51.5879637
+2026-12-02,removed,626580,M.A.K Halal,Takeaway/sandwich shop,Brent,HA9 7HU,AwaitingInspection,,-0.296590000391006,51.5534782409668
+2026-12-02,removed,1806821,MAKOR HAYIM,Other catering premises,Brent,NW10 2QS,AwaitingInspection,,-0.231566,51.546365
+2026-12-02,removed,1824665,MEDBIKE,Restaurant/Cafe/Canteen,Brent,HA3 0XN,AwaitingInspection,,-0.30714882,51.58632855
+2026-12-02,removed,1498467,MMV,Restaurant/Cafe/Canteen,Brent,HA0 4BD,5,,-0.2972377,51.5467528
+2026-12-02,removed,1737976,Madges,Restaurant/Cafe/Canteen,Brent,NW9 0HL,AwaitingInspection,,-0.2654533,51.5951795
+2026-12-02,removed,1590408,Maharanni's Ltd,Other catering premises,Brent,HA1,AwaitingInspection,,,
+2026-12-02,removed,1987302,Maison Mère Studio,Restaurant/Cafe/Canteen,Brent,HA1 3UA,AwaitingInspection,,-0.3214878,51.5662112
+2026-12-02,removed,1866086,Maison Pichie,Mobile caterer,Brent,NW6,AwaitingInspection,,,
+2026-12-02,removed,1833955,Mapesbury School -Kedleston Group Limited,School/college/university,Brent,NW2 3BS,AwaitingInspection,,,
+2026-12-02,removed,532881,Matthew Residential Care Home,Caring Premises,Brent,NW9 0EU,5,,-0.269052,51.592659
+2026-12-02,removed,626552,Matthews Residential Home,Caring Premises,Brent,HA3 0XG,4,,-0.304717,51.585886
+2026-12-02,removed,1833954,Mayyil - Lebanese,Mobile caterer,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,532135,McDonalds,Restaurant/Cafe/Canteen,Brent,NW6 6JJ,5,,-0.195752,51.539516
+2026-12-02,removed,532632,Meera Nursing Home Ltd,Caring Premises,Brent,NW9 0QR,2,,-0.268097,51.594227
+2026-12-02,removed,532444,Metropolitan Thames Valley Housing,Caring Premises,Brent,NW10 2HS,5,,-0.238297998905182,51.5464286804199
+2026-12-02,removed,531796,Middlesex Manor Nursing Centre,Caring Premises,Brent,HA9 6DQ,5,,-0.276836,51.547542
+2026-12-02,removed,1987295,Mini Pie Co,Retailers - other,Brent,HA9 7UR,AwaitingInspection,,-0.3049804,51.5662349
+2026-12-02,removed,1957975,Mix and Blend Juices Limited,Other catering premises,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,1966078,Mmj Enterprise (Unit 1106),Retailers - other,Brent,HA7 1EE,AwaitingInspection,,-0.2874621,51.5927505
+2026-12-02,removed,532840,Mora Primary & Nursery Sch - Olive Dining Ltd,School/college/university,Brent,NW2 6TD,AwaitingInspection,,-0.225035,51.558892
+2026-12-02,removed,533411,Morleys Fried Chicken,Takeaway/sandwich shop,Brent,NW10 8SE,AwaitingInspection,,-0.249995,51.538161
+2026-12-02,removed,1950301,Mother Nature Science / MultiMix Activity Camps,Other catering premises,Brent,NW9,AwaitingInspection,,,
+2026-12-02,removed,833785,Mowchi,Restaurant/Cafe/Canteen,Brent,HA9 0TG,AwaitingInspection,,-0.282827,51.557341
+2026-12-02,removed,533099,Mr Pizza & Grill,Takeaway/sandwich shop,Brent,NW10 3JD,AwaitingInspection,,-0.216769,51.530485
+2026-12-02,removed,1905419,Mysty London,Retailers - other,Brent,HA9 8JU,AwaitingInspection,,-0.2922708,51.5627054
+2026-12-02,removed,1526223,NSAP Enterprises Ltd Multiple Brands/Atari-tei (Kitchen 4),Takeaway/sandwich shop,Brent,NW2 7JR,AwaitingInspection,,,
+2026-12-02,removed,1885493,Nanani,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,533782,New Dawn Nursery,Caring Premises,Brent,HA0 4BY,AwaitingInspection,,,
+2026-12-02,removed,533417,NewsFare,Retailers - other,Brent,NW10 8SE,AwaitingInspection,,-0.249995,51.538161
+2026-12-02,removed,533828,Nisacraft Care,Caring Premises,Brent,HA0 3NL,4,,-0.307106,51.562793
+2026-12-02,removed,1913460,Norishe,Other catering premises,Brent,NW9,AwaitingInspection,,,
+2026-12-02,removed,532782,Norwood Residential Home,Caring Premises,Brent,HA3 0PW,5,,-0.304239,51.575853
+2026-12-02,removed,1000780,Not Known,Restaurant/Cafe/Canteen,Brent,NW6 6PR,AwaitingInspection,,-0.195890992879868,51.5389137268066
+2026-12-02,removed,1978148,OAK & BEAN Coffee House,Restaurant/Cafe/Canteen,Brent,NW6 7QE,AwaitingInspection,,,
+2026-12-02,removed,1095499,OCS Ltd,Restaurant/Cafe/Canteen,Brent,NW6 5FA,5,,-0.195654004812241,51.5292816162109
+2026-12-02,removed,533741,Ogilvy Court Nursing Home (DMP Health Care),Caring Premises,Brent,HA9 9EF,5,,-0.267503,51.565038
+2026-12-02,removed,1037520,Olive Branch,Restaurant/Cafe/Canteen,Brent,NW10 4JT,AwaitingInspection,,-0.250050008296967,51.5389823913574
+2026-12-02,removed,532417,Ox & Gate Pub / Real Lahore - CRYSTAL PRO LIMITED,Pub/bar/nightclub,Brent,NW2 7HS,AwaitingInspection,,-0.23338,51.566912
+2026-12-02,removed,1730353,PHILIP'S KITCHEN LIMITED,Other catering premises,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,1950302,Palm Beach Express,Takeaway/sandwich shop,Brent,HA0 4FW,AwaitingInspection,,,
+2026-12-02,removed,1859224,PapaZu Food,Other catering premises,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,1913461,Park Royal Chaiiwala,Takeaway/sandwich shop,Brent,NW10 7GG,AwaitingInspection,,-0.2684081,51.5300188
+2026-12-02,removed,1859225,Paw Paw Cha,Mobile caterer,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,1651821,Persian Kitchen,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,1899436,Pioneer Connections Limited,Other catering premises,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,1331932,Pita Express London,Takeaway/sandwich shop,Brent,NW10 1QJ,AwaitingInspection,,-0.251517,51.559784
+2026-12-02,removed,1630724,Pizza 4 You Bistro & Cafe,Takeaway/sandwich shop,Brent,HA9 8FJ,AwaitingInspection,,-0.28603,51.5552406
+2026-12-02,removed,1486803,Pizza Expert,Takeaway/sandwich shop,Brent,HA0 4BD,AwaitingInspection,,-0.2972377,51.5467528
+2026-12-02,removed,531870,Pizza Hut Delivery (Exultant Ltd),Restaurant/Cafe/Canteen,Brent,HA9 6AA,AwaitingInspection,,-0.29225,51.553433
+2026-12-02,removed,533894,Pukka Noodles,Restaurant/Cafe/Canteen,Brent,NW9 6LU,5,,-0.252858,51.588399
+2026-12-02,removed,1700019,Puree / Leymoun / Jaffa Street,Mobile caterer,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,1917525,Quick Care Pharmacy,Retailers - other,Brent,NW2 7FS,AwaitingInspection,,,
+2026-12-02,removed,1677616,ROYAL MOOD FOOD,Restaurant/Cafe/Canteen,Brent,NW10 7AE,AwaitingInspection,,-0.2632902,51.533801
+2026-12-02,removed,532932,Randall Care Home,Caring Premises,Brent,NW2 7SU,5,,-0.247447,51.563194
+2026-12-02,removed,531848,Real Life Options,Caring Premises,Brent,HA0 2JF,5,,-0.30402,51.559637
+2026-12-02,removed,533034,Reeson Care Home,Caring Premises,Brent,HA9 8RN,5,,-0.3008853,51.57158
+2026-12-02,removed,1750590,Ricco's Woodfired Pizzas,Mobile caterer,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,1492302,Rims Nukkad,Takeaway/sandwich shop,Brent,HA0 4QD,AwaitingInspection,,-0.2973126,51.5451353
+2026-12-02,removed,1531245,Riverview Lodge - Methodist Homes (MHA),Caring Premises,Brent,NW9 8SE,5,,-0.26080797,51.56535865
+2026-12-02,removed,1389745,Roast on Rice,Takeaway/sandwich shop,Brent,NW10 7RT,AwaitingInspection,,-0.2777934,51.5292666
+2026-12-02,removed,1894955,Rotisse,Takeaway/sandwich shop,Brent,NW6 7BG,5,,-0.2109507,51.543716
+2026-12-02,removed,1926903,Rumtops Ltd,Retailers - other,Brent,HA0 1BH,AwaitingInspection,,,
+2026-12-02,removed,532485,Rushton Chemists,Retailers - other,Brent,HA3 0PS,Exempt,,-0.294993,51.572266
+2026-12-02,removed,532082,SALISBURY SUPPORT 4 AUTISM LIMITED,Caring Premises,Brent,HA0 3PS,5,,-0.313255,51.563862
+2026-12-02,removed,1917527,SAWA,Retailers - other,Brent,NW10 7QL,AwaitingInspection,,-0.2726812,51.5302526
+2026-12-02,removed,1608290,SILK ROUTE FOODS LTD / Matteo's (Unit 9),Takeaway/sandwich shop,Brent,NW2 7JR,AwaitingInspection,,-0.2383997,51.5689689
+2026-12-02,removed,1978146,SIMPLE HEALTH LTD (Unit B08),Retailers - other,Brent,HA7 1EL,AwaitingInspection,,-0.28628286,51.59325018
+2026-12-02,removed,1940061,SND ORIENTAL CATERING SERVICES LTD,Takeaway/sandwich shop,Brent,NW10 7AT,AwaitingInspection,,-0.264071,51.533928
+2026-12-02,removed,1775128,SR Kathiyawadi Vegetarian Food,Other catering premises,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,769590,SS Superstore,Retailers - supermarkets/hypermarkets,Brent,HA9 8JU,3,,-0.292343,51.562489
+2026-12-02,removed,532188,Saha Bar and Indian Restaurant,Restaurant/Cafe/Canteen,Brent,NW9 0BG,AwaitingInspection,,-0.264005,51.583781
+2026-12-02,removed,533066,Salisbury Support 4 Autism,Caring Premises,Brent,HA9 7QE,5,,-0.298137,51.558392
+2026-12-02,removed,1639472,Salisbury Support 4 Autism,Caring Premises,Brent,HA9 7QE,AwaitingInspection,,-0.2980716,51.5584283
+2026-12-02,removed,1593494,Salon Services,Retailers - other,Brent,NW9 0EQ,Exempt,,-0.26427088,51.59463626
+2026-12-02,removed,1859221,"Sangit Express,",Retailers - supermarkets/hypermarkets,Brent,HA9 6BA,AwaitingInspection,,-0.2862822,51.553131
+2026-12-02,removed,1890199,Savariya Tea Stall Ltd,Retailers - supermarkets/hypermarkets,Brent,HA0 3EL,AwaitingInspection,,-0.3155858,51.5552817
+2026-12-02,removed,801339,Savers Health & Beauty,Retailers - supermarkets/hypermarkets,Brent,NW10 2SG,5,,-0.23292,51.547131
+2026-12-02,removed,1593487,Scribbles Early Learning Centre,Caring Premises,Brent,HA1 3TD,5,,-0.3270278,51.5634756
+2026-12-02,removed,1802971,Shams Eggless Delights,Other catering premises,Brent,NW9,AwaitingInspection,,,
+2026-12-02,removed,1667682,Shan Cafe,Restaurant/Cafe/Canteen,Brent,NW9 6LP,3,,-0.2519177,51.5874614
+2026-12-02,removed,1564146,Shariff's Kitchen Ltd  (Unit 12),Takeaway/sandwich shop,Brent,NW2 7JR,AwaitingInspection,,-0.2383997,51.5689689
+2026-12-02,removed,533866,Shell Wembley Park Service Station,Retailers - supermarkets/hypermarkets,Brent,HA9 0RJ,AwaitingInspection,,-0.286491,51.55735
+2026-12-02,removed,533329,Shimla Foods,Mobile caterer,Brent,NW10 9ST,5,,-0.24407,51.547857
+2026-12-02,removed,1885494,Smash n Wingz,Takeaway/sandwich shop,Brent,HA0 3HY,AwaitingInspection,,-0.3186799,51.5621424
+2026-12-02,removed,1341076,"Smesh Burgir, Grilldo's, Diagona UK, Buble",Takeaway/sandwich shop,Brent,NW10 4NE,AwaitingInspection,,-0.2482352,51.5368506
+2026-12-02,removed,1498468,Social Thali,Takeaway/sandwich shop,Brent,HA0 4BD,5,,-0.2972377,51.5467528
+2026-12-02,removed,1377454,Sophie Grey Ltd,Other catering premises,Brent,NW6,AwaitingInspection,,,
+2026-12-02,removed,1354566,Soul Fruit,Other catering premises,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,532313,South Hampstead Cricket Club Pavilion,Other catering premises,Brent,NW6 7AR,4,,-0.221152,51.543438
+2026-12-02,removed,531722,Spring Lake,Caring Premises,Brent,HA9 9EU,5,,-0.270934,51.565134
+2026-12-02,removed,1921698,St Catherine’s Foodbank,Other catering premises,Brent,NW10 1QB,AwaitingInspection,,,
+2026-12-02,removed,532531,St Georges Church Hall,Other catering premises,Brent,HA0 2QD,5,,-0.323753,51.560496
+2026-12-02,removed,532115,St Lukes Residential Hospice- Signature Dining,Caring Premises,Brent,HA3 0YG,5,,-0.301478,51.586433
+2026-12-02,removed,1544660,St Mungo's Broadway- Caterplus Services Ltd,Caring Premises,Brent,NW6 5QW,5,,-0.194473,51.534658
+2026-12-02,removed,894429,Station 57,Pub/bar/nightclub,Brent,NW10 4UX,AwaitingInspection,,-0.246549,51.533254
+2026-12-02,removed,532946,Sudbury Care Homes,Caring Premises,Brent,HA0 3AW,5,,-0.306044,51.560296
+2026-12-02,removed,1722155,Sugar Box Bakes,Other catering premises,Brent,HA3,AwaitingInspection,,,
+2026-12-02,removed,533065,Sunrise Care,Caring Premises,Brent,HA9 7QE,5,,-0.298137,51.558392
+2026-12-02,removed,1905418,TINDAHAN KO. @Kabul Plaza,Retailers - supermarkets/hypermarkets,Brent,NW10 4LS,AwaitingInspection,,-0.2477218,51.5359527
+2026-12-02,removed,1770143,Taco Town,Takeaway/sandwich shop,Brent,NW9 6NB,AwaitingInspection,,-0.2538426,51.5892166
+2026-12-02,removed,1683637,Tarhni Foods,Other catering premises,Brent,HA0,AwaitingInspection,,,
+2026-12-02,removed,1903713,Taste On / Crazy Egg / Kefi Greek Street,Other catering premises,Brent,HA0,AwaitingInspection,,,
+2026-12-02,removed,1799336,Te Maries Cakes,Other catering premises,Brent,NW6,AwaitingInspection,,,
+2026-12-02,removed,533058,Teri M,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,1799341,The Afghan Tea Co,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,532617,The Banqueting Suite,Pub/bar/nightclub,Brent,NW10 7AS,AwaitingInspection,,-0.264339,51.534463
+2026-12-02,removed,1913465,The Cake Can,Other catering premises,Brent,NW6,AwaitingInspection,,,
+2026-12-02,removed,1128892,The Cheese Wheel,Takeaway/sandwich shop,Brent,HA9 0JT,AwaitingInspection,,-0.2803927,51.5605177
+2026-12-02,removed,1950300,The Everyday Ritual,Retailers - other,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,1815445,The Feast Table,Other catering premises,Brent,HA0,AwaitingInspection,,,
+2026-12-02,removed,1645714,The Manzil,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,1021670,The Noodle / Dragon Bowl,Takeaway/sandwich shop,Brent,NW10 7RT,AwaitingInspection,,-0.277859002351761,51.5296249389648
+2026-12-02,removed,1875838,The Soulfood House,Other catering premises,Brent,HA0,AwaitingInspection,,,
+2026-12-02,removed,1833956,"The Spanish Chef,Soiree Catering,The Richmond Catering,Toast",Mobile caterer,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,1630723,The food bandits,Takeaway/sandwich shop,Brent,HA9 0AT,AwaitingInspection,,-0.272808,51.56098
+2026-12-02,removed,1909479,Three Fifteen Bakery,Other catering premises,Brent,NW6,AwaitingInspection,,,
+2026-12-02,removed,532016,Tony Page,Mobile caterer,Brent,NW10 2DY,5,,-0.243626,51.549289
+2026-12-02,removed,1838457,Tony's ices,Mobile caterer,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,533000,Tower House,Caring Premises,Brent,NW10 2HP,5,,-0.2383,51.544901
+2026-12-02,removed,1799342,Town and Country Nuts,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,533755,Trelawny Flavours,Restaurant/Cafe/Canteen,Brent,NW10 1BD,AwaitingInspection,,-0.240875,51.550686
+2026-12-02,removed,1415462,Tsehay Ethiopian Restaurant,Restaurant/Cafe/Canteen,Brent,NW6 7RL,AwaitingInspection,,-0.202272327177551,51.5408281925491
+2026-12-02,removed,533544,Tudor Gardens Residential Care,Caring Premises,Brent,NW9 8RL,5,,-0.263705,51.566655
+2026-12-02,removed,1935012,Uptown Pizza & Parms,Takeaway/sandwich shop,Brent,NW10 0AA,AwaitingInspection,,-0.249365,51.5592499
+2026-12-02,removed,1318199,Veg Chennai Srilalitha Restaurant,Restaurant/Cafe/Canteen,Brent,HA0 4BP,2,,-0.2968704,51.5453897
+2026-12-02,removed,1712516,Vegetarian Brown Girls,Other catering premises,Brent,NW2,AwaitingInspection,,,
+2026-12-02,removed,1663552,Vonder UK LTD,Other catering premises,Brent,HA9 0PP,AwaitingInspection,,-0.2791437,51.5618842
+2026-12-02,removed,532526,Voyage,Caring Premises,Brent,HA9 7NZ,5,,-0.297858,51.561247
+2026-12-02,removed,626529,Voyage,Caring Premises,Brent,HA9 9NA,5,,-0.278212,51.5665
+2026-12-02,removed,532980,Voyage Care Residential Care Home,Caring Premises,Brent,NW6 7AS,5,,-0.219918,51.543995
+2026-12-02,removed,532594,WM.N. Gimmack,Retailers - other,Brent,NW2 4NH,Exempt,,-0.221129,51.54957
+2026-12-02,removed,1722158,Warzone Gear LTD,Mobile caterer,Brent,HA9,AwaitingInspection,,,
+2026-12-02,removed,532371,Wembley Sailing Club Welsh Harp,Other catering premises,Brent,NW9 8SA,5,,-0.259899,51.565816
+2026-12-02,removed,532995,Wicked Wings,Restaurant/Cafe/Canteen,Brent,HA3 0AN,4,,-0.318363,51.581047
+2026-12-02,removed,1957973,Willesden Trade Hall Charity,Other catering premises,Brent,NW10 2JR,AwaitingInspection,,-0.241168,51.548317
+2026-12-02,removed,1560817,Wraps & Wings Brent Cross Multiple Brands,Takeaway/sandwich shop,Brent,NW2 7JR,AwaitingInspection,,-0.2381251,51.5693514
+2026-12-02,removed,1789011,Yum See Ltd,Other catering premises,Brent,NW10,AwaitingInspection,,,
+2026-12-02,removed,1909477,ZEINA,Other catering premises,Brent,NW9,AwaitingInspection,,,
+2026-12-02,removed,1901815,Zabranz Ltd,Other catering premises,Brent,HA0,AwaitingInspection,,,
+2026-12-02,removed,1990272,Excellence Glo Nursery,School/college/university,Enfield,EN2 6AN,AwaitingInspection,,,
+2026-12-02,removed,1416876,"Hertfordshire Catering, St Monicas Sch Kitchen",Restaurant/Cafe/Canteen,Enfield,N14 7HE,5,,-0.120451,51.62306
+2026-12-02,removed,1595372,N21 News & Booze,Retailers - other,Enfield,N21 2AD,1,,-0.090791,51.63616
+2026-12-02,removed,1981725,SM MEAT LTD,Other catering premises,Enfield,N9 8,AwaitingInspection,,,
+2026-12-02,removed,2008323,BLOSSOM,Retailers - other,Kingston-Upon-Thames,KT3 4BY,AwaitingInspection,,-0.2567757,51.4023393
+2026-12-02,removed,1798741,Fish Bar Kingston,Takeaway/sandwich shop,Kingston-Upon-Thames,KT2 5JF,4,,-0.296811014413834,51.4186744689941
+2026-12-02,removed,2006233,Harshfoods,Importers/Exporters,Kingston-Upon-Thames,KT1,AwaitingInspection,,,
+2026-12-02,removed,2008328,Jollof Haven Nigerian Restaurant And Bar,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT6 7AQ,AwaitingInspection,,-0.2933341,51.3844447
+2026-12-02,removed,1959541,Maaz Kettering,Mobile caterer,Kingston-Upon-Thames,KT6 7RD,AwaitingInspection,,-0.2928866,51.3761097
+2026-12-02,removed,2010750,The London Chef Sisters,Other catering premises,Kingston-Upon-Thames,KT5,AwaitingInspection,,,
+2026-12-02,removed,1748053,Aba's kitchen,Takeaway/sandwich shop,Southwark,SE17 2DH,4,,-0.092383,51.488898
+2026-12-02,removed,1533678,Buddha taste,Restaurant/Cafe/Canteen,Southwark,SE1 2HG,5,,-0.0741473,51.5002822
+2026-12-02,removed,1130750,Creams cafe london bridge,Restaurant/Cafe/Canteen,Southwark,SE1 2SY,5,,-0.0795019,51.5031489
+2026-12-02,removed,1979960,Dahdas,Takeaway/sandwich shop,Southwark,SE16 3DH,AwaitingInspection,,-0.0600309,51.4849325
+2026-12-02,removed,1870143,Gather & gather boxed cpu @ bermondsey,Other catering premises,Southwark,SE16 3DH,5,,-0.0600309,51.4849325
+2026-12-02,removed,1776772,Gkss limited t/a oseyo,Retailers - supermarkets/hypermarkets,Southwark,SE1 9SU,5,,-0.088313,51.505963
+2026-12-02,removed,1655830,Howden group services,Restaurant/Cafe/Canteen,Southwark,SE16 3DH,5,,-0.0622882,51.4847177
+2026-12-02,removed,364302,Ozzie's cafe,Restaurant/Cafe/Canteen,Southwark,SE1 5TY,3,,-0.08113,51.490351
+2026-12-02,removed,1965221,Peckham fish limited,Retailers - other,Southwark,SE15 5EX,0,,-0.069169,51.471369
+2026-12-02,removed,1974415,Rebloom again,Manufacturers/packers,Southwark,SE23,AwaitingInspection,,,
+2026-12-02,removed,1808823,The dominican house,Other catering premises,Southwark,SE1 5TY,3,,-0.0805827,51.490107
+2026-12-02,removed,1087590,Yen burger,Restaurant/Cafe/Canteen,Southwark,SE1 1RQ,3,,-0.0906535,51.504554
+2026-12-02,removed,1495938,Al Wahab Sweets And Savouries,Retailers - other,Sutton,SM6 9BN,3,,-0.1409608,51.3590964
+2026-12-02,removed,1829168,Bandons Corner Cafe,Restaurant/Cafe/Canteen,Sutton,SM6 9BT,5,,-0.138951,51.359352
+2026-12-02,removed,1374034,Independent Catering At Green Lane Primary School,School/college/university,Sutton,KT4 8AS,5,,-0.2359742,51.3872541
+2026-12-02,removed,838988,Marie's Burger Van,Takeaway/sandwich shop,Sutton,"",5,,,
+2026-12-02,removed,1658791,Nana Bs,Restaurant/Cafe/Canteen,Sutton,SM5 2DW,5,,-0.1675419,51.372616
+2026-12-02,removed,2006205,Quiet Daily Limited,Other catering premises,Sutton,KT4,Exempt,,,
+2026-12-02,removed,1302849,Starbucks Coffee,Restaurant/Cafe/Canteen,Sutton,KT4 8HQ,5,,-0.2435477,51.37976
+2026-12-02,removed,1577261,Tadashi Sushi Takeaway,Takeaway/sandwich shop,Sutton,CR0 4PJ,5,,-0.1316711,51.3678863
