@@ -1,0 +1,161 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-04,new,1884025,Bababoom,Restaurant/Cafe/Canteen,Islington,N1 0PS,,4,-0.1063923,51.5343414
+2026-12-04,new,2021664,Dip & Sip Meze Bar,Takeaway/sandwich shop,Islington,N1 9DT,,AwaitingInspection,-0.1206143,51.5317733
+2026-12-04,new,2021659,House Long Drink,Manufacturers/packers,Islington,N7 8LT,,AwaitingInspection,-0.1067873,51.5480975
+2026-12-04,new,2021660,Kababz Grill,Takeaway/sandwich shop,Islington,N7 8XH,,AwaitingInspection,-0.1145829,51.5433941
+2026-12-04,new,2021662,King's Dabang,Restaurant/Cafe/Canteen,Islington,WC1X 9DS,,AwaitingInspection,-0.1164076,51.530294
+2026-12-04,new,2021661,Pho 71,Restaurant/Cafe/Canteen,Islington,N7 8JZ,,AwaitingInspection,,
+2026-12-04,new,2021656,Picnic,Restaurant/Cafe/Canteen,Islington,N16 9PX,,AwaitingInspection,-0.0859573,51.5515988
+2026-12-04,new,2021658,Ristorante Paolino,Restaurant/Cafe/Canteen,Islington,EC1V 7DT,,AwaitingInspection,,
+2026-12-04,new,2021657,Tinseltown / King of Wings / Dog 'N' Bun,Restaurant/Cafe/Canteen,Islington,EC1V 9BD,,AwaitingInspection,-0.0927766,51.5247863
+2026-12-04,new,2021663,Tune (HCA),Retailers - other,Islington,N5 1,,AwaitingInspection,,
+2026-12-04,new,1985008,Aiozone Bogra Sweets,Retailers - other,Newham,E6 1AE,,3,0.0360016,51.5368296
+2026-12-04,new,2021652,B Kitchen,Takeaway/sandwich shop,Newham,E16 1BL,,AwaitingInspection,0.0193009,51.5083321
+2026-12-04,new,2021650,Bagel 77 Ltd,Restaurant/Cafe/Canteen,Newham,E13 0RA,,AwaitingInspection,0.0266315,51.5374504
+2026-12-04,new,2021646,Dr Richards Natural Remedies,Other catering premises,Newham,E16,,AwaitingInspection,,
+2026-12-04,new,2021655,Drive In Burgers Limited,Takeaway/sandwich shop,Newham,E6 3BA,,AwaitingInspection,0.0515821,51.532412
+2026-12-04,new,2021648,Galyons Royal Docks,Hotel/bed & breakfast/guest house,Newham,E16 2QS,,AwaitingInspection,0.073088,51.506808
+2026-12-04,new,1931463,GoPuff,Distributors/Transporters,Newham,E15 1DN,,3,-0.0024651,51.547716
+2026-12-04,new,2021645,Hospirality Group,Other catering premises,Newham,E15,,AwaitingInspection,,
+2026-12-04,new,2021654,Jo Jo Seafood,Retailers - other,Newham,E12 6SB,,AwaitingInspection,0.0509609989821911,51.5409736633301
+2026-12-04,new,2011166,Khawmali - Fresh Coconut & Drink,Retailers - other,Newham,E15 1XA,,AwaitingInspection,,
+2026-12-04,new,2021653,Lahori Nihaari,Takeaway/sandwich shop,Newham,E6 1AE,,AwaitingInspection,0.036159,51.53696
+2026-12-04,new,1973515,Malai Cha Co - Container 2,Takeaway/sandwich shop,Newham,E6 1AE,,3,0.0360016,51.5368296
+2026-12-04,new,2021649,Mamboz BBQ,Takeaway/sandwich shop,Newham,E12 6BU,,AwaitingInspection,0.0542908,51.5528681
+2026-12-04,new,2021643,Masala Food Junction,Other catering premises,Newham,E7 0,,AwaitingInspection,,
+2026-12-04,new,1984404,Mei's Memo,Other catering premises,Newham,E15,,AwaitingInspection,,
+2026-12-04,new,2021647,Send It Coffee Co.,Other catering premises,Newham,E16,,AwaitingInspection,,
+2026-12-04,new,2021651,The Banh Mi,Mobile caterer,Newham,E12,,AwaitingInspection,,
+2026-12-04,new,1987644,Twist & Taste,Takeaway/sandwich shop,Newham,E6 1AE,,3,0.0360016,51.5368296
+2026-12-04,new,2021627,Norfolk Rustic Baker,Other catering premises,Richmond-Upon-Thames,SW15,,AwaitingInspection,,
+2026-12-04,new,2021628,Petal & Pastry,Other catering premises,Richmond-Upon-Thames,TW10,,AwaitingInspection,,
+2026-12-04,new,2021672,ARS Developments Ltd,Retailers - other,Tower Hamlets,E1 1JU,,5,-0.0628639,51.5172993
+2026-12-04,new,2021665,Airsoft,Pub/bar/nightclub,Tower Hamlets,E1 1LP,,4,,
+2026-12-04,new,2021674,B Kitchen,Takeaway/sandwich shop,Tower Hamlets,E1W 1LE,,AwaitingInspection,,
+2026-12-04,new,2021670,Cafe Rosh,Restaurant/Cafe/Canteen,Tower Hamlets,E3 5ES,,5,-0.030357,51.532665
+2026-12-04,new,2021666,Dar Assila,Other catering premises,Tower Hamlets,E14,,AwaitingInspection,,
+2026-12-04,new,194734,Hotel Chocolat,Retailers - other,Tower Hamlets,E14 5EQ,,5,-0.016306,51.504632
+2026-12-04,new,2021675,Lazeez Bites,Other catering premises,Tower Hamlets,E1 5,,AwaitingInspection,,
+2026-12-04,new,2021667,Leva,Restaurant/Cafe/Canteen,Tower Hamlets,E2 6DG,,AwaitingInspection,-0.0711741,51.5249543
+2026-12-04,new,2021671,Nyla's Kitchen,Other catering premises,Tower Hamlets,E3 4,,AwaitingInspection,,
+2026-12-04,new,1992823,The Sushi Co,Restaurant/Cafe/Canteen,Tower Hamlets,E3 4QS,,AwaitingInspection,-0.036676,51.5246245
+2026-12-04,new,2021673,Toast E2,Restaurant/Cafe/Canteen,Tower Hamlets,E2 0AA,,AwaitingInspection,-0.0676888,51.525895
+2026-12-04,new,2021668,Underpractice,Restaurant/Cafe/Canteen,Tower Hamlets,E1 5QU,,AwaitingInspection,,
+2026-12-04,new,2021669,Wellbeing Space,Retailers - other,Tower Hamlets,E2 0HB,,AwaitingInspection,,
+2026-12-04,new,2021626,Greggs plc,Retailers - other,Wandsworth,SW11 1SA,,AwaitingInspection,-0.1685459,51.4637015
+2026-12-04,new,2021625,You Me Sushi - Southside,Restaurant/Cafe/Canteen,Wandsworth,SW18 4TF,,AwaitingInspection,-0.193478,51.454295
+2026-12-04,rating_changed,1834984,Chicken Cottage,Takeaway/sandwich shop,Barnet,NW9 6AG,3,4,-0.240122,51.578398
+2026-12-04,rating_changed,571647,Mems Cafe,Restaurant/Cafe/Canteen,Camden,NW5 2TJ,5,0,-0.141189,51.550399
+2026-12-04,rating_changed,1960262,OUM,Restaurant/Cafe/Canteen,Camden,NW1 4EL,AwaitingInspection,4,-0.1440276,51.5289806
+2026-12-04,rating_changed,425624,Turan Mediterranean / King of Falafel,Takeaway/sandwich shop,Camden,EC1N 7TS,AwaitingInspection,0,-0.1103124,51.521509
+2026-12-04,rating_changed,2014137,Haji And Sons,Retailers - other,Croydon,CR0 2RL,AwaitingInspection,2,-0.10818599909544,51.3833389282227
+2026-12-04,rating_changed,1990913,Whisk The Wonders,Other catering premises,Croydon,CR2,AwaitingInspection,4,,
+2026-12-04,rating_changed,1963307,Neeya Halal Meat,Retailers - other,Ealing,W7 1HA,AwaitingInspection,4,-0.337222,51.515367
+2026-12-04,rating_changed,1032672,Sam's Chicken,Takeaway/sandwich shop,Ealing,W5 4QP,5,3,-0.305643,51.498468
+2026-12-04,rating_changed,742034,Cockfoster's SF Connect,Retailers - other,Enfield,EN4 0DZ,5,4,-0.149929,51.652034
+2026-12-04,rating_changed,971382,The Family Crab,Restaurant/Cafe/Canteen,Enfield,EN1 4JU,3,1,-0.057975,51.66045
+2026-12-04,rating_changed,1732121,Union Bar & Restaurant,Restaurant/Cafe/Canteen,Enfield,N13 4PP,3,4,-0.1124767,51.6190229
+2026-12-04,rating_changed,694920,Pizza Inn,Takeaway/sandwich shop,Greenwich,SE18 6DN,4,3,0.0640493,51.4937308
+2026-12-04,rating_changed,2016221,Fresh & Halal Meat Ltd,Retailers - other,Hillingdon,UB4 0RY,AwaitingInspection,3,-0.4131058,51.5198984
+2026-12-04,rating_changed,1989224,MDX CASH AND CARRY,Retailers - other,Hillingdon,UB3 1DA,AwaitingInspection,1,-0.4320224,51.508217
+2026-12-04,rating_changed,1354704,Moonlight Delight,Takeaway/sandwich shop,Hillingdon,UB4 8HZ,4,3,-0.437367,51.525817
+2026-12-04,rating_changed,1985965,Nasi Isda,Takeaway/sandwich shop,Hillingdon,UB8 1LA,AwaitingInspection,4,-0.478066,51.545577
+2026-12-04,rating_changed,1985976,Simba Bru Coffee Uxbridge,Takeaway/sandwich shop,Hillingdon,UB8 1AB,AwaitingInspection,4,,
+2026-12-04,rating_changed,491051,Nass Fast Foods,Takeaway/sandwich shop,Hounslow,TW5 0BY,1,0,-0.364569,51.4786944
+2026-12-04,rating_changed,1745241,Aha! (HCA),Other catering premises,Islington,N19,5,AwaitingInspection,,
+2026-12-04,rating_changed,1973825,Bar Gemišt @ Back,Restaurant/Cafe/Canteen,Islington,N7 8HS,AwaitingInspection,5,,
+2026-12-04,rating_changed,417168,Central Station Public House,Pub/bar/nightclub,Islington,N1 9SE,4,5,,
+2026-12-04,rating_changed,1582725,D'S KITCHEN,Restaurant/Cafe/Canteen,Islington,N7 6JD,1,5,-0.1212527,51.5593281
+2026-12-04,rating_changed,1986653,Dalson cafe,Restaurant/Cafe/Canteen,Islington,N7 7PX,1,AwaitingInspection,-0.1110809,51.5617905
+2026-12-04,rating_changed,1986669,El Camino Espresso (MCA),Mobile caterer,Islington,N7 6BD,AwaitingInspection,5,,
+2026-12-04,rating_changed,1015191,Emparo Peri Peri & Happy Days Pizza,Takeaway/sandwich shop,Islington,N4 2DW,3,2,-0.1035479,51.563917
+2026-12-04,rating_changed,1582728,Giacco's Wine Bar,Restaurant/Cafe/Canteen,Islington,N5 1HA,1,4,-0.0988381,51.5599109
+2026-12-04,rating_changed,1680815,Hollow Rocks,Restaurant/Cafe/Canteen,Islington,N1 2SA,5,AwaitingInspection,,
+2026-12-04,rating_changed,2001465,Papa John's Pizza,Takeaway/sandwich shop,Islington,N19 3JH,AwaitingInspection,5,-0.1329,51.5651973
+2026-12-04,rating_changed,1984491,Taro Japanese Restaurant,Restaurant/Cafe/Canteen,Islington,N7 0RN,AwaitingInspection,5,-0.1182934,51.5565739
+2026-12-04,rating_changed,483447,Jerk Island Caribbean,Takeaway/sandwich shop,Lambeth,SW9 8SA,5,3,-0.102242,51.466199
+2026-12-04,rating_changed,1932841,Maka Peruvian Cuisine,Restaurant/Cafe/Canteen,Lambeth,SW9 6BS,2,4,-0.1122473,51.4788966
+2026-12-04,rating_changed,1598875,Costcutter,Retailers - other,Lewisham,SE6 2PG,3,1,-0.017376,51.434156
+2026-12-04,rating_changed,2006483,Papa Johns,Takeaway/sandwich shop,Lewisham,SE8 5BZ,AwaitingInspection,3,-0.032303,51.48385
+2026-12-04,rating_changed,578966,Lidl,Retailers - supermarkets/hypermarkets,Merton,SM4 5LN,2,5,-0.1936931,51.401401
+2026-12-04,rating_changed,1174633,Tabaq Caterers,Other catering premises,Merton,CR4 2AJ,1,5,-0.1515989,51.4170506
+2026-12-04,rating_changed,987104,Costa Coffee,Restaurant/Cafe/Canteen,Newham,E16 1ZF,4,5,0.0078695,51.5148595
+2026-12-04,rating_changed,1018811,London Stadium - Delaware North CPU,Other catering premises,Newham,E20 2ST,5,Exempt,-0.0164033,51.5386361
+2026-12-04,rating_changed,1585035,Mems Cafe London,Restaurant/Cafe/Canteen,Newham,E15 3EU,4,5,0.014793,51.532482
+2026-12-04,rating_changed,1987665,PF Chang's,Restaurant/Cafe/Canteen,Newham,E20 1ET,AwaitingInspection,5,-0.0063590002246201,51.5443458557129
+2026-12-04,rating_changed,1078117,R D Dabeli,Takeaway/sandwich shop,Newham,E13 0QU,0,5,0.0331498,51.5377871
+2026-12-04,rating_changed,830632,TG Jones,Retailers - other,Newham,E20 1EH,3,5,-0.0063590002246201,51.5443458557129
+2026-12-04,rating_changed,2007382,Wayfresh Group Limited,Other catering premises,Newham,E16,AwaitingInspection,5,,
+2026-12-04,rating_changed,443901,Belgique Wanstead (production),Manufacturers/packers,Redbridge,E11 2PU,1,3,0.0259104,51.5751152
+2026-12-04,rating_changed,444178,Gourmet Buffet,Restaurant/Cafe/Canteen,Redbridge,IG1 4PG,1,3,0.069294,51.560437
+2026-12-04,rating_changed,1902184,Gardener Nurseries Group Ltd,Other catering premises,Richmond-Upon-Thames,TW9 3AH,4,5,-0.2877677,51.48552
+2026-12-04,rating_changed,1704075,JoJo's Peri Peri,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW9 2ND,2,5,-0.3015847,51.4636798
+2026-12-04,rating_changed,1574802,Tide Tables Cafe,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW9 1TH,1,5,,
+2026-12-04,rating_changed,1640082,Greenfield butchers,Retailers - other,Southwark,SE17 2DN,5,3,-0.0940567,51.4879188
+2026-12-04,rating_changed,739764,La cabana,Restaurant/Cafe/Canteen,Southwark,SE1 4AG,0,3,-0.091824,51.494357
+2026-12-04,rating_changed,1651355,Fresh Fish,Retailers - other,Sutton,SM5 1AG,5,4,-0.188515,51.383114
+2026-12-04,rating_changed,1154796,Rosehill Halal Meat Ltd,Retailers - other,Sutton,SM5 1AG,5,2,-0.188515,51.383114
+2026-12-04,rating_changed,1967201,"Biang, Xian, Katsu, Bulbap, Seoul, Clay",Other catering premises,Tower Hamlets,E14 8SH,AwaitingInspection,5,-0.0250538,51.4981345
+2026-12-04,rating_changed,2001565,"Bombaychino Indo Chinese Fusion, Bombaychino (Indo Chinese Fusion)",Other catering premises,Tower Hamlets,E14 8LW,AwaitingInspection,5,-0.026261,51.499027
+2026-12-04,rating_changed,2013374,Bowl n Soul,Mobile caterer,Tower Hamlets,E14,AwaitingInspection,5,,
+2026-12-04,rating_changed,2001561,Breddos Tacos,Restaurant/Cafe/Canteen,Tower Hamlets,E14 5HZ,AwaitingInspection,5,-0.0202962,51.5057611
+2026-12-04,rating_changed,1914185,Canary House (Dorsett Canary Wharf restaurant),Restaurant/Cafe/Canteen,Tower Hamlets,E14 9TP,AwaitingInspection,5,-0.0228524,51.500975
+2026-12-04,rating_changed,85587,Chez Elles,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6PU,4,5,-0.0716982,51.518695
+2026-12-04,rating_changed,1570323,Clays,Pub/bar/nightclub,Tower Hamlets,E14 4QJ,4,5,-0.0234988,51.506013
+2026-12-04,rating_changed,1811358,Dead Pedro's,Pub/bar/nightclub,Tower Hamlets,E3 3AA,2,4,-0.020342,51.527892
+2026-12-04,rating_changed,2007937,Gourmet Sushi,Restaurant/Cafe/Canteen,Tower Hamlets,E14 5NY,AwaitingInspection,5,,
+2026-12-04,rating_changed,1987966,Huainan Beef Soup,Takeaway/sandwich shop,Tower Hamlets,E14 9RP,AwaitingInspection,5,-0.017871,51.496142
+2026-12-04,rating_changed,770210,Leman Street Tavern,Pub/bar/nightclub,Tower Hamlets,E1 8PT,4,5,-0.0683391,51.5129203
+2026-12-04,rating_changed,1941913,OITIJ-JO Kitchen,Other catering premises,Tower Hamlets,E1 6AB,3,5,-0.0722605,51.516624
+2026-12-04,rating_changed,679403,Pro Pizza,Takeaway/sandwich shop,Tower Hamlets,E14 7HG,2,AwaitingInspection,-0.029073,51.512338
+2026-12-04,rating_changed,1527338,Shoyu Cafe,Restaurant/Cafe/Canteen,Tower Hamlets,E3 4TN,1,5,-0.0340236,51.5233184
+2026-12-04,rating_changed,1965395,Subway,Restaurant/Cafe/Canteen,Tower Hamlets,E14 4HD,AwaitingInspection,5,-0.0255346,51.5059214
+2026-12-04,rating_changed,2001568,SushiDog,Restaurant/Cafe/Canteen,Tower Hamlets,E14 5EQ,AwaitingInspection,5,-0.0162951,51.5045954
+2026-12-04,rating_changed,726294,Tops Pizza,Takeaway/sandwich shop,Tower Hamlets,E14 8EZ,4,3,-0.0276826,51.5114964
+2026-12-04,rating_changed,2001560,Vacherin @ BP Canary Wharf,Other catering premises,Tower Hamlets,E14 5HS,AwaitingInspection,5,-0.020335,51.50577
+2026-12-04,rating_changed,2001566,ZhaoJ & Tea,Restaurant/Cafe/Canteen,Tower Hamlets,E14 9RP,AwaitingInspection,5,-0.0185026,51.4962553
+2026-12-04,rating_changed,514463,Francis Road Supermarket,Retailers - other,Waltham Forest,E10 6NT,3,1,-0.0059315,51.5640967
+2026-12-04,rating_changed,1042181,Simge Food Centre,Retailers - other,Waltham Forest,E11 3HU,3,1,0.0054434,51.5533993
+2026-12-04,rating_changed,1984333,Townly Local,Retailers - other,Waltham Forest,E17 7HA,AwaitingInspection,3,-0.034317,51.5814007
+2026-12-04,rating_changed,1267511,Wake Cup,Restaurant/Cafe/Canteen,Waltham Forest,E4 7BE,5,1,0.0057821,51.6322397
+2026-12-04,rating_changed,1877800,GAP,Other catering premises,Wandsworth,SW12 9AG,1,4,-0.1498627,51.4462703
+2026-12-04,rating_changed,1865281,Jimmy Garcia Catering,Other catering premises,Wandsworth,SW17 0AR,2,5,-0.1881584,51.4334127
+2026-12-04,rating_changed,1805677,Malcolm Ryan Studios Ltd,Other catering premises,Wandsworth,SW17 0BA,2,5,-0.1891526,51.433075
+2026-12-04,rating_changed,1571621,Sams Chicken,Takeaway/sandwich shop,Wandsworth,SW17 0RN,3,5,-0.1690888,51.4273661
+2026-12-04,rating_changed,1572255,South Thames College,School/college/university,Wandsworth,SW18 2PP,2,5,,
+2026-12-04,rating_changed,1856124,Steakburger and Chicken Ltd,Other catering premises,Wandsworth,SW18 5JL,3,5,-0.199503,51.4482276
+2026-12-04,rating_changed,1857971,Wheatsheaf,Pub/bar/nightclub,Wandsworth,SW17 7PG,2,5,-0.1600981,51.4356916
+2026-12-04,rating_changed,1199174,Banh Mi Bay,Restaurant/Cafe/Canteen,Westminster,W1T 1NF,4,1,-0.1351879,51.5180941
+2026-12-04,rating_changed,1982105,Blue Note London,Restaurant/Cafe/Canteen,Westminster,WC2N 4EJ,AwaitingInspection,3,-0.1267092,51.5104501
+2026-12-04,rating_changed,1689928,The Rug Cafe,Restaurant/Cafe/Canteen,Westminster,W9 3RG,1,4,-0.1979025,51.523193
+2026-12-04,removed,1658970,Kanji,Takeaway/sandwich shop,Croydon,CR0 1LD,5,,-0.0951249971985817,51.3746376037598
+2026-12-04,removed,1865814,Dal Piccolo,Restaurant/Cafe/Canteen,Islington,EC1V 7DT,4,,-0.0996751,51.5259864
+2026-12-04,removed,1738405,Kokkiri Ricedog,Restaurant/Cafe/Canteen,Islington,N7 8JZ,5,,-0.1057206,51.5473878
+2026-12-04,removed,1731078,LittleBaoBoy Sugoi Kofuku Japanified,Restaurant/Cafe/Canteen,Islington,EC1V 8AP,4,,-0.0972046,51.5271514
+2026-12-04,removed,1315077,Meals For The NHS,Other catering premises,Islington,N19 5NF,5,,-0.1390663,51.5664823
+2026-12-04,removed,1917412,SoulFood Kitchen,Takeaway/sandwich shop,Islington,N19 4HT,AwaitingInspection,,-0.1188922,51.5640923
+2026-12-04,removed,1776955,Super Kitchen,Restaurant/Cafe/Canteen,Islington,N4 3PX,1,,-0.1115123,51.5687937
+2026-12-04,removed,1971515,V80 Caffe / V80 Cafe Ltd,Mobile caterer,Islington,EC1V 2NJ,AwaitingInspection,,-0.0884185,51.5266127
+2026-12-04,removed,1421956,Yori King's Cross,Restaurant/Cafe/Canteen,Islington,WC1X 9DS,5,,-0.1164076,51.530294
+2026-12-04,removed,200106,The Garratt And Gauge,Pub/bar/nightclub,Merton,SW19 3TA,5,,-0.2051686,51.419829
+2026-12-04,removed,375786,Wimbledon Racquets & Fitness Club Ltd,Pub/bar/nightclub,Merton,SW19 4HD,2,,,
+2026-12-04,removed,1957851,Chamigos Upton Park Ltd,Restaurant/Cafe/Canteen,Newham,E6 1AE,4,,0.0360016,51.5368296
+2026-12-04,removed,2007378,Crafted Bites,Other catering premises,Newham,E12,AwaitingInspection,,,
+2026-12-04,removed,1998621,Elena,Other catering premises,Newham,E16,AwaitingInspection,,,
+2026-12-04,removed,1870289,Famous Brew Cafe,Restaurant/Cafe/Canteen,Newham,E13 0RA,3,,0.0266315,51.5374504
+2026-12-04,removed,1964388,Forest Gate PFC,Takeaway/sandwich shop,Newham,E7 9HA,3,,0.024182,51.546521
+2026-12-04,removed,962559,Galyons,Hotel/bed & breakfast/guest house,Newham,E16 2QS,5,,0.073088,51.506808
+2026-12-04,removed,1542675,Lahori Nihaari London,Restaurant/Cafe/Canteen,Newham,E6 1AE,3,,0.036159,51.53696
+2026-12-04,removed,2001230,Ruchi,Takeaway/sandwich shop,Newham,E12 6SJ,0,,0.050334,51.541156
+2026-12-04,removed,2001235,Rumaan,Other catering premises,Newham,E12,AwaitingInspection,,,
+2026-12-04,removed,1574146,The Swan,Pub/bar/nightclub,Richmond-Upon-Thames,KT1 4DB,5,,-0.310782,51.4125901
+2026-12-04,removed,41741,A R S Cash & Carry,Retailers - other,Tower Hamlets,E1 1JU,5,,-0.065996,51.517107
+2026-12-04,removed,1919143,AGL Airsoft,Pub/bar/nightclub,Tower Hamlets,E1 8BS,4,,-0.0684024,51.512819
+2026-12-04,removed,1917006,Han Kazan,Other catering premises,Tower Hamlets,E1 6RL,AwaitingInspection,,-0.071697,51.519638
+2026-12-04,removed,1786985,Ko Chi,Takeaway/sandwich shop,Tower Hamlets,E1,AwaitingInspection,,-0.0720541,51.5203107
+2026-12-04,removed,1582009,Mo's Shack,Restaurant/Cafe/Canteen,Tower Hamlets,E2 6DG,2,,-0.0711741,51.5249543
+2026-12-04,removed,1919145,Olive Dining Ltd,Other catering premises,Tower Hamlets,E1 2DA,AwaitingInspection,,-0.061012,51.514984
+2026-12-04,removed,1802806,Pete Kastanis,Pub/bar/nightclub,Tower Hamlets,E2 6EG,5,,-0.066666,51.524088
+2026-12-04,removed,1987974,Pro Pizza,Other catering premises,Tower Hamlets,E14 7HG,AwaitingInspection,,-0.029073,51.512338
+2026-12-04,removed,76074,Taylor Shaw,School/college/university,Tower Hamlets,E1 4SD,5,,-0.042765,51.518359
+2026-12-04,removed,1955459,The True Food Deli Ltd,Other catering premises,Tower Hamlets,E2 6JN,AwaitingInspection,,-0.0574586,51.5244129
