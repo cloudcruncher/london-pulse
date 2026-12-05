@@ -6,6 +6,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-05,rating_changed,2022173,Pizza Amore,Takeaway/sandwich shop,Barnet,N12 0RG,AwaitingInspection,4,-0.174486,51.61216
 2026-12-05,rating_changed,2009723,Star Pizza,Takeaway/sandwich shop,Barnet,NW9 7DJ,AwaitingInspection,2,-0.242367,51.579681
 2026-12-05,rating_changed,1628809,Tosyn Nigeria Kitchen,Restaurant/Cafe/Canteen,Croydon,CR0 1DL,4,0,-0.0991966,51.3669953
+2026-12-05,rating_changed,1974978,Chaseville Fish and Chips,Takeaway/sandwich shop,Enfield,N21 1PG,1,4,,
 2026-12-05,rating_changed,1755362,Delicious Point - Enfield,Takeaway/sandwich shop,Enfield,EN3 4ES,1,3,-0.046994,51.643128
 2026-12-05,rating_changed,1957923,The Little Neon Door,Restaurant/Cafe/Canteen,Hackney,EC2A 3HZ,AwaitingInspection,4,-0.0835511,51.5257958
 2026-12-05,rating_changed,1545547,Band Of Burgers,Restaurant/Cafe/Canteen,Hammersmith and Fulham,SW6 7SR,5,4,-0.203161,51.485378
