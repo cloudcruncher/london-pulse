@@ -1,0 +1,32 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-05,rating_changed,2015044,Bell Lane Cafe,Restaurant/Cafe/Canteen,Barnet,NW4 2BP,AwaitingInspection,4,-0.219039,51.586811
+2026-12-05,rating_changed,1805732,Chocof,Restaurant/Cafe/Canteen,Barnet,NW11 0QS,3,4,-0.199846,51.583002
+2026-12-05,rating_changed,1786340,Farmhouse Grill & Pizza,Takeaway/sandwich shop,Barnet,N11 3EU,AwaitingInspection,3,-0.149364,51.61477
+2026-12-05,rating_changed,2015038,Peri Peri Original,Takeaway/sandwich shop,Barnet,NW4 2DY,AwaitingInspection,3,-0.22083,51.586776
+2026-12-05,rating_changed,2022173,Pizza Amore,Takeaway/sandwich shop,Barnet,N12 0RG,AwaitingInspection,4,-0.174486,51.61216
+2026-12-05,rating_changed,2009723,Star Pizza,Takeaway/sandwich shop,Barnet,NW9 7DJ,AwaitingInspection,2,-0.242367,51.579681
+2026-12-05,rating_changed,1628809,Tosyn Nigeria Kitchen,Restaurant/Cafe/Canteen,Croydon,CR0 1DL,4,0,-0.0991966,51.3669953
+2026-12-05,rating_changed,1755362,Delicious Point - Enfield,Takeaway/sandwich shop,Enfield,EN3 4ES,1,3,-0.046994,51.643128
+2026-12-05,rating_changed,1957923,The Little Neon Door,Restaurant/Cafe/Canteen,Hackney,EC2A 3HZ,AwaitingInspection,4,-0.0835511,51.5257958
+2026-12-05,rating_changed,1545547,Band Of Burgers,Restaurant/Cafe/Canteen,Hammersmith and Fulham,SW6 7SR,5,4,-0.203161,51.485378
+2026-12-05,rating_changed,640004,Bonjour Brioche,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W14 9NL,3,4,-0.206219,51.490038
+2026-12-05,rating_changed,1946015,D'Cocina Fulham Bar & Restaurant,Restaurant/Cafe/Canteen,Hammersmith and Fulham,SW6 1LY,AwaitingInspection,1,-0.199448,51.481265
+2026-12-05,rating_changed,346407,Fulham Kitchen,Restaurant/Cafe/Canteen,Hammersmith and Fulham,SW6 6AZ,5,2,-0.211556,51.479554
+2026-12-05,rating_changed,1802102,Poppy's 2,Restaurant/Cafe/Canteen,Hammersmith and Fulham,SW6 4SW,4,1,-0.196775,51.473464
+2026-12-05,rating_changed,556035,Costcutter & Imayam's,Retailers - other,Hillingdon,UB4 8RW,5,3,-0.420248,51.525623
+2026-12-05,rating_changed,1978866,Pret a Manger (Store - 0736),Restaurant/Cafe/Canteen,Hillingdon,TW6 2GA,AwaitingInspection,4,,
+2026-12-05,rating_changed,1734250,Piano Restaurant,Restaurant/Cafe/Canteen,Hounslow,W4 1SY,5,4,-0.2502951,51.4931855
+2026-12-05,rating_changed,1982975,Aninha Cakes And Coffee,Restaurant/Cafe/Canteen,Lambeth,SE27 9JF,AwaitingInspection,3,-0.100956000387669,51.4295425415039
+2026-12-05,rating_changed,1636069,La Terraza Tapas Bar & Restaurant,Restaurant/Cafe/Canteen,Lambeth,SW4 7SH,3,2,-0.129171,51.464986
+2026-12-05,rating_changed,1977740,Paper Stories,Restaurant/Cafe/Canteen,Lambeth,SE27 9RB,AwaitingInspection,3,-0.0868526,51.4273695
+2026-12-05,rating_changed,1805713,Soul Lounge,Other catering premises,Lambeth,SW4 7UL,3,1,-0.133662,51.463601
+2026-12-05,rating_changed,483914,Trinity Hospice,Caring Premises,Lambeth,SW4 0RN,5,3,-0.146167,51.461937
+2026-12-05,rating_changed,1574751,L'Amandine,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW10 5LF,3,4,-0.3067211,51.4312846
+2026-12-05,rating_changed,1574535,The Richmond Hill Bakery,Retailers - other,Richmond-Upon-Thames,TW10 6NQ,1,4,-0.2964485,51.455467
+2026-12-05,rating_changed,1682949,La fama butchers,Retailers - other,Southwark,SE17 1LB,5,4,-0.098659,51.493838
+2026-12-05,rating_changed,1213178,"Ji The Chicken Shop, Fries Chicken, Fries Cooked Rice, Cooked Noodles",Takeaway/sandwich shop,Tower Hamlets,E1 7EZ,5,4,-0.0760702,51.5161949
+2026-12-05,rating_changed,79397,My Old Place,Restaurant/Cafe/Canteen,Tower Hamlets,E1 7EZ,5,4,-0.0768041,51.5169003
+2026-12-05,rating_changed,1907068,New Grillfellaz,Restaurant/Cafe/Canteen,Tower Hamlets,E2 6LG,5,2,-0.062656,51.526863
+2026-12-05,rating_changed,411827,Chicken Cottage,Restaurant/Cafe/Canteen,Westminster,W2 1RL,1,4,-0.1737236,51.5164612
+2026-12-05,rating_changed,414445,Papaya,Restaurant/Cafe/Canteen,Westminster,W1F 0BD,4,2,-0.1342198,51.5142748
+2026-12-05,rating_changed,1811588,SHORI,Takeaway/sandwich shop,Westminster,W1W 7PF,3,1,-0.1405086,51.5180437
