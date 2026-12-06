@@ -55,12 +55,12 @@ def test_cached_months_not_refetched_and_output_identical(monkeypatch, tmp_path)
     assert len(calls) == 4
 
 
-def test_month_over_tolerance_is_not_cached(monkeypatch, tmp_path):
+def test_failed_cells_are_not_cached(monkeypatch, tmp_path):
     from london_pulse import crime
 
     monkeypatch.setattr(crime, "fetch_cell", _fake_fetch([], bad_months=("2026-08",)))
     crime.month_results([(0, 0), (1, 0)], "2026-08", tmp_path)
-    assert not list(tmp_path.glob("*.json.gz"))
+    assert crime.load_month_cache(tmp_path, "2026-08") == {}
 
 
 def test_grid_change_invalidates_cache(monkeypatch, tmp_path):

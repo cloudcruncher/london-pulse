@@ -135,8 +135,9 @@ def month_results(
 ) -> list[tuple[list, float]]:
     """Per-cell (rows, failed) for one month, fetching only cells missing from the on-disk cache.
 
-    Published months are effectively immutable, so a month whose failures are within tolerance is
-    cached (successful cells only, so a failed cell is retried next run) and never refetched.
+    Published months are treated as immutable: successful cells are cached and never refetched
+    (late police corrections to a cached month are not picked up). Failed cells are never cached,
+    so they are retried next run.
     """
     cached = load_month_cache(cache_dir, month)
     todo = [c for c in cells if c not in cached]
@@ -154,22 +155,14 @@ def month_results(
                 ),
             ):
                 fetched[c] = res
-    results = [(cached[c], 0.0) if c in cached else fetched[c] for c in cells]
+    results = [(cached[c], 0) if c in cached else fetched[c] for c in cells]
     if todo:
-        failed = sum(f for _, f in fetched.values())
-        try:
-            check_failures(failed, len(cells))
-        except SystemExit:
-            print(f"{month}: over failure tolerance; not cached")
-        else:
-            done = {
-                c: [list(r) for r in rows] for c, (rows, f) in fetched.items() if f == 0
-            }
-            save_month_cache(
-                cache_dir,
-                month,
-                {**{c: cached[c] for c in cells if c in cached}, **done},
-            )
+        # Failed cells are left out, so they are retried next run; good cells are kept
+        # even when the month is over tolerance (check_failures runs later in build()).
+        done = {c: [list(r) for r in rows] for c, (rows, f) in fetched.items() if f == 0}
+        save_month_cache(
+            cache_dir, month, {**{c: cached[c] for c in cells if c in cached}, **done}
+        )
     return results
 
 
