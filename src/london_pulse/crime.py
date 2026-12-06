@@ -4,6 +4,7 @@ Only counts per grid cell and category are published (never individual crimes). 
 Run monthly: python -m london_pulse.crime
 """
 
+import gzip
 import json
 import math
 from concurrent.futures import ThreadPoolExecutor
@@ -83,6 +84,88 @@ def fetch_cell(
     return out, 0
 
 
+CACHE_VERSION = 1  # bump if fetch_cell's row format or semantics change
+
+
+def _cache_path(cache_dir: Path, month: str) -> Path:
+    return cache_dir / f"{month}.json.gz"
+
+
+def load_month_cache(cache_dir: Path, month: str) -> dict[tuple[int, int], list]:
+    """Cached rows per query cell for one month ({} if absent, unreadable or from another grid)."""
+    try:
+        with gzip.open(_cache_path(cache_dir, month), "rt") as f:
+            d = json.load(f)
+        if (
+            d["version"] != CACHE_VERSION
+            or d["cell"] != CELL
+            or d["query_cell"] != QUERY_CELL
+        ):
+            return {}
+        return {
+            tuple(int(v) for v in k.split(",")): [tuple(r) for r in rows]
+            for k, rows in d["cells"].items()
+        }
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+
+
+def save_month_cache(
+    cache_dir: Path, month: str, done: dict[tuple[int, int], list]
+) -> None:
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    tmp = _cache_path(cache_dir, month).with_suffix(".tmp")
+    with gzip.open(tmp, "wt") as f:
+        json.dump(
+            {
+                "version": CACHE_VERSION,
+                "cell": CELL,
+                "query_cell": QUERY_CELL,
+                "month": month,
+                "cells": {f"{x},{y}": rows for (x, y), rows in sorted(done.items())},
+            },
+            f,
+            separators=(",", ":"),
+        )
+    tmp.replace(_cache_path(cache_dir, month))
+
+
+def month_results(
+    cells: list[tuple[int, int]], month: str, cache_dir: Path
+) -> list[tuple[list, float]]:
+    """Per-cell (rows, failed) for one month, fetching only cells missing from the on-disk cache.
+
+    Published months are treated as immutable: successful cells are cached and never refetched
+    (late police corrections to a cached month are not picked up). Failed cells are never cached,
+    so they are retried next run.
+    """
+    cached = load_month_cache(cache_dir, month)
+    todo = [c for c in cells if c not in cached]
+    print(f"{month}: {len(cells) - len(todo)} cells cached, {len(todo)} to fetch")
+    fetched: dict[tuple[int, int], tuple[list, float]] = {}
+    if todo:
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            for c, res in zip(
+                todo,
+                ex.map(
+                    lambda c: fetch_cell(
+                        c[1] * QUERY_CELL, c[0] * QUERY_CELL, QUERY_CELL, month
+                    ),
+                    todo,
+                ),
+            ):
+                fetched[c] = res
+    results = [(cached[c], 0) if c in cached else fetched[c] for c in cells]
+    if todo:
+        # Failed cells are left out, so they are retried next run; good cells are kept
+        # even when the month is over tolerance (check_failures runs later in build()).
+        done = {c: [list(r) for r in rows] for c, (rows, f) in fetched.items() if f == 0}
+        save_month_cache(
+            cache_dir, month, {**{c: cached[c] for c in cells if c in cached}, **done}
+        )
+    return results
+
+
 def build(fsa_parquet: Path, api_dir: Path, months: int = MONTHS) -> None:
     last = get_json(f"{API}/crime-last-updated")["date"][:7]
     ms = month_list(last, months)
@@ -110,16 +193,12 @@ def build(fsa_parquet: Path, api_dir: Path, months: int = MONTHS) -> None:
     points: list[
         tuple[float, float, str]
     ] = []  # kept in work/ for neighbourhoods.py, never published
+    cache_dir = fsa_parquet.parent / "crime"
+    for old in cache_dir.glob("*.json.gz") if cache_dir.is_dir() else []:
+        if old.name.removesuffix(".json.gz") not in ms:
+            old.unlink()  # keep the cache to months still in the window
     for mi, month in enumerate(ms):
-        with ThreadPoolExecutor(max_workers=6) as ex:
-            results = list(
-                ex.map(
-                    lambda c: fetch_cell(
-                        c[1] * QUERY_CELL, c[0] * QUERY_CELL, QUERY_CELL, month
-                    ),
-                    cells,
-                )
-            )
+        results = month_results(cells, month, cache_dir)
         total = 0
         queried += len(cells)
         failed += sum(f for _, f in results)

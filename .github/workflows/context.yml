@@ -30,8 +30,9 @@ jobs:
           gh release download snapshots -p "$latest" -D work --clobber
           mv "work/$latest" work/latest.parquet
 
-      - name: Cache census, deprivation and income reference data
-        uses: actions/cache@1bd1e32a3bdc45362d1e726936510720a7c30a57 # v4.2.0
+      - name: Restore census, deprivation and income reference data
+        id: areas_ref
+        uses: actions/cache/restore@1bd1e32a3bdc45362d1e726936510720a7c30a57 # v4.2.0
         with:
           path: work/reference
           key: areas-reference-${{ hashFiles('src/london_pulse/neighbourhoods.py') }}
@@ -46,13 +47,38 @@ jobs:
             work/reference/os_greenspace.parquet
           key: environment-reference-${{ hashFiles('src/london_pulse/flood.py', 'src/london_pulse/noise.py', 'src/london_pulse/green.py') }}
 
+      - name: Restore cached crime months (release asset, survives cache eviction between monthly runs)
+        run: |
+          mkdir -p work
+          if gh release download snapshots -p crime-cache.tar.gz -D work --clobber; then
+            tar -xzf work/crime-cache.tar.gz -C work && rm work/crime-cache.tar.gz
+          else
+            echo "No crime cache yet; fetching all months"
+          fi
+
       - name: Build stations.json and crime.json
         run: |
           PYTHONPATH=src uv run --locked python -m london_pulse.transport
           PYTHONPATH=src uv run --locked python -m london_pulse.crime
 
+      - name: Save crime months (even if this or a later step fails)
+        if: always()
+        run: |
+          if [ -d work/crime ] && [ -n "$(ls work/crime)" ]; then
+            tar -czf work/crime-cache.tar.gz -C work crime
+            gh release upload snapshots work/crime-cache.tar.gz --clobber
+          fi
+
       - name: Build areas.json (tenure, deprivation, income and crime per LSOA)
+        id: areas
         run: PYTHONPATH=src uv run --locked python -m london_pulse.neighbourhoods
+
+      - name: Save census, deprivation and income reference data (even if a later step fails)
+        if: always() && steps.areas.outcome == 'success' && steps.areas_ref.outputs.cache-hit != 'true'
+        uses: actions/cache/save@1bd1e32a3bdc45362d1e726936510720a7c30a57 # v4.2.0
+        with:
+          path: work/reference
+          key: areas-reference-${{ hashFiles('src/london_pulse/neighbourhoods.py') }}
 
       - name: Build prices.json (Land Registry sales and ONS private rents)
         continue-on-error: true
