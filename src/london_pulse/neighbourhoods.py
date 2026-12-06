@@ -16,6 +16,7 @@ Run after crime.py (which saves the crime points): python -m london_pulse.neighb
 """
 import json
 import math
+import urllib.error
 from datetime import date
 from pathlib import Path
 
@@ -24,7 +25,9 @@ import duckdb
 from .http import download, get_json
 
 ARCGIS = "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services"
-BOUNDARIES = f"{ARCGIS}/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V5/FeatureServer/0/query"
+# ONS made the BGC V5 layer private (Token Required, 2026-12); use the public full-extent (BFE V10) layer, simplified server-side
+BOUNDARIES = f"{ARCGIS}/LSOA_2021_EW_BFE_V10_RUC/FeatureServer/3/query"
+SIMPLIFY_DEG = 0.0002     # maxAllowableOffset in degrees (~20 m), the tolerance of the BGC generalisation it replaces
 LSOA_MSOA = f"{ARCGIS}/OA21_LAD23_LSOA21_MSOA21_LEP23_EN_LU/FeatureServer/0/query"
 LONDON_BBOX = "-0.52,51.28,0.34,51.70"
 NOMIS_TENURE = ("https://www.nomisweb.co.uk/api/v01/dataset/NM_2072_1.data.csv?date=latest&geography=TYPE151"
@@ -52,9 +55,9 @@ SOURCES = [
     {"id": "venues", "name": "Food Hygiene Rating Scheme establishments", "publisher": "Food Standards Agency",
      "url": "https://ratings.food.gov.uk/open-data", "licence": "OGL v3.0", "vintage": "Daily snapshot",
      "caveat": "Used only as a footfall proxy to flag busy centres (food premises per resident); not a count of people."},
-    {"id": "boundaries", "name": "LSOA (December 2021) boundaries, generalised (BGC V5)", "publisher": "ONS Open Geography Portal",
-     "url": "https://geoportal.statistics.gov.uk/", "licence": "OGL v3.0", "vintage": "2021 boundaries",
-     "caveat": "Generalised (simplified) outlines, accurate to a few tens of metres; crimes right on an edge can land in the neighbouring area."},
+    {"id": "boundaries", "name": "LSOA (December 2021) boundaries, full extent (BFE V10), simplified to about 20 m", "publisher": "ONS Open Geography Portal",
+     "url": "https://geoportal.statistics.gov.uk/", "licence": "OGL v3.0", "vintage": "2021 boundaries (V10)",
+     "caveat": "Simplified to about 20 metres when downloaded from the ONS full-extent boundaries (the generalised layer is no longer public). Each outline is simplified on its own, so neighbouring outlines can leave small gaps or overlaps; crimes right on an edge can land in the neighbouring area, in neither, or in both."},
 ]
 # URL templates a reader can click to check a neighbourhood's figures at source ({code} = LSOA code, {lat},{lng},{month} for crime)
 PROOF = {
@@ -70,9 +73,15 @@ BANDS = [(0, 5), (5, 15), (15, 30), (30, 101)]   # council share of households, 
 def fetch_boundaries(dest: Path) -> None:
     feats, offset = [], 0
     while True:
-        page = get_json(f"{BOUNDARIES}?where=1%3D1&geometry={LONDON_BBOX}&geometryType=esriGeometryEnvelope&inSR=4326"
-                        f"&spatialRel=esriSpatialRelIntersects&outFields=LSOA21CD&outSR=4326&geometryPrecision=5"
-                        f"&orderByFields=LSOA21CD&resultOffset={offset}&resultRecordCount=1000&f=geojson")
+        try:
+            page = get_json(f"{BOUNDARIES}?where=1%3D1&geometry={LONDON_BBOX}&geometryType=esriGeometryEnvelope&inSR=4326"
+                            f"&spatialRel=esriSpatialRelIntersects&outFields=LSOA21CD&outSR=4326&geometryPrecision=5"
+                            f"&maxAllowableOffset={SIMPLIFY_DEG}"
+                            f"&orderByFields=LSOA21CD&resultOffset={offset}&resultRecordCount=1000&f=geojson")
+        except urllib.error.HTTPError as e:  # get_json re-raises 400s without the server's explanation
+            raise RuntimeError(f"ONS boundaries query failed: HTTP {e.code}: {e.read()[:300]!r}") from e
+        if "features" not in page:
+            raise RuntimeError(f"ONS boundaries query failed (layer withdrawn or made private?): {page.get('error', page)}")
         feats += page["features"]
         more = page.get("exceededTransferLimit") or page.get("properties", {}).get("exceededTransferLimit")
         if not page["features"] or len(page["features"]) < 1000 and not more:
