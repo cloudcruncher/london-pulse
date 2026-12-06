@@ -16,6 +16,7 @@ Run after crime.py (which saves the crime points): python -m london_pulse.neighb
 """
 import json
 import math
+import urllib.error
 from datetime import date
 from pathlib import Path
 
@@ -56,7 +57,7 @@ SOURCES = [
      "caveat": "Used only as a footfall proxy to flag busy centres (food premises per resident); not a count of people."},
     {"id": "boundaries", "name": "LSOA (December 2021) boundaries, full extent (BFE V10), simplified to about 20 m", "publisher": "ONS Open Geography Portal",
      "url": "https://geoportal.statistics.gov.uk/", "licence": "OGL v3.0", "vintage": "2021 boundaries (V10)",
-     "caveat": "Outlines simplified by us to about 20 metres from the ONS full-extent boundaries (the generalised layer is no longer public); crimes right on an edge can land in the neighbouring area."},
+     "caveat": "Simplified to about 20 metres when downloaded from the ONS full-extent boundaries (the generalised layer is no longer public). Each outline is simplified on its own, so neighbouring outlines can leave small gaps or overlaps; crimes right on an edge can land in the neighbouring area, in neither, or in both."},
 ]
 # URL templates a reader can click to check a neighbourhood's figures at source ({code} = LSOA code, {lat},{lng},{month} for crime)
 PROOF = {
@@ -72,10 +73,13 @@ BANDS = [(0, 5), (5, 15), (15, 30), (30, 101)]   # council share of households, 
 def fetch_boundaries(dest: Path) -> None:
     feats, offset = [], 0
     while True:
-        page = get_json(f"{BOUNDARIES}?where=1%3D1&geometry={LONDON_BBOX}&geometryType=esriGeometryEnvelope&inSR=4326"
-                        f"&spatialRel=esriSpatialRelIntersects&outFields=LSOA21CD&outSR=4326&geometryPrecision=5"
-                        f"&maxAllowableOffset={SIMPLIFY_DEG}"
-                        f"&orderByFields=LSOA21CD&resultOffset={offset}&resultRecordCount=1000&f=geojson")
+        try:
+            page = get_json(f"{BOUNDARIES}?where=1%3D1&geometry={LONDON_BBOX}&geometryType=esriGeometryEnvelope&inSR=4326"
+                            f"&spatialRel=esriSpatialRelIntersects&outFields=LSOA21CD&outSR=4326&geometryPrecision=5"
+                            f"&maxAllowableOffset={SIMPLIFY_DEG}"
+                            f"&orderByFields=LSOA21CD&resultOffset={offset}&resultRecordCount=1000&f=geojson")
+        except urllib.error.HTTPError as e:  # get_json re-raises 400s without the server's explanation
+            raise RuntimeError(f"ONS boundaries query failed: HTTP {e.code}: {e.read()[:300]!r}") from e
         if "features" not in page:
             raise RuntimeError(f"ONS boundaries query failed (layer withdrawn or made private?): {page.get('error', page)}")
         feats += page["features"]
