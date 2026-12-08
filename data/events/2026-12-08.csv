@@ -1,0 +1,119 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-08,new,1991673,Dr Johnson's House,Retailers - other,City of London Corporation,EC4A 3DE,,Exempt,-0.1081591,51.5150355
+2026-12-08,new,2022494,Noas Cafe,Restaurant/Cafe/Canteen,City of London Corporation,EC2M 1NH,,5,-0.083866,51.517167
+2026-12-08,new,1860115,"Rycrofte's, The Derby London City",Hotel/bed & breakfast/guest house,City of London Corporation,EC3R 5AA,,5,-0.0820376,51.5100159
+2026-12-08,new,2022686,Downtown,Restaurant/Cafe/Canteen,Hackney,E8 2PB,,AwaitingInspection,-0.075585,51.5492347
+2026-12-08,new,2022529,Atlas Food Centre,Retailers - other,Waltham Forest,E4 8LP,,AwaitingInspection,-0.0176967,51.6167129
+2026-12-08,new,2022522,Blazin House,Takeaway/sandwich shop,Waltham Forest,E11 1EA,,AwaitingInspection,-0.0051205,51.5691098
+2026-12-08,new,2022531,Chicken & Shawarma,Restaurant/Cafe/Canteen,Waltham Forest,E10 6AP,,AwaitingInspection,-0.0112675,51.5763902
+2026-12-08,new,2022527,Chop Chop Noodles,Mobile caterer,Waltham Forest,E10,,4,,
+2026-12-08,new,2022524,Crumbs,Restaurant/Cafe/Canteen,Waltham Forest,E17 9HX,,AwaitingInspection,-0.0045329,51.5828672
+2026-12-08,new,1371585,Five Guys,Restaurant/Cafe/Canteen,Waltham Forest,E17 7FD,,4,-0.0207385,51.5849583
+2026-12-08,new,2022530,Grape Tree,Retailers - other,Waltham Forest,E17 7JR,,AwaitingInspection,-0.023782,51.583371
+2026-12-08,new,2022533,Grill n Jollof,Restaurant/Cafe/Canteen,Waltham Forest,E4 9AA,,AwaitingInspection,-0.0176342,51.6101923
+2026-12-08,new,2009240,Grove Green Supplements,Retailers - other,Waltham Forest,E11 4EA,,0,0.0031718,51.5647329
+2026-12-08,new,2022523,Milk E15 Leyton,Restaurant/Cafe/Canteen,Waltham Forest,E15 2BX,,AwaitingInspection,-0.0050493,51.5542527
+2026-12-08,new,2022526,Moggi’s,Restaurant/Cafe/Canteen,Waltham Forest,E11 3HU,,AwaitingInspection,0.0053921,51.5542005
+2026-12-08,new,2022532,Smy Goodness,Other catering premises,Waltham Forest,E11,,5,,
+2026-12-08,new,1296835,Spice Hut,Takeaway/sandwich shop,Waltham Forest,E10 6AA,,0,-0.0081703,51.5726238
+2026-12-08,new,2022521,The Edit Blackhorse Ltd,Pub/bar/nightclub,Waltham Forest,E17 6ZH,,AwaitingInspection,-0.0436324,51.5870873
+2026-12-08,new,2022525,The Steak Co,Takeaway/sandwich shop,Waltham Forest,E7 0AQ,,AwaitingInspection,0.019473,51.5548926
+2026-12-08,new,2022528,Workday Meals,Other catering premises,Waltham Forest,E10 7QE,,AwaitingInspection,-0.0407378,51.5720567
+2026-12-08,new,2011105,Blank Street,Restaurant/Cafe/Canteen,Westminster,SW1E 6QT,,AwaitingInspection,-0.1345465,51.4970185
+2026-12-08,new,2022541,Caffe Nero,Restaurant/Cafe/Canteen,Westminster,SW1V 1JT,,AwaitingInspection,-0.1443294,51.4949749
+2026-12-08,new,2008932,Chocolate bar Juan Choconat,Restaurant/Cafe/Canteen,Westminster,NW8 8FT,,AwaitingInspection,-0.1691779,51.5253676
+2026-12-08,new,2013704,El Jardin,Restaurant/Cafe/Canteen,Westminster,W1B 5PD,,AwaitingInspection,-0.1385682,51.5122576
+2026-12-08,new,2021412,Eureka News,Retailers - other,Westminster,SW1H 0DJ,,AwaitingInspection,-0.1329183,51.4990005
+2026-12-08,new,2011095,FORNO - Bridle Lane,Retailers - other,Westminster,W1F 9BT,,AwaitingInspection,-0.1364891,51.5123505
+2026-12-08,new,2006605,Fulvio?s Focacceria Soho,Restaurant/Cafe/Canteen,Westminster,W1F 8FL,,AwaitingInspection,-0.1342269,51.5154753
+2026-12-08,new,2011087,Golden Salamander,Mobile caterer,Westminster,WC2R 2PN,,AwaitingInspection,-0.1118936,51.5108151
+2026-12-08,new,2022540,Heidi Bakery,Retailers - other,Westminster,SW1V 1JT,,AwaitingInspection,-0.1443294,51.4949749
+2026-12-08,new,2013705,Sarasins & Partners,Other catering premises,Westminster,W1U 7GA,,AwaitingInspection,,
+2026-12-08,new,2021413,Soraya Restaurant,Restaurant/Cafe/Canteen,Westminster,W1U 8PB,,AwaitingInspection,-0.1565273,51.5173777
+2026-12-08,new,2008930,The St Regis,Hotel/bed & breakfast/guest house,Westminster,W1S 2YF,,AwaitingInspection,-0.1425356,51.5114482
+2026-12-08,new,2000242,provender,Restaurant/Cafe/Canteen,Westminster,NW8 6NX,,AwaitingInspection,-0.1715164,51.5337737
+2026-12-08,rating_changed,1069092,Next Generation Day Nursery Barnehurst,Caring Premises,Bexley,DA7 6NW,5,4,0.1750493,51.4634413
+2026-12-08,rating_changed,1042620,SHOOP,Takeaway/sandwich shop,Camden,W1T 4RW,3,4,-0.136598005890846,51.5199317932129
+2026-12-08,rating_changed,1618752,F1 Arcade,Restaurant/Cafe/Canteen,City of London Corporation,EC4M 9AG,2,5,-0.0959910005331039,51.5136337280273
+2026-12-08,rating_changed,1993513,GoodNews,Takeaway/sandwich shop,City of London Corporation,EC2V 6DN,AwaitingInspection,5,-0.093599,51.514295
+2026-12-08,rating_changed,1991676,"Ole & Steen St Pauls, Unit 5",Restaurant/Cafe/Canteen,City of London Corporation,EC2V 6BJ,AwaitingInspection,5,-0.095897,51.5146122
+2026-12-08,rating_changed,2012165,Pret A Manger (Europe) Ltd,Restaurant/Cafe/Canteen,City of London Corporation,EC3M 6BL,AwaitingInspection,5,-0.082549,51.511785
+2026-12-08,rating_changed,1980866,Shalizar,Restaurant/Cafe/Canteen,City of London Corporation,WC2A 1AN,AwaitingInspection,5,-0.112169,51.517986
+2026-12-08,rating_changed,295222,The Butcher's Hook And Cleaver,Pub/bar/nightclub,City of London Corporation,EC1A 9DY,1,4,-0.100557,51.518877
+2026-12-08,rating_changed,1062632,Creams Southall,Restaurant/Cafe/Canteen,Ealing,UB1 1NN,5,1,-0.3830629,51.512276
+2026-12-08,rating_changed,2019708,SD Commercial,Hotel/bed & breakfast/guest house,Ealing,W5 5TL,AwaitingInspection,4,-0.3137425,51.5115069
+2026-12-08,rating_changed,2014945,Te Baza,Restaurant/Cafe/Canteen,Enfield,EN3 5UQ,AwaitingInspection,4,-0.041043,51.66953
+2026-12-08,rating_changed,2007339,Papa Johns,Takeaway/sandwich shop,Greenwich,SE10 0RF,AwaitingInspection,1,0.0128383,51.4863148
+2026-12-08,rating_changed,2013507,2017 Authentic Lebanese street food,Restaurant/Cafe/Canteen,Hackney,E2 8JL,AwaitingInspection,5,-0.0737951,51.5304829
+2026-12-08,rating_changed,1903923,45 London,Restaurant/Cafe/Canteen,Hackney,EC2A 3PT,4,5,-0.0806424,51.5237596
+2026-12-08,rating_changed,991618,Anadolu Kasap,Retailers - other,Hackney,E8 4AA,2,5,-0.0759041,51.5416682
+2026-12-08,rating_changed,1321614,Cake and Custard Factory Dalston,Restaurant/Cafe/Canteen,Hackney,E8 4AA,4,5,-0.0760796,51.5409247
+2026-12-08,rating_changed,1561577,Jojo's Kitchen,Restaurant/Cafe/Canteen,Hackney,N4 2JS,1,5,-0.09853,51.5610749
+2026-12-08,rating_changed,470038,Nadeem Butcher,Retailers - other,Hackney,E8 2NR,3,5,-0.0736281,51.5480964
+2026-12-08,rating_changed,1606124,Papa's Fisheries,Retailers - other,Hackney,E8 2NR,4,5,-0.0740165,51.5481208
+2026-12-08,rating_changed,1864841,Staycity Aparthotel,Restaurant/Cafe/Canteen,Hackney,E8 2LQ,4,5,-0.075087,51.550098
+2026-12-08,rating_changed,1903887,Studio Two Point,Restaurant/Cafe/Canteen,Hackney,E2 8DA,AwaitingInspection,5,-0.0775596,51.5280538
+2026-12-08,rating_changed,1961310,Terrafusa,Retailers - other,Hackney,E5 0,AwaitingInspection,Exempt,,
+2026-12-08,rating_changed,1916144,Farmhouse pizza,Takeaway/sandwich shop,Harrow,HA8 6LD,4,3,-0.2809245,51.6095245
+2026-12-08,rating_changed,1672067,Waris Halal Butchers,Retailers - other,Harrow,HA3 8RF,4,3,-0.31843975,51.60149884
+2026-12-08,rating_changed,2010021,Caspian Sea Fish Bar,Takeaway/sandwich shop,Havering,RM5 3BD,AwaitingInspection,4,0.168411,51.589555
+2026-12-08,rating_changed,1825198,Meli Coffee and Bakery,Retailers - other,Havering,RM5 3NP,4,3,0.1623521,51.5988474
+2026-12-08,rating_changed,1986000,The Coriander,Restaurant/Cafe/Canteen,Havering,RM3 0BS,AwaitingInspection,4,0.234398,51.593892
+2026-12-08,rating_changed,2000490,White Hart Off Licence,Retailers - other,Havering,RM7 8JB,AwaitingInspection,4,0.157497,51.591689
+2026-12-08,rating_changed,749701,Tesco,Retailers - supermarkets/hypermarkets,Hillingdon,UB7 7JF,5,4,-0.466371,51.503053
+2026-12-08,rating_changed,2001459,God Save the Pizza / GSTP,Takeaway/sandwich shop,Islington,EC1R 4QE,AwaitingInspection,3,-0.1088929,51.5258476
+2026-12-08,rating_changed,1980238,Mamma Rosa London,Restaurant/Cafe/Canteen,Islington,N19 3NU,AwaitingInspection,4,,
+2026-12-08,rating_changed,1963616,The Oak Pub,Pub/bar/nightclub,Kingston-Upon-Thames,KT2 5EN,AwaitingInspection,4,-0.3010677,51.4163055
+2026-12-08,rating_changed,1098861,Khans Halal Meat,Retailers - other,Newham,E6 2HJ,4,1,0.053672,51.534237
+2026-12-08,rating_changed,1558525,Mas Bazar,Retailers - other,Newham,E13 9BA,3,1,0.0338249,51.5341693
+2026-12-08,rating_changed,640194,Supergrows Food Stores Ltd,Retailers - other,Newham,E13 9BA,3,1,0.0343348,51.5342863
+2026-12-08,rating_changed,640682,Tariq Halal Meats / Nimat Halal Meat,Retailers - other,Newham,E6 1PW,3,4,0.039109,51.530687
+2026-12-08,rating_changed,1987652,The Chips Shack - Unit 3,Takeaway/sandwich shop,Newham,E7 9QN,AwaitingInspection,3,0.0329573,51.538321
+2026-12-08,rating_changed,443229,Royal Mencap Society,Caring Premises,Redbridge,IG3 8LG,5,3,0.094399,51.564865
+2026-12-08,rating_changed,2010189,Kuya ric's,Retailers - other,Southwark,SE5,AwaitingInspection,3,,
+2026-12-08,rating_changed,1216009,Busy Bees,Caring Premises,Sutton,SM1 2DD,5,4,-0.202187,51.358784
+2026-12-08,rating_changed,1751661,Big Boba,Takeaway/sandwich shop,Waltham Forest,E17 7JR,4,5,,
+2026-12-08,rating_changed,1091795,Coffee Station,Takeaway/sandwich shop,Waltham Forest,E17 7LP,1,4,,
+2026-12-08,rating_changed,1054306,Early Education Centre,Restaurant/Cafe/Canteen,Waltham Forest,E17 8ER,5,4,-0.0298099,51.5737984
+2026-12-08,rating_changed,1086201,Jerkfusion,Takeaway/sandwich shop,Waltham Forest,E17 7LD,5,AwaitingPublication,-0.0331979,51.5815798
+2026-12-08,rating_changed,1929998,Juniper Pursuits at Henry Maynard Primary School,School/college/university,Waltham Forest,E17 9JE,AwaitingInspection,5,-0.0053505,51.5823236
+2026-12-08,rating_changed,1929994,Olive Dining at Heathcote School & Science College,School/college/university,Waltham Forest,E4 6ES,AwaitingInspection,5,0.0114209,51.6261094
+2026-12-08,rating_changed,2001634,Taza Grill,Restaurant/Cafe/Canteen,Waltham Forest,E10 7EA,AwaitingInspection,5,-0.0204574,51.5721483
+2026-12-08,rating_changed,1267511,Wake Cup,Restaurant/Cafe/Canteen,Waltham Forest,E4 7BE,AwaitingPublication,5,0.0057821,51.6322397
+2026-12-08,rating_changed,411731,Ahmed's Halal Bazar,Retailers - other,Westminster,W10 4NJ,2,4,-0.2054189,51.5263387
+2026-12-08,rating_changed,1986219,B Kitchen,Takeaway/sandwich shop,Westminster,WC2R 0AP,AwaitingPublication,5,-0.1192796,51.5109877
+2026-12-08,rating_changed,1986210,B Kitchen,Takeaway/sandwich shop,Westminster,WC2R 1DA,AwaitingPublication,5,-0.1120007,51.5134517
+2026-12-08,rating_changed,1398560,Bibi,Restaurant/Cafe/Canteen,Westminster,W1K 6ZR,2,5,-0.1533634,51.5124015
+2026-12-08,rating_changed,1494510,Bismillah Halal Bazaar,Retailers - other,Westminster,W10 4NJ,4,2,-0.2063655,51.5264611
+2026-12-08,rating_changed,1652149,Bone Daddies,Restaurant/Cafe/Canteen,Westminster,WC2H 7AD,2,4,-0.1279556,51.5113333
+2026-12-08,rating_changed,1698394,Caffè Nero,Takeaway/sandwich shop,Westminster,SW1V 1JT,4,5,-0.1443294,51.4949749
+2026-12-08,rating_changed,412634,Haozhan Restaurant,Restaurant/Cafe/Canteen,Westminster,W1D 5PJ,3,4,-0.1306194,51.5120952
+2026-12-08,rating_changed,1624424,I AM A COFFEEHOLIC LTD,Restaurant/Cafe/Canteen,Westminster,W9 3EF,5,2,-0.2039707,51.5327283
+2026-12-08,rating_changed,1402129,Isola,Restaurant/Cafe/Canteen,Westminster,W1U 1AY,4,5,-0.1503238,51.5152133
+2026-12-08,rating_changed,1832278,Juliano's Cafe,Restaurant/Cafe/Canteen,Westminster,W1J 7PJ,3,1,-0.1468176,51.506435
+2026-12-08,rating_changed,427974,Lo'S Noodle Factory,Manufacturers/packers,Westminster,W1D 6EZ,2,4,-0.1319765,51.5116852
+2026-12-08,rating_changed,1724879,MacJ/Doner/Fueld/Chih/HailC/Built/YouV/EggsP,Takeaway/sandwich shop,Westminster,W9 2AH,2,4,-0.1973763,51.5237424
+2026-12-08,rating_changed,1359694,Maido Sushi,Restaurant/Cafe/Canteen,Westminster,NW8 6PD,3,4,-0.1726908,51.5336121
+2026-12-08,rating_changed,1991797,Miss Tiramisu,Takeaway/sandwich shop,Westminster,WC2H 7JH,AwaitingInspection,4,-0.1290166,51.5114671
+2026-12-08,rating_changed,2006603,PRO TOUCH SA COMMUNITY INTEREST COMPANY,Caring Premises,Westminster,W9 2AN,AwaitingInspection,4,,
+2026-12-08,rating_changed,413795,Soho House,Restaurant/Cafe/Canteen,Westminster,W1D 4EB,2,5,-0.1304571,51.5132437
+2026-12-08,rating_changed,1157787,Tannourine Restaurant,Takeaway/sandwich shop,Westminster,W9 2HP,2,3,-0.1935914,51.5224882
+2026-12-08,rating_changed,1731260,The Hero,Pub/bar/nightclub,Westminster,W9 2JD,4,5,-0.1886303,51.5243631
+2026-12-08,rating_changed,2021377,Tiffanys 1905,Distributors/Transporters,Westminster,W1B 5PW,AwaitingInspection,1,-0.138709,51.5126915
+2026-12-08,removed,1933406,Dinner Ladies,Restaurant/Cafe/Canteen,City of London Corporation,EC2V 7DE,AwaitingInspection,,-0.0951429,51.5167942
+2026-12-08,removed,294472,Giorgio At Leadenhall (Italian),Restaurant/Cafe/Canteen,City of London Corporation,EC3V 1LT,5,,-0.083804,51.512453
+2026-12-08,removed,1877911,Nuvola Pizza,Takeaway/sandwich shop,Croydon,CR0 1LD,4,,-0.0951249971985817,51.3746376037598
+2026-12-08,removed,1885691,Burger Attack,Distributors/Transporters,Hackney,E8 4AH,5,,-0.0754441,51.5457343
+2026-12-08,removed,1866121,Patty&Bun,Distributors/Transporters,Hackney,E8 4AH,5,,-0.0754441,51.5457343
+2026-12-08,removed,1903906,THE PEMMICAN PROJECT UK LTD,Manufacturers/packers,Hackney,E8 4AH,4,,-0.0754441,51.5457343
+2026-12-08,removed,1933822,4Chi Food Fusion/4Chi Soul Food at The Hare & Hounds,Takeaway/sandwich shop,Waltham Forest,E10 7LD,0,,-0.0287704,51.568799
+2026-12-08,removed,1779457,Atlas Foods,Retailers - other,Waltham Forest,E4 8LP,1,,-0.0176967,51.6167129
+2026-12-08,removed,1779464,Charminar Restaurant,Restaurant/Cafe/Canteen,Waltham Forest,E15 2DE,3,,-0.0054276,51.5541782
+2026-12-08,removed,1911641,Fly Fresh Fish,Retailers - other,Waltham Forest,E17 7DB,1,,-0.0297775,51.5825655
+2026-12-08,removed,1371584,Gravity Well Taproom Limited,Pub/bar/nightclub,Waltham Forest,E10 6JT,0,,,
+2026-12-08,removed,1383310,Matcha Sundays,Retailers - other,Waltham Forest,E11,3,,,
+2026-12-08,removed,1922422,My Little Kingdom Childcare,Caring Premises,Waltham Forest,E4 8LP,5,,-0.0177036,51.6152293
+2026-12-08,removed,1714281,Roshan Nuts and Dried Fruit,Retailers - other,Waltham Forest,E10 7LA,0,,-0.0246737,51.5707625
+2026-12-08,removed,1203312,Strawberry Fields Day Nursery,Caring Premises,Waltham Forest,E10 5EP,5,,-0.0117993,51.5632071
+2026-12-08,removed,514600,The Village Bakery,Takeaway/sandwich shop,Waltham Forest,E17 9NJ,5,,-0.0133677,51.582181
+2026-12-08,removed,1688831,Nua,Restaurant/Cafe/Canteen,Westminster,W1T 4JL,5,,-0.1389238,51.5205005
