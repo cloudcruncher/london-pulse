@@ -1,0 +1,35 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-09,rating_changed,1884911,Mira Cafe,Restaurant/Cafe/Canteen,Barking and Dagenham,IG11 0HE,2,3,0.0944382,51.5284173
+2026-12-09,rating_changed,1623934,Payal Does Desserts,Other catering premises,Barnet,HA8,5,4,,
+2026-12-09,rating_changed,2022192,Strawberry Patisserie,Restaurant/Cafe/Canteen,Barnet,N12 9QG,AwaitingInspection,4,-0.1762286,51.614891
+2026-12-09,rating_changed,987787,Caffe Nero,Restaurant/Cafe/Canteen,Bromley,BR1 1EA,5,4,0.0167409,51.400057
+2026-12-09,rating_changed,1589229,Boulangerie Jade,Restaurant/Cafe/Canteen,Ealing,W4 5LG,3,2,-0.262998,51.496207
+2026-12-09,rating_changed,1793679,Terrace Bakery,Restaurant/Cafe/Canteen,Ealing,NW10 6QN,5,1,-0.2599032,51.5269614
+2026-12-09,rating_changed,1892347,Kofi,Restaurant/Cafe/Canteen,Enfield,N21 3LH,4,2,-0.104189,51.626414
+2026-12-09,rating_changed,954852,La Rocca,Restaurant/Cafe/Canteen,Enfield,N21 3SA,5,4,-0.095947,51.631757
+2026-12-09,rating_changed,1998953,Taylorshaw @ Lift - Aylward,School/college/university,Enfield,N18 1NB,AwaitingInspection,2,-0.081554,51.617728
+2026-12-09,rating_changed,1719364,Flowers Lounge,Restaurant/Cafe/Canteen,Harrow,HA2 8EX,5,1,-0.358777,51.560604
+2026-12-09,rating_changed,1748210,Vaghaar Restaurant,Restaurant/Cafe/Canteen,Harrow,HA5 5PB,5,4,-0.381638,51.591612
+2026-12-09,rating_changed,1992987,PASTO PASTA,Takeaway/sandwich shop,Hillingdon,UB7 7QL,AwaitingInspection,4,-0.47359,51.513848
+2026-12-09,rating_changed,1992979,Tops Pizza (West Drayton),Restaurant/Cafe/Canteen,Hillingdon,UB7 7QH,AwaitingInspection,1,-0.4728986,51.5128422
+2026-12-09,rating_changed,1439979,TRAMPOLINE,Restaurant/Cafe/Canteen,Islington,N1 8EA,5,4,-0.1038855,51.5349843
+2026-12-09,rating_changed,1569998,The Crown,Pub/bar/nightclub,Kensington and Chelsea,SW3 6LB,5,3,-0.173273,51.490096
+2026-12-09,rating_changed,1560265,Phoreal Vietnamese Street Food,Mobile caterer,Kingston-Upon-Thames,KT1,5,1,,
+2026-12-09,rating_changed,1987320,Cajun Corner,Restaurant/Cafe/Canteen,Lambeth,SW9 8EQ,AwaitingInspection,3,-0.1157205,51.4620551
+2026-12-09,rating_changed,1919553,Banh Banh Vietnamese,Takeaway/sandwich shop,Lewisham,SE14 5RS,4,3,-0.0442037,51.4845436
+2026-12-09,rating_changed,1599186,Sangley Fish & Kebab House,Takeaway/sandwich shop,Lewisham,SE6 2JT,2,3,-0.011441,51.442275
+2026-12-09,rating_changed,979259,Darkhorse Restaurant & Bar,Restaurant/Cafe/Canteen,Newham,E20 1FS,5,4,-0.0106509,51.5477154
+2026-12-09,rating_changed,2011166,Khawmali - Fresh Coconut & Drink,Retailers - other,Newham,E15 1XA,AwaitingInspection,4,,
+2026-12-09,rating_changed,1592325,Harrison Catering Services,Other catering premises,Richmond-Upon-Thames,TW1 2EF,5,4,-0.3104664,51.4559641
+2026-12-09,rating_changed,1608605,Golden delight,Takeaway/sandwich shop,Southwark,SE1 3AL,4,2,-0.073988,51.493687
+2026-12-09,rating_changed,1977484,12th Street Burgers & Shakes,Other catering premises,Tower Hamlets,E2 9DT,AwaitingInspection,2,-0.0585796,51.5332981
+2026-12-09,rating_changed,1474739,"Miss Rice, Maopao Mini Hotpot, Master Malatang",Other catering premises,Tower Hamlets,E1 4UN,0,3,-0.0520078,51.52006
+2026-12-09,rating_changed,1848466,Nur Falafel,Restaurant/Cafe/Canteen,Tower Hamlets,E3 5LU,3,1,-0.033863,51.531941
+2026-12-09,rating_changed,149150,Sonargaon Restaurant,Takeaway/sandwich shop,Tower Hamlets,E1 1DE,4,1,-0.062658,51.5187527
+2026-12-09,rating_changed,1905685,Bright Horizons Leytonstone Day Nursery and Preschool,Caring Premises,Waltham Forest,E11 1HX,0,4,0.0118882,51.5703299
+2026-12-09,rating_changed,1516046,Epic Burgers,Restaurant/Cafe/Canteen,Waltham Forest,E4 7EX,5,4,0.0004764,51.6305407
+2026-12-09,rating_changed,1267505,FLVRS,Restaurant/Cafe/Canteen,Waltham Forest,E17 9AH,3,4,-0.0154046,51.5761725
+2026-12-09,rating_changed,1333667,Magazin 2 Culturi,Retailers - other,Waltham Forest,E10 5PS,3,1,-0.0066423,51.5583985
+2026-12-09,rating_changed,1729027,The Voujon,Restaurant/Cafe/Canteen,Waltham Forest,E4 6AN,5,4,0.0101344,51.6339369
+2026-12-09,rating_changed,1619587,Black Bear Burger,Restaurant/Cafe/Canteen,Westminster,SW1E 5NE,4,3,-0.1443307,51.4963598
+2026-12-09,rating_changed,1804906,Josephine Parisian Brasserie,Restaurant/Cafe/Canteen,Westminster,W1U 4AU,5,3,-0.1513146,51.518862
