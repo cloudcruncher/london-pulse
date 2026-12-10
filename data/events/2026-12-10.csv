@@ -1,0 +1,40 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-10,rating_changed,1635510,Eko Cafe,Takeaway/sandwich shop,Barnet,NW2 2HY,5,4,-0.197098,51.562359
+2026-12-10,rating_changed,1052058,Saffron Indian Diner,Restaurant/Cafe/Canteen,Bexley,DA15 9JN,3,4,0.117603,51.447443
+2026-12-10,rating_changed,1608848,ALTONA POLI,Restaurant/Cafe/Canteen,Camden,NW1 2SA,5,3,-0.1228107,51.5302527
+2026-12-10,rating_changed,1624071,Doumo,Takeaway/sandwich shop,Camden,W1T 4RU,3,0,-0.1366705,51.5199072
+2026-12-10,rating_changed,1981218,FARMHOUSE KITCHEN,Takeaway/sandwich shop,Camden,W1T 6BW,AwaitingInspection,4,-0.1416091,51.5235826
+2026-12-10,rating_changed,423983,Holy Trinity C of E Primary School,School/college/university,Camden,NW1 8DE,5,3,-0.145197004079819,51.544548034668
+2026-12-10,rating_changed,1261535,SIX BY NICO,Restaurant/Cafe/Canteen,Camden,W1T 1RX,5,4,-0.1355793,51.5190985
+2026-12-10,rating_changed,1297525,Go Falafel,Takeaway/sandwich shop,City of London Corporation,EC4N 4SJ,5,3,-0.093627,51.512596
+2026-12-10,rating_changed,1577781,Davidson Pre School,Caring Premises,Croydon,CR0 6DD,5,3,-0.0812169,51.3874577
+2026-12-10,rating_changed,1621513,Selhurst Nursery School And Children's Centre,Caring Premises,Croydon,SE25 5PL,4,3,-0.0896300002932549,51.3903045654297
+2026-12-10,rating_changed,934003,Domino's Pizza,Takeaway/sandwich shop,Ealing,W13 0TL,5,2,-0.3273453,51.509975
+2026-12-10,rating_changed,1521410,Farm W5 Food Stand,Takeaway/sandwich shop,Ealing,W5 5AH,5,2,-0.306777,51.512593
+2026-12-10,rating_changed,1111615,Noormahal Sweets,Manufacturers/packers,Ealing,UB1 1JH,1,3,-0.384647,51.511228
+2026-12-10,rating_changed,1207534,Stone's Fish & Chips,Restaurant/Cafe/Canteen,Ealing,W3 0BU,5,3,-0.265848,51.519027
+2026-12-10,rating_changed,470046,New Noodle Bar,Takeaway/sandwich shop,Hackney,E9 6ND,0,4,-0.0546202,51.5461662
+2026-12-10,rating_changed,1691285,Imusix Place,Pub/bar/nightclub,Hammersmith and Fulham,W14 8TQ,1,3,-0.206913,51.492171
+2026-12-10,rating_changed,1933981,Mattcup Roastery,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W12 7LH,AwaitingInspection,4,,
+2026-12-10,rating_changed,2000474,Bekash,Restaurant/Cafe/Canteen,Havering,RM1 2LA,AwaitingInspection,3,0.187081,51.574883
+2026-12-10,rating_changed,520189,Jennies Fish & Chips,Takeaway/sandwich shop,Hillingdon,UB10 9HP,5,4,-0.44936,51.541127
+2026-12-10,rating_changed,2019804,Yumchi,Takeaway/sandwich shop,Hillingdon,UB10 0NS,AwaitingInspection,3,-0.444624,51.528611
+2026-12-10,rating_changed,1731079,Alessio's Pizza @The Lexington Pub,Other catering premises,Islington,N1 9JB,5,4,-0.1114157,51.5317695
+2026-12-10,rating_changed,1839075,River Lane Cafe,Restaurant/Cafe/Canteen,Islington,N4 2DW,2,4,,
+2026-12-10,rating_changed,334360,Luigi's Delicatessen,Retailers - other,Kensington and Chelsea,SW10 9TW,4,3,-0.18089,51.485826
+2026-12-10,rating_changed,1214482,K Parsons Butchers,Retailers - other,Newham,E15 1XA,3,4,0.000835,51.5410771
+2026-12-10,rating_changed,1362996,St Francis Roman Catholic School,School/college/university,Newham,E15 1HB,5,4,0.007062,51.547489
+2026-12-10,rating_changed,1792352,Al Kahf Go,Other catering premises,Tower Hamlets,E1 7RA,5,3,-0.071184,51.515754
+2026-12-10,rating_changed,913725,Bahara - Indian Kitchen and Culture,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6QL,4,2,-0.0719794,51.5202284
+2026-12-10,rating_changed,92900,Cafe Grill,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6PU,5,2,-0.0715697,51.5183242
+2026-12-10,rating_changed,80892,"Carolines Pizza, Bravo Pizza",Takeaway/sandwich shop,Tower Hamlets,E3 4TN,3,1,-0.0339483,51.5230231
+2026-12-10,rating_changed,84850,Shamim's Perfect Fried Chicken,Restaurant/Cafe/Canteen,Tower Hamlets,E14 0EG,2,4,-0.0105796,51.5114781
+2026-12-10,rating_changed,2017489,Sylhet Fried Chicken (SFC),Restaurant/Cafe/Canteen,Tower Hamlets,E14 0EG,AwaitingInspection,4,-0.010112,51.51155
+2026-12-10,rating_changed,1214582,The Orchard,Takeaway/sandwich shop,Tower Hamlets,E14 0JW,3,4,0.008024,51.508418
+2026-12-10,rating_changed,1930020,Juniper Pursuits at Yardley Primary School & Nursery,School/college/university,Waltham Forest,E4 7PH,AwaitingInspection,1,,
+2026-12-10,rating_changed,1571772,AAA Convenience Store,Retailers - other,Wandsworth,SW15 4AE,4,1,-0.2379444,51.4471229
+2026-12-10,rating_changed,1571539,Ginger And Garlic,Takeaway/sandwich shop,Wandsworth,SW15 4HJ,5,4,-0.2399222,51.4500934
+2026-12-10,rating_changed,1836353,60 Degrees Coffee,Restaurant/Cafe/Canteen,Westminster,SW1P 1SB,2,4,-0.1347988,51.4965773
+2026-12-10,rating_changed,1650736,Chill House,Restaurant/Cafe/Canteen,Westminster,W1J 7JE,2,4,-0.1467788,51.5063265
+2026-12-10,rating_changed,1523781,Seoul Plaza,Takeaway/sandwich shop,Westminster,WC2H 0NE,2,4,-0.1287992,51.5122011
+2026-12-10,rating_changed,2000234,temper tantrums,Restaurant/Cafe/Canteen,Westminster,W1G 0EH,AwaitingInspection,4,-0.147469,51.5159506
