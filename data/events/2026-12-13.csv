@@ -1,0 +1,24 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-13,rating_changed,1999088,Wallis  Chicken,Restaurant/Cafe/Canteen,Barnet,NW4 1RR,AwaitingInspection,3,-0.223112,51.590083
+2026-12-13,rating_changed,1994090,Renz Kitchen,Other catering premises,Croydon,CR0,AwaitingInspection,4,,
+2026-12-13,rating_changed,1545411,Top Chef Cafe,Restaurant/Cafe/Canteen,Greenwich,SE9 1DA,4,1,0.0495895,51.4511067
+2026-12-13,rating_changed,1796203,Bangers,Restaurant/Cafe/Canteen,Hackney,EC2A  4NA,5,4,-0.083994,51.524368
+2026-12-13,rating_changed,991592,Brunswick East,Restaurant/Cafe/Canteen,Hackney,N16 8JH,5,4,-0.07649,51.5493215
+2026-12-13,rating_changed,1944626,FINE TASTE CHINESE RESTAURANT,Restaurant/Cafe/Canteen,Hackney,N1 4LS,AwaitingInspection,3,-0.0782889,51.5429124
+2026-12-13,rating_changed,615819,La Tua Pasta Ltd,Mobile caterer,Hackney,E8 4PH,5,3,,
+2026-12-13,rating_changed,999499,Cafe Rich Point,Other catering premises,Merton,KT3 6JF,5,2,-0.23874,51.394654
+2026-12-13,rating_changed,200149,Ecklee Grill,Takeaway/sandwich shop,Merton,"",5,4,-0.23821931,51.3947425
+2026-12-13,rating_changed,480172,Jin Go Gae,Restaurant/Cafe/Canteen,Merton,KT3 4NL,5,0,-0.239117,51.400013
+2026-12-13,rating_changed,1089043,Legend Kebab,Other catering premises,Merton,KT3 6NB,5,1,-0.2388697,51.394195
+2026-12-13,rating_changed,1018831,Bangla Cash & Carry,Retailers - other,Newham,E7 0EW,4,3,0.025401,51.550897
+2026-12-13,rating_changed,1076901,Cups & Jars Limited,Restaurant/Cafe/Canteen,Newham,E7 0EW,5,3,0.0254,51.550896
+2026-12-13,rating_changed,2019625,Forest Gate Food And Wine,Retailers - other,Newham,E7 0EW,AwaitingInspection,1,0.0254,51.550896
+2026-12-13,rating_changed,1990433,Mr K's Butcher,Retailers - other,Newham,E6 2SA,AwaitingInspection,1,0.0616413,51.5336521
+2026-12-13,rating_changed,1957850,Zam Zam Restaurant,Takeaway/sandwich shop,Newham,E13 0RA,AwaitingInspection,1,0.0290049,51.5376432
+2026-12-13,rating_changed,1950254,Dixy Chicken,Takeaway/sandwich shop,Waltham Forest,E17 4PG,0,1,-0.0200588,51.5889754
+2026-12-13,rating_changed,1878172,YeEnat Messob Restaurant,Restaurant/Cafe/Canteen,Waltham Forest,E17 4PH,1,3,-0.0181292,51.58986
+2026-12-13,rating_changed,680076,Chinatown Bakery,Manufacturers/packers,Westminster,WC2H 7JR,2,1,-0.2042747,53.6121665
+2026-12-13,rating_changed,412998,Le Beaujolais,Restaurant/Cafe/Canteen,Westminster,WC2H 9NJ,5,3,-0.1285104,51.5129159
+2026-12-13,rating_changed,413656,Little Italy,Restaurant/Cafe/Canteen,Westminster,W1D 4RN,5,2,-0.1312522,51.5135351
+2026-12-13,rating_changed,411913,Nani's Cafe,Restaurant/Cafe/Canteen,Westminster,W1W 6PX,4,2,-0.142488,51.5200534
+2026-12-13,rating_changed,1206514,Pret A Manger,Restaurant/Cafe/Canteen,Westminster,W2 2EN,5,2,-0.1610617,51.5141321
