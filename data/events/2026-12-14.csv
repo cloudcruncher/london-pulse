@@ -1,0 +1,8 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-14,rating_changed,1775838,Mozzafellas,Restaurant/Cafe/Canteen,Barnet,HA8 7EJ,4,1,-0.278403,51.610313
+2026-12-14,rating_changed,1292427,Matooke Supermarket,Retailers - other,Croydon,CR7 8RU,3,4,-0.0942945,51.3982107
+2026-12-14,rating_changed,1988934,Raggio Di Sole,Restaurant/Cafe/Canteen,Croydon,CR0 1AE,AwaitingInspection,3,-0.1021637,51.3671604
+2026-12-14,rating_changed,1959996,The Burger Firm,Takeaway/sandwich shop,Croydon,CR0 1LD,AwaitingInspection,3,-0.093697,51.3748917
+2026-12-14,rating_changed,1798740,KOKO BUNSIK,Takeaway/sandwich shop,Kingston-Upon-Thames,KT1 1SS,4,3,-0.3017373,51.4110942
+2026-12-14,rating_changed,1704067,Ham Deli,Retailers - other,Richmond-Upon-Thames,TW10 5LF,3,4,-0.306696,51.4313809
+2026-12-14,rating_changed,739807,Kokoro,Takeaway/sandwich shop,Sutton,SM1 1LX,5,4,-0.193362,51.364422
