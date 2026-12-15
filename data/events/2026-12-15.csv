@@ -76,7 +76,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-15,new,2024041,Tehari Ghor,Restaurant/Cafe/Canteen,Tower Hamlets,E1 4UN,,AwaitingInspection,-0.0513634,51.5206338
 2026-12-15,new,2024034,The Natural B,Retailers - other,Tower Hamlets,E14,,AwaitingInspection,,
 2026-12-15,new,2024049,Things She Makes,Retailers - other,Tower Hamlets,E1 5,,AwaitingInspection,,
-2026-12-15,new,2024038,Tong,Restaurant/Cafe/Canteen,Tower Hamlets,E1 4UN,,AwaitingInspection,-0.0513634,51.5206338
+2026-12-15,new,2024038,Tong,Restaurant/Cafe/Canteen,Tower Hamlets,E1 4UN,,5,,
 2026-12-15,new,2011096,ASP GRILL,Takeaway/sandwich shop,Westminster,SW1V 1PB,,AwaitingInspection,-0.1450222,51.4910381
 2026-12-15,new,2024911,Adam & Eve,Pub/bar/nightclub,Westminster,SW1H 9EX,,5,-0.1356342,51.4994053
 2026-12-15,new,2013713,B Kitchen,Takeaway/sandwich shop,Westminster,SW1V 1RX,,AwaitingInspection,-0.139285,51.4921972
@@ -142,7 +142,18 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-15,rating_changed,1962528,KYO PATISSERIE,Takeaway/sandwich shop,Camden,W1T 2QE,AwaitingInspection,3,-0.1349434,51.5198438
 2026-12-15,rating_changed,1934368,MATCHADO,Restaurant/Cafe/Canteen,Camden,WC1A 2QH,AwaitingInspection,3,,
 2026-12-15,rating_changed,2009345,Refill Store,Retailers - other,Camden,WC1X 8SF,AwaitingInspection,4,-0.1167997,51.520795
+2026-12-15,rating_changed,1860118,B.Kitchen,Takeaway/sandwich shop,City of London Corporation,EC2V 6BJ,Exempt,AwaitingInspection,,
 2026-12-15,rating_changed,2018135,Brass Dove - Chancery Lane,Pub/bar/nightclub,City of London Corporation,EC4A 1AN,AwaitingInspection,3,-0.107822,51.516782
+2026-12-15,rating_changed,1209122,Fitness First,Restaurant/Cafe/Canteen,City of London Corporation,EC3M 5JE,Exempt,5,-0.079413,51.513029
+2026-12-15,rating_changed,1933403,ISS Facilities @ Capgemini,Restaurant/Cafe/Canteen,City of London Corporation,EC4V 4HN,Exempt,AwaitingInspection,-0.0966976,51.5116576
+2026-12-15,rating_changed,1697363,Mv Hurlingham,Other catering premises,City of London Corporation,SW1P 4XL,Exempt,AwaitingInspection,,
+2026-12-15,rating_changed,1047975,"Nespresso, SU07 Unit A, Ground floor",Retailers - other,City of London Corporation,EC4M 9AF,Exempt,AwaitingInspection,-0.09523,51.513548
+2026-12-15,rating_changed,1938755,Nunutrition,Other catering premises,City of London Corporation,EC4A,Exempt,AwaitingInspection,,
+2026-12-15,rating_changed,1611001,Nuzest,Importers/Exporters,City of London Corporation,EC4M 7AU,Exempt,AwaitingInspection,-0.1024503,51.5152504
+2026-12-15,rating_changed,1955135,Restaurant Associates At Two Sigma,Other catering premises,City of London Corporation,EC2M 4YH,Exempt,AwaitingInspection,-0.077762,51.516635
+2026-12-15,rating_changed,293943,S P Chauhan Pharmacy,Retailers - other,City of London Corporation,EC1M 7AA,Exempt,5,-0.09738,51.522495
+2026-12-15,rating_changed,293772,The Nuance Group (UK) Limited (Aelia),Retailers - other,City of London Corporation,E16 2PX,Exempt,5,0.0464361,51.5041475
+2026-12-15,rating_changed,1651225,Thomas Foods UK,Importers/Exporters,City of London Corporation,EC4M 8AB,Exempt,AwaitingInspection,-0.0982688,51.5144169
 2026-12-15,rating_changed,1589223,Alkhayr Halal Meat,Retailers - other,Ealing,UB2 5HH,3,4,-0.388546,51.500383
 2026-12-15,rating_changed,1867532,Amir's Dry Age House,Retailers - other,Ealing,UB5 5AE,1,4,-0.3763909,51.5438727
 2026-12-15,rating_changed,1582812,Aramark @ Southall Community College,School/college/university,Ealing,UB1 1DP,5,2,-0.380162,51.507659
@@ -178,11 +189,13 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-15,rating_changed,1224715,Sushi Gourmet,Takeaway/sandwich shop,Sutton,SM3 9AA,5,4,-0.225716,51.372119
 2026-12-15,rating_changed,801264,Aldi,Retailers - supermarkets/hypermarkets,Tower Hamlets,E1 4UJ,AwaitingInspection,5,-0.0501126,51.5221199
 2026-12-15,rating_changed,1815366,CHI CHI + THE PASTA FAMILY,Takeaway/sandwich shop,Tower Hamlets,E1 5JL,2,5,-0.071025,51.520193
+2026-12-15,rating_changed,68113,Fodal Supermarket,Retailers - other,Tower Hamlets,E14 3QA,0,3,,
 2026-12-15,rating_changed,731074,Funky Cellar,Retailers - other,Tower Hamlets,E1 6EA,2,5,-0.0754891,51.5200662
 2026-12-15,rating_changed,2019098,Island Flavours Ltd,Other catering premises,Tower Hamlets,E3 3,AwaitingInspection,Exempt,,
 2026-12-15,rating_changed,1512912,Le Bab,Takeaway/sandwich shop,Tower Hamlets,E14 5HZ,4,5,-0.0202962,51.5057611
 2026-12-15,rating_changed,83670,Rogues,Restaurant/Cafe/Canteen,Tower Hamlets,E2 9EG,2,3,-0.0588868,51.5321791
 2026-12-15,rating_changed,1932677,Soju Korean Food,Restaurant/Cafe/Canteen,Tower Hamlets,E2 9DA,AwaitingInspection,1,-0.057121,51.533606
+2026-12-15,rating_changed,42436,Tiffin Restaurant,Restaurant/Cafe/Canteen,Tower Hamlets,E1 2LX,AwaitingPublication,4,,
 2026-12-15,rating_changed,2021669,Wellbeing Space,Retailers - other,Tower Hamlets,E2 0HB,AwaitingInspection,5,,
 2026-12-15,rating_changed,2019101,Wick House,Restaurant/Cafe/Canteen,Tower Hamlets,E3 2NT,AwaitingInspection,5,-0.0212193,51.5396436
 2026-12-15,rating_changed,1907074,Yulin Chinese Food,Other catering premises,Tower Hamlets,E2 0EJ,0,2,-0.0563795,51.5263914
@@ -247,6 +260,20 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-15,removed,1961773,New Thaimoom and Smoky Wok,Takeaway/sandwich shop,Bromley,BR5 1DG,3,,0.0715846,51.3897935
 2026-12-15,removed,1947533,Surties Crave,Other catering premises,Bromley,BR1,AwaitingInspection,,,
 2026-12-15,removed,1826870,Bibi's Cullum Street,Takeaway/sandwich shop,City of London Corporation,EC3M 7JJ,4,,-0.082747,51.5119969
+2026-12-15,removed,1543936,Card Factory,Retailers - other,City of London Corporation,EC3M 6BL,Exempt,,-0.0828186,51.5116653
+2026-12-15,removed,1991673,Dr Johnson's House,Retailers - other,City of London Corporation,EC4A 3DE,Exempt,,-0.1081591,51.5150355
+2026-12-15,removed,1710129,Evans Cycles,Retailers - other,City of London Corporation,EC4M 7LH,Exempt,,-0.1041637,51.5144134
+2026-12-15,removed,1945983,Fairways London,Restaurant/Cafe/Canteen,City of London Corporation,"",Exempt,,,
+2026-12-15,removed,1589779,Guildhall Art Gallery,Retailers - other,City of London Corporation,EC2P 2EJ,Exempt,,-0.09212091,51.51518285
+2026-12-15,removed,1608066,Just Eat For Business,Retailers - other,City of London Corporation,EC4M 7RF,Exempt,,-0.1030992,51.5164466
+2026-12-15,removed,1024656,Molton Brown,Retailers - other,City of London Corporation,EC3M 3BD,Exempt,,-0.082274,51.511143
+2026-12-15,removed,1653576,Next (Unit 4 & 5),Retailers - other,City of London Corporation,EC3M 3DX,Exempt,,,
+2026-12-15,removed,1158783,"Oliver Bonas, Unit 24",Retailers - other,City of London Corporation,EC4M 9AF,Exempt,,-0.09523,51.513548
+2026-12-15,removed,1916331,"One Rebel, 31 Lower Circle",Retailers - other,City of London Corporation,EC2M 2QS,Exempt,,-0.08359,51.518925
+2026-12-15,removed,1788117,Superdrug Stores Plc,Retailers - other,City of London Corporation,EC2V 7JB,Exempt,,,
+2026-12-15,removed,1538282,Uncorked Limited,Retailers - other,City of London Corporation,EC2R 7DN,Exempt,,-0.0875843,51.5165052
+2026-12-15,removed,1914083,Vendaway,Retailers - other,City of London Corporation,EC2N 4AA,Exempt,,-0.0815987,51.5157159
+2026-12-15,removed,1708925,"Wework, The Cursitor Building",Restaurant/Cafe/Canteen,City of London Corporation,WC2A 1EN,Exempt,,-0.111685000360012,51.5160903930664
 2026-12-15,removed,1796568,Deli Polonia,Retailers - other,Ealing,W5 2NH,5,,-0.3039596,51.5125492
 2026-12-15,removed,1154450,Shree Jalaram Mandir - Greenford,Other catering premises,Ealing,UB6 9LB,5,,,
 2026-12-15,removed,1604013,Loaded Naan,Takeaway/sandwich shop,Harrow,HA2 0EU,4,,-0.3530113,51.5651016
