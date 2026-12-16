@@ -82,6 +82,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-16,new,2025884,Ivan Ramen,Other catering premises,Hammersmith and Fulham,W12 9AH,,AwaitingInspection,,
 2026-12-16,new,2025886,Old City Arms,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W6 9DA,,AwaitingInspection,,
 2026-12-16,new,2025885,TWO-PRESS,Mobile caterer,Hammersmith and Fulham,SW6 1NR,,AwaitingInspection,,
+2026-12-16,new,2026315,K & M Halal Meat,Retailers - other,Hillingdon,UB3 2AA,,0,,
 2026-12-16,new,2025872,Based,Other catering premises,Kingston-Upon-Thames,KT2,,AwaitingInspection,,
 2026-12-16,new,2025868,Becky Sharples,Other catering premises,Kingston-Upon-Thames,KT5,,AwaitingInspection,,
 2026-12-16,new,2025867,Dandelion Nursery School,Other catering premises,Kingston-Upon-Thames,KT2,,AwaitingInspection,,
@@ -243,7 +244,13 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-16,rating_changed,1735690,Dulce Limited,Retailers - supermarkets/hypermarkets,Havering,RM1 1SX,4,1,0.1832661,51.5742158
 2026-12-16,rating_changed,2000489,Meshi,Restaurant/Cafe/Canteen,Havering,RM7 9NP,AwaitingInspection,3,0.1609197,51.5743566
 2026-12-16,rating_changed,1693835,North Street Food & Wine,Retailers - other,Havering,RM5 3AA,4,3,,
+2026-12-16,rating_changed,1768564,Balveen's Wines & Spirits,Retailers - other,Hillingdon,UB3 3HF,4,3,,
 2026-12-16,rating_changed,2020210,Beans and Bowls,Restaurant/Cafe/Canteen,Hillingdon,HA5 1QZ,AwaitingInspection,4,-0.3977011,51.5771316
+2026-12-16,rating_changed,1985967,Chohan Sweets,Manufacturers/packers,Hillingdon,UB3 1ST,AwaitingInspection,Exempt,,
+2026-12-16,rating_changed,520148,Grants Fish Bar Ltd,Takeaway/sandwich shop,Hillingdon,UB8 3JD,1,5,,
+2026-12-16,rating_changed,1655698,Hillside Infant School Breakfast and After School Club,School/college/university,Hillingdon,HA6 1RX,4,5,,
+2026-12-16,rating_changed,1802384,Manor pizza,Takeaway/sandwich shop,Hillingdon,HA4 0AL,4,5,,
+2026-12-16,rating_changed,519564,Sunflower House Nursery,Caring Premises,Hillingdon,UB8 3HW,4,5,,
 2026-12-16,rating_changed,1676036,Islington Town House,Pub/bar/nightclub,Islington,N1 0RW,5,3,-0.1070373,51.5337403
 2026-12-16,rating_changed,1977894,Rehana Supermarket,Retailers - supermarkets/hypermarkets,Islington,N7 6AE,AwaitingInspection,4,-0.1165109,51.5592161
 2026-12-16,rating_changed,1841476,Sasa Sushi,Restaurant/Cafe/Canteen,Islington,EC1V 4NN,5,4,-0.1051527,51.5301667
@@ -371,6 +378,9 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-16,removed,1973618,The Nurturing Nest Daycare,Caring Premises,Hackney,N16 6TA,AwaitingInspection,,-0.0661908,51.574871
 2026-12-16,removed,1941154,The Whole Pie,Mobile caterer,Hackney,E5 8PJ,AwaitingInspection,,-0.0645752,51.5578482
 2026-12-16,removed,1980686,Weeknight Diner,Other catering premises,Hackney,N1 4HU,AwaitingInspection,,-0.0808979,51.544313
+2026-12-16,removed,519683,K & M Halal Meat Ltd,Retailers - other,Hillingdon,UB3 2AA,3,,-0.418844,51.507485
+2026-12-16,removed,520442,Rosedale Academy,School/college/university,Hillingdon,UB3 2SE,5,,-0.429206,51.519998
+2026-12-16,removed,519737,South Ruislip Early Years Centre,Caring Premises,Hillingdon,HA4 0LR,5,,-0.390607,51.559615
 2026-12-16,removed,1745985,Gather Friends,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT1 1JT,5,,-0.3068781,51.4089338
 2026-12-16,removed,1981653,Guru Kitchen,Takeaway/sandwich shop,Kingston-Upon-Thames,KT1 1JS,AwaitingInspection,,-0.306276,51.409802
 2026-12-16,removed,1385405,Malden Oaks,School/college/university,Kingston-Upon-Thames,KT2 5QY,4,,-0.308871,51.431062
