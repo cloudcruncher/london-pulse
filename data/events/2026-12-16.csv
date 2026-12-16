@@ -1,0 +1,232 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-16,new,1543936,Card Factory,Retailers - other,City of London Corporation,EC3M 6BL,,Exempt,-0.0828186,51.5116653
+2026-12-16,new,1991673,Dr Johnson's House,Retailers - other,City of London Corporation,EC4A 3DE,,Exempt,-0.1081591,51.5150355
+2026-12-16,new,1710129,Evans Cycles,Retailers - other,City of London Corporation,EC4M 7LH,,Exempt,-0.1041637,51.5144134
+2026-12-16,new,1945983,Fairways London,Restaurant/Cafe/Canteen,City of London Corporation,"",,Exempt,,
+2026-12-16,new,1589779,Guildhall Art Gallery,Retailers - other,City of London Corporation,EC2P 2EJ,,Exempt,-0.09212091,51.51518285
+2026-12-16,new,1608066,Just Eat For Business,Retailers - other,City of London Corporation,EC4M 7RF,,Exempt,-0.1030992,51.5164466
+2026-12-16,new,1024656,Molton Brown,Retailers - other,City of London Corporation,EC3M 3BD,,Exempt,-0.082274,51.511143
+2026-12-16,new,1653576,Next (Unit 4 & 5),Retailers - other,City of London Corporation,EC3M 3DX,,Exempt,,
+2026-12-16,new,1158783,"Oliver Bonas, Unit 24",Retailers - other,City of London Corporation,EC4M 9AF,,Exempt,-0.09523,51.513548
+2026-12-16,new,1916331,"One Rebel, 31 Lower Circle",Retailers - other,City of London Corporation,EC2M 2QS,,Exempt,-0.08359,51.518925
+2026-12-16,new,1788117,Superdrug Stores Plc,Retailers - other,City of London Corporation,EC2V 7JB,,Exempt,,
+2026-12-16,new,1538282,Uncorked Limited,Retailers - other,City of London Corporation,EC2R 7DN,,Exempt,-0.0875843,51.5165052
+2026-12-16,new,1914083,Vendaway,Retailers - other,City of London Corporation,EC2N 4AA,,Exempt,-0.0815987,51.5157159
+2026-12-16,new,1708925,"Wework, The Cursitor Building",Restaurant/Cafe/Canteen,City of London Corporation,WC2A 1EN,,Exempt,-0.111685000360012,51.5160903930664
+2026-12-16,new,2025452,"805 Restaurants, Old Kent Road",Takeaway/sandwich shop,Croydon,SW16 4RW,,AwaitingInspection,-0.120345,51.4086852
+2026-12-16,new,2025434,Adeena Cuisine,Restaurant/Cafe/Canteen,Croydon,CR0 1NG,,AwaitingInspection,-0.0995170027017593,51.3681449890137
+2026-12-16,new,2025424,Albany Lodge Care Home,Caring Premises,Croydon,CR0 2BZ,,AwaitingInspection,-0.0924044,51.3817951
+2026-12-16,new,2025422,Alyanas Eatery,Other catering premises,Croydon,CR0,,AwaitingInspection,,
+2026-12-16,new,2025423,Arisekidz At Harris Academy South Norwood,School/college/university,Croydon,SE25 6AE,,AwaitingInspection,-0.0747170001268387,51.4000854492188
+2026-12-16,new,2025414,Asake Apata,Mobile caterer,Croydon,CR0,,AwaitingInspection,,
+2026-12-16,new,2025441,Bitebox,Mobile caterer,Croydon,CR0,,AwaitingInspection,,
+2026-12-16,new,2025445,Broccoli & Ice / Sh!t&Sug@r,Mobile caterer,Croydon,CR8,,AwaitingInspection,,
+2026-12-16,new,2025436,CR0 Kitchen / Roots & Simmmer,Takeaway/sandwich shop,Croydon,CR0 1DQ,,AwaitingInspection,-0.0990770012140274,51.3642082214355
+2026-12-16,new,2025420,Co-op Food - Thornton Heath,Retailers - supermarkets/hypermarkets,Croydon,CR7 8BB,,AwaitingInspection,-0.1056725,51.4088266
+2026-12-16,new,2025416,Coco And Nut Coffee Limpsfield Road,Restaurant/Cafe/Canteen,Croydon,CR2 9BX,,AwaitingInspection,-0.0649024,51.3192928
+2026-12-16,new,2025435,"Coombe Vale Care Home, Coombe Vale",Other catering premises,Croydon,CR2 7EA,,AwaitingInspection,-0.0893557,51.3649197
+2026-12-16,new,2001704,Crown And Sceptre,Pub/bar/nightclub,Croydon,CR2 6RB,,4,-0.0963839963078499,51.3595123291016
+2026-12-16,new,2025444,Gunis Kitchen,Mobile caterer,Croydon,CR7,,AwaitingInspection,,
+2026-12-16,new,2025413,Homemade Tiffin,Takeaway/sandwich shop,Croydon,CR7 7ES,,AwaitingInspection,-0.106457002460957,51.3893699645996
+2026-12-16,new,2025447,I H Catering And Maintenance @ Victory Club,Restaurant/Cafe/Canteen,Croydon,SE25 6XY,,AwaitingInspection,,
+2026-12-16,new,2025446,Irresistiball Falafel,Mobile caterer,Croydon,CR0 1RG,,AwaitingInspection,-0.101607002317905,51.3728637695313
+2026-12-16,new,2025440,Ishtam Home-Restaurant,Mobile caterer,Croydon,CR8,,AwaitingInspection,,
+2026-12-16,new,2025426,Janes Bakery Old Coulsdon,Retailers - other,Croydon,CR5 1EN,,AwaitingInspection,-0.117199,51.3006843
+2026-12-16,new,2025425,Janes Bakery South Croydon,Retailers - other,Croydon,CR2 6EL,,AwaitingInspection,-0.0975629985332489,51.3542976379395
+2026-12-16,new,2008894,Kayleigh's Little Grove,Caring Premises,Croydon,CR8,,AwaitingInspection,,
+2026-12-16,new,2025442,Marvias Caribbean Punch,Mobile caterer,Croydon,CR0,,AwaitingInspection,,
+2026-12-16,new,2025432,McDonald's,Restaurant/Cafe/Canteen,Croydon,CR0 4NX,,AwaitingInspection,-0.118069000542164,51.3687324523926
+2026-12-16,new,1999277,Meat Master And Grocer,Retailers - other,Croydon,CR7 8RZ,,AwaitingInspection,-0.0983060002326965,51.3987693786621
+2026-12-16,new,2025438,Megadeals Hub / AK Mart,Mobile caterer,Croydon,CR0,,AwaitingInspection,,
+2026-12-16,new,2025450,Orion & Owa Associates,Mobile caterer,Croydon,CR7,,AwaitingInspection,,
+2026-12-16,new,2022423,Resistance Kitchen,Other catering premises,Croydon,SW16 3LZ,,AwaitingInspection,,
+2026-12-16,new,2025415,Shilajit,Mobile caterer,Croydon,SE25,,AwaitingInspection,,
+2026-12-16,new,2025433,Susans Sourdough,Other catering premises,Croydon,CR0,,AwaitingInspection,,
+2026-12-16,new,2025439,Test On Buds,Mobile caterer,Croydon,SW16,,AwaitingInspection,,
+2026-12-16,new,2025421,The Pizza Joint,Takeaway/sandwich shop,Croydon,CR0 1BJ,,AwaitingInspection,-0.0977948,51.3637261
+2026-12-16,new,2025448,The Purple Bakery,Mobile caterer,Croydon,SE19,,AwaitingInspection,,
+2026-12-16,new,2025449,The Sweet Provision,Mobile caterer,Croydon,CR0,,AwaitingInspection,,
+2026-12-16,new,2025428,Tops Pizza,Takeaway/sandwich shop,Croydon,CR0 1NE,,5,-0.100022003054619,51.3694839477539
+2026-12-16,new,2025437,Umbers Kitchen,Mobile caterer,Croydon,CR5,,AwaitingInspection,,
+2026-12-16,new,2025443,Veg & Virtue Elan,Takeaway/sandwich shop,Croydon,CR0 2BX,,AwaitingInspection,-0.0970439985394478,51.3772125244141
+2026-12-16,new,1358010,Pebble Bread London Limited,Manufacturers/packers,Ealing,NW10 7PF,,AwaitingInspection,-0.2784109,51.5278009
+2026-12-16,new,2025392,1010 supermarket,Retailers - other,Hackney,N16 5SA,,AwaitingInspection,-0.0743659,51.5658241
+2026-12-16,new,2025388,876 Cuisine,Restaurant/Cafe/Canteen,Hackney,E5 9JY,,AwaitingInspection,-0.057946,51.5631072
+2026-12-16,new,2025397,Alfonso’s,Restaurant/Cafe/Canteen,Hackney,N16 7UN,,AwaitingInspection,-0.0686238,51.5545607
+2026-12-16,new,2025395,BANTAMA JUNCTION RESTAURANT AND LOUNGE,Restaurant/Cafe/Canteen,Hackney,E8 3NS,,AwaitingInspection,-0.0555948,51.5429354
+2026-12-16,new,2025396,Dishy London Ltd,Other catering premises,Hackney,EC2A 3PD,,AwaitingInspection,-0.0809158,51.525384
+2026-12-16,new,2025391,Dub Pan,Restaurant/Cafe/Canteen,Hackney,E8 1DU,,AwaitingInspection,-0.0543006,51.5471005
+2026-12-16,new,2025383,H?I AN,Restaurant/Cafe/Canteen,Hackney,E2 8DY,,AwaitingInspection,-0.0768416,51.5310635
+2026-12-16,new,1561565,La Bell Cuisine,Other catering premises,Hackney,E5 9,,5,,
+2026-12-16,new,2025385,Land Chocolate,Manufacturers/packers,Hackney,E2 8HZ,,AwaitingInspection,-0.0757364,51.5319716
+2026-12-16,new,2025384,Maji Groceries,Retailers - other,Hackney,E8 2NA,,AwaitingInspection,-0.071082,51.5472541
+2026-12-16,new,2025398,Marble Bakery,Retailers - other,Hackney,E2 8EA,,AwaitingInspection,-0.0757364,51.5319716
+2026-12-16,new,2025382,Mount Zion Foods,Mobile caterer,Hackney,E9 6DY,,AwaitingInspection,-0.0481822,51.5505263
+2026-12-16,new,2025393,Natural Edge,Takeaway/sandwich shop,Hackney,E8 3PN,,5,-0.0572246,51.5417556
+2026-12-16,new,2025386,PAPA'S GREEK GRILL,Restaurant/Cafe/Canteen,Hackney,E9 6BB,,AwaitingInspection,-0.038444,51.549222
+2026-12-16,new,2025387,People's Chocie Caribbean,Restaurant/Cafe/Canteen,Hackney,E8 4AE,,AwaitingInspection,-0.0758484,51.5433309
+2026-12-16,new,2025394,Piccolo Forno Jean,Retailers - other,Hackney,N16 9EJ,,AwaitingInspection,-0.0883259,51.5539396
+2026-12-16,new,2025389,Pizza GoGo Stoke Newington,Takeaway/sandwich shop,Hackney,N16 9EH,,AwaitingInspection,-0.0893156,51.5551068
+2026-12-16,new,2025381,Prince George,Pub/bar/nightclub,Hackney,E8 3AG,,AwaitingInspection,-0.0679873,51.545063
+2026-12-16,new,2025390,Spicy N bites LTD,Restaurant/Cafe/Canteen,Hackney,E9 6QU,,AwaitingInspection,-0.0477357,51.5434326
+2026-12-16,new,1725210,Afrofeast cuisine,Restaurant/Cafe/Canteen,Redbridge,IG1,,4,,
+2026-12-16,new,2025720,Al Basher Markets,Restaurant/Cafe/Canteen,Redbridge,IG1,,AwaitingInspection,,
+2026-12-16,new,2025716,Cadiz Enterprise UK ltd,Restaurant/Cafe/Canteen,Redbridge,IG2,,AwaitingInspection,,
+2026-12-16,new,809981,Fijiri,Takeaway/sandwich shop,Redbridge,IG2 7RT,,AwaitingInspection,0.094526,51.576121
+2026-12-16,new,1073084,Flavours of Punjab,Restaurant/Cafe/Canteen,Redbridge,IG1 1LR,,5,0.076141,51.559371
+2026-12-16,new,2025711,Graberz,Restaurant/Cafe/Canteen,Redbridge,IG2 6NE,,AwaitingInspection,0.0650954,51.576761
+2026-12-16,new,2025717,Karma Biotics Ltd,Restaurant/Cafe/Canteen,Redbridge,RM6,,AwaitingInspection,,
+2026-12-16,new,2025713,Kathmandu bite,Takeaway/sandwich shop,Redbridge,IG1 1EQ,,AwaitingInspection,0.0738987,51.5580715
+2026-12-16,new,2025714,Kays Kitchen Joint,Restaurant/Cafe/Canteen,Redbridge,E18,,AwaitingInspection,,
+2026-12-16,new,1244867,Little Gems Tiney Nursery,Restaurant/Cafe/Canteen,Redbridge,IG7,,AwaitingInspection,,
+2026-12-16,new,2025712,Onmyway Local Shop,Restaurant/Cafe/Canteen,Redbridge,IG6,,AwaitingInspection,,
+2026-12-16,new,443836,Palaette South Woodford,Restaurant/Cafe/Canteen,Redbridge,E18 2PA,,4,0.021229,51.596705
+2026-12-16,new,1914012,Pantheavalley Ltd,Caring Premises,Redbridge,IG6,,AwaitingInspection,,
+2026-12-16,new,2025710,Raging Bull,Restaurant/Cafe/Canteen,Redbridge,IG1 2LW,,AwaitingInspection,0.0741979,51.5508911
+2026-12-16,new,1318122,Redbridge Kitchen,Restaurant/Cafe/Canteen,Redbridge,IG2,,AwaitingInspection,,
+2026-12-16,new,1886307,Sushi & Bento House,Takeaway/sandwich shop,Redbridge,RM6 4AL,,AwaitingInspection,0.128749,51.570632
+2026-12-16,new,2025715,Thali house ltd,Restaurant/Cafe/Canteen,Redbridge,IG3 9JX,,AwaitingInspection,0.0990836,51.5607711
+2026-12-16,new,2025719,Urban Nourish,Restaurant/Cafe/Canteen,Redbridge,IG4,,AwaitingInspection,,
+2026-12-16,new,2025718,Zenvio Wellness,Restaurant/Cafe/Canteen,Redbridge,RM6,,AwaitingInspection,,
+2026-12-16,rating_changed,1717082,Abegbeskitchen,Other catering premises,Barnet,NW9,5,4,,
+2026-12-16,rating_changed,2022176,Nayla Patisserie,Retailers - other,Barnet,NW11 7ES,AwaitingInspection,4,-0.198453,51.579555
+2026-12-16,rating_changed,756970,Temple Fortune Kosher Deli,Retailers - other,Barnet,NW11 0DL,3,2,-0.200184,51.585409
+2026-12-16,rating_changed,1808687,Village Kebab,Takeaway/sandwich shop,Bexley,DA17 5JE,3,1,0.147136,51.48303
+2026-12-16,rating_changed,2002075,Chutney Lane,Restaurant/Cafe/Canteen,Bromley,BR1 2RL,AwaitingInspection,4,0.0347835,51.4042686
+2026-12-16,rating_changed,1998232,CHICKEN VALLEY,Restaurant/Cafe/Canteen,Camden,NW1 7JE,AwaitingInspection,1,-0.1392482,51.5348131
+2026-12-16,rating_changed,1860118,B.Kitchen,Retailers - other,City of London Corporation,EC2V 6BJ,AwaitingInspection,Exempt,,
+2026-12-16,rating_changed,1209122,Fitness First,Restaurant/Cafe/Canteen,City of London Corporation,EC3M 5JE,5,Exempt,-0.079413,51.513029
+2026-12-16,rating_changed,1933403,ISS Facilities @ Capgemini,Restaurant/Cafe/Canteen,City of London Corporation,EC4V 4HN,AwaitingInspection,Exempt,-0.0966976,51.5116576
+2026-12-16,rating_changed,1697363,Mv Hurlingham,Other catering premises,City of London Corporation,SW1P 4XL,AwaitingInspection,Exempt,,
+2026-12-16,rating_changed,1047975,"Nespresso, SU07 Unit A, Ground Floor",Retailers - other,City of London Corporation,EC4M 9AF,AwaitingInspection,Exempt,-0.09523,51.513548
+2026-12-16,rating_changed,1938755,Nunutrition,Other catering premises,City of London Corporation,EC4A,AwaitingInspection,Exempt,,
+2026-12-16,rating_changed,1611001,Nuzest,Importers/Exporters,City of London Corporation,EC4M 7AU,AwaitingInspection,Exempt,-0.1024503,51.5152504
+2026-12-16,rating_changed,1955135,Restaurant Associates At Two Sigma,Other catering premises,City of London Corporation,EC2M 4YH,AwaitingInspection,Exempt,-0.077762,51.516635
+2026-12-16,rating_changed,293943,S P Chauhan Pharmacy,Retailers - other,City of London Corporation,EC1M 7AA,5,Exempt,-0.09738,51.522495
+2026-12-16,rating_changed,293772,The Nuance Group (UK) Limited (Aelia),Retailers - other,City of London Corporation,E16 2PX,5,Exempt,0.0464361,51.5041475
+2026-12-16,rating_changed,1651225,Thomas Foods UK,Importers/Exporters,City of London Corporation,EC4M 8AB,AwaitingInspection,Exempt,-0.0982688,51.5144169
+2026-12-16,rating_changed,1945053,AKM Express / Premier Convenience Store,Retailers - other,Croydon,SE19 3HB,AwaitingInspection,5,-0.106284998357296,51.4224166870117
+2026-12-16,rating_changed,9965,Canterbury Childrens Centre,Caring Premises,Croydon,CR0 3HH,5,4,-0.117141000926495,51.3853988647461
+2026-12-16,rating_changed,1434960,Cantinho Do Nando,Restaurant/Cafe/Canteen,Croydon,CR2 6EL,4,3,-0.0975629985332489,51.3542976379395
+2026-12-16,rating_changed,2022384,Eminent Support Services,Caring Premises,Croydon,SE25 5BH,AwaitingInspection,5,-0.0713813,51.3913248
+2026-12-16,rating_changed,1012414,Krupa News,Retailers - other,Croydon,SE25 6EA,4,5,-0.075934000313282,51.398494720459
+2026-12-16,rating_changed,801869,Memories Restaurant,Takeaway/sandwich shop,Croydon,CR7 8JJ,1,0,-0.0996439978480339,51.4049797058105
+2026-12-16,rating_changed,1281323,Mini Munchkins Nursery,Caring Premises,Croydon,CR0 6HA,4,5,-0.0832490026950836,51.3820343017578
+2026-12-16,rating_changed,190016,Roti Island / Porshe,Restaurant/Cafe/Canteen,Croydon,SE25 4UY,4,1,-0.0673139989376068,51.3949546813965
+2026-12-16,rating_changed,1045686,Shanghai Wok,Takeaway/sandwich shop,Croydon,SE19 2EZ,0,5,-0.080935001373291,51.4177665710449
+2026-12-16,rating_changed,1472058,Shirley Halal Meat Shop,Retailers - other,Croydon,CR0 8NG,5,1,-0.0302859991788864,51.3697891235352
+2026-12-16,rating_changed,1987189,Suya X Jollof,Mobile caterer,Croydon,CR8,AwaitingInspection,4,,
+2026-12-16,rating_changed,2014164,Taste Max Pizza,Takeaway/sandwich shop,Croydon,CR0 1RJ,AwaitingInspection,3,-0.101098999381065,51.3729705810547
+2026-12-16,rating_changed,1412436,Vicky Corner Shop,Retailers - other,Croydon,CR7 8HY,4,5,-0.0945999994874001,51.4083709716797
+2026-12-16,rating_changed,1051587,Villa Maria Private Nursing Home,Caring Premises,Croydon,CR2 7BD,AwaitingPublication,3,-0.090582,51.3616842
+2026-12-16,rating_changed,1764451,Watan Bazaar,Retailers - other,Croydon,SW16 4EU,4,3,-0.1239373,51.4129604
+2026-12-16,rating_changed,1032381,Al-Haad,Restaurant/Cafe/Canteen,Ealing,UB1 1LP,5,1,-0.382622,51.511847
+2026-12-16,rating_changed,1034059,Laroash,Takeaway/sandwich shop,Ealing,W5 2NX,5,4,-0.302056,51.515519
+2026-12-16,rating_changed,1385190,Midan Market,Retailers - other,Ealing,UB6 8SH,4,2,-0.351354,51.528884
+2026-12-16,rating_changed,1418929,Southgate Kebab,Takeaway/sandwich shop,Enfield,N14 5BJ,4,1,-0.128243997693062,51.6320610046387
+2026-12-16,rating_changed,1332985,The Pantry (UK) Ltd,School/college/university,Enfield,N9 8PT,1,4,-0.0448434,51.6330944
+2026-12-16,rating_changed,2002117,Anita's,Distributors/Transporters,Hackney,N16,AwaitingInspection,5,,
+2026-12-16,rating_changed,1371737,CAKE BOX,Other catering premises,Hackney,E8 4AH,4,5,-0.0756326,51.545027
+2026-12-16,rating_changed,2013497,DUO Bike Workshop & Coffee Bar,Restaurant/Cafe/Canteen,Hackney,E8 3QE,AwaitingInspection,5,-0.0555017,51.5419159
+2026-12-16,rating_changed,469951,Euro Cafe,Restaurant/Cafe/Canteen,Hackney,E8 4DL,4,5,-0.076962,51.538808
+2026-12-16,rating_changed,1931103,Forty hall farm coffee,Takeaway/sandwich shop,Hackney,N1 3,AwaitingInspection,5,,
+2026-12-16,rating_changed,1935142,House of Hackney Ltd,Retailers - other,Hackney,EC2A 4ER,AwaitingInspection,Exempt,-0.0833174,51.524497
+2026-12-16,rating_changed,1952550,Kazoku,Restaurant/Cafe/Canteen,Hackney,E8 2,AwaitingInspection,5,,
+2026-12-16,rating_changed,1993812,Mellors Catering,School/college/university,Hackney,E9 6EJ,AwaitingInspection,5,-0.0528744,51.5501046
+2026-12-16,rating_changed,469372,Mr Sikander Akram,Retailers - other,Hackney,E8 2NP,4,5,-0.0748199,51.548224
+2026-12-16,rating_changed,470746,Ridley Green Grocer,Retailers - other,Hackney,E8 2NR,3,5,-0.07322,51.5480685
+2026-12-16,rating_changed,469384,Song Que Restaurant & Cafe,Restaurant/Cafe/Canteen,Hackney,E2 8DY,2,5,-0.0768826,51.5307764
+2026-12-16,rating_changed,2016209,Spice Hut,Restaurant/Cafe/Canteen,Hackney,E8 2NP,AwaitingInspection,5,-0.0744838,51.5483263
+2026-12-16,rating_changed,1993806,Sprinkled Goodies,Other catering premises,Hackney,E9 6ER,AwaitingInspection,5,-0.0502216,51.5510728
+2026-12-16,rating_changed,1872258,The Bath House,Restaurant/Cafe/Canteen,Hackney,E9 5JH,2,4,-0.029478,51.5471722
+2026-12-16,rating_changed,1418336,Tre Colori,Restaurant/Cafe/Canteen,Hackney,E2 7NX,4,5,-0.0769731,51.5276035
+2026-12-16,rating_changed,1914607,kichiya,Manufacturers/packers,Hackney,E8 3PH,3,5,-0.0577,51.54114
+2026-12-16,rating_changed,1735690,Dulce Limited,Retailers - supermarkets/hypermarkets,Havering,RM1 1SX,4,1,0.1832661,51.5742158
+2026-12-16,rating_changed,2000489,Meshi,Restaurant/Cafe/Canteen,Havering,RM7 9NP,AwaitingInspection,3,0.1609197,51.5743566
+2026-12-16,rating_changed,1693835,North Street Food & Wine,Retailers - other,Havering,RM5 3AA,4,3,,
+2026-12-16,rating_changed,2020210,Beans and Bowls,Restaurant/Cafe/Canteen,Hillingdon,HA5 1QZ,AwaitingInspection,4,-0.3977011,51.5771316
+2026-12-16,rating_changed,1676036,Islington Town House,Pub/bar/nightclub,Islington,N1 0RW,5,3,-0.1070373,51.5337403
+2026-12-16,rating_changed,1977894,Rehana Supermarket,Retailers - supermarkets/hypermarkets,Islington,N7 6AE,AwaitingInspection,4,-0.1165109,51.5592161
+2026-12-16,rating_changed,1841476,Sasa Sushi,Restaurant/Cafe/Canteen,Islington,EC1V 4NN,5,4,-0.1051527,51.5301667
+2026-12-16,rating_changed,1734912,Stella's,Retailers - other,Islington,N1 4QY,1,3,-0.0872504,51.5500013
+2026-12-16,rating_changed,2010114,Villas Cafe,Restaurant/Cafe/Canteen,Islington,N7 7NS,AwaitingInspection,3,-0.1132652,51.5609534
+2026-12-16,rating_changed,1654119,Kinoya,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW1X 7XL,5,4,-0.163052,51.499603
+2026-12-16,rating_changed,1321740,Sardary's,Retailers - other,Kensington and Chelsea,SW5 9BA,5,4,-0.1911661,51.4902121
+2026-12-16,rating_changed,1754270,Mix Store,Retailers - other,Lambeth,SE1 7AB,4,1,-0.1120162,51.5012772
+2026-12-16,rating_changed,2013218,Martins Newsagents,Retailers - other,Newham,E7 0LW,AwaitingInspection,4,0.033833,51.553691
+2026-12-16,rating_changed,1991887,Uly Uly,Other catering premises,Newham,E20,AwaitingInspection,3,,
+2026-12-16,rating_changed,1964787,Ali’s Kitchen,Restaurant/Cafe/Canteen,Redbridge,E18 1NG,AwaitingInspection,3,0.033747,51.590554
+2026-12-16,rating_changed,1709974,Caroline's Pizza trading as Crush Burger,Takeaway/sandwich shop,Redbridge,IG4 5DX,1,5,0.058925,51.578424
+2026-12-16,rating_changed,544638,Chester,Takeaway/sandwich shop,Redbridge,IG1 2RT,5,4,0.073783,51.552893
+2026-12-16,rating_changed,1492828,Hellims on Wheels,Restaurant/Cafe/Canteen,Redbridge,IG1,5,1,,
+2026-12-16,rating_changed,1803371,Ozlem Patisserie,Retailers - other,Redbridge,E18 1AD,2,1,,
+2026-12-16,rating_changed,943600,Papa Johns Pizza,Takeaway/sandwich shop,Redbridge,IG6 2AW,3,5,0.080664,51.588922
+2026-12-16,rating_changed,443517,Sahara House,Caring Premises,Redbridge,IG2 6ER,5,4,0.065948,51.57447
+2026-12-16,rating_changed,1745505,Taza Chaiwala,Takeaway/sandwich shop,Redbridge,IG3 9JX,1,3,0.0983438,51.5606854
+2026-12-16,rating_changed,1931537,YH Foods,Restaurant/Cafe/Canteen,Redbridge,IG3,AwaitingInspection,4,,
+2026-12-16,rating_changed,1939771,Yes Chef Eats Ltd,Restaurant/Cafe/Canteen,Redbridge,E18 1LN,AwaitingInspection,5,0.029611,51.590715
+2026-12-16,rating_changed,1574682,Charm Thai Dining,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW11 8JD,5,3,-0.3295243,51.4271225
+2026-12-16,rating_changed,1574295,Gosia's Cafe & Deli,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW11 8QY,3,4,-0.3370209,51.4258713
+2026-12-16,rating_changed,363779,Roca cafe,Restaurant/Cafe/Canteen,Southwark,SE1 3AA,5,2,-0.079785,51.496309
+2026-12-16,rating_changed,2024037,4r Nepalese Bites,Restaurant/Cafe/Canteen,Tower Hamlets,E1 4UN,AwaitingInspection,5,-0.0513634,51.5206338
+2026-12-16,rating_changed,620045,Mini Convoy,Retailers - other,Tower Hamlets,E1 2LX,3,4,-0.061796,51.513153
+2026-12-16,rating_changed,2024041,Tehari Ghor,Restaurant/Cafe/Canteen,Tower Hamlets,E1 4UN,AwaitingInspection,5,-0.0513634,51.5206338
+2026-12-16,rating_changed,514368,Coffee Inn,Restaurant/Cafe/Canteen,Waltham Forest,E10 6AJ,5,0,-0.0113356,51.576814
+2026-12-16,rating_changed,1315143,Indulge Dining,Other catering premises,Waltham Forest,E10 7BT,5,1,-0.0222866,51.5642476
+2026-12-16,rating_changed,1228282,L'Hirondelle Kitchen,Restaurant/Cafe/Canteen,Waltham Forest,E17 7JH,1,0,-0.0200294,51.5846676
+2026-12-16,rating_changed,1804594,Livs Baked Goodies,Other catering premises,Waltham Forest,E10 7BT,5,1,-0.0222866,51.5642476
+2026-12-16,rating_changed,2001631,On Fries,Takeaway/sandwich shop,Waltham Forest,E17 7JR,AwaitingInspection,1,-0.0241512,51.5831544
+2026-12-16,rating_changed,2001632,Ouna,Restaurant/Cafe/Canteen,Waltham Forest,E17 7JN,AwaitingInspection,4,,
+2026-12-16,rating_changed,2013731,Rodi Express,Retailers - other,Waltham Forest,E17 8PL,AwaitingInspection,4,-0.0265131,51.5772771
+2026-12-16,rating_changed,2009239,Shrimp & Co Walthamstow,Restaurant/Cafe/Canteen,Waltham Forest,E17 7FD,AwaitingInspection,1,-0.0197845,51.5849871
+2026-12-16,rating_changed,1045288,Taylorshaw at Highams Park School,Restaurant/Cafe/Canteen,Waltham Forest,E4 9PJ,5,4,0.0034954,51.6085475
+2026-12-16,rating_changed,1573166,345 Nursery School,Caring Premises,Wandsworth,SW18 3SA,3,4,-0.1764902,51.4530721
+2026-12-16,rating_changed,2001329,Cabman?s Shelter,Restaurant/Cafe/Canteen,Westminster,W9 2PT,AwaitingInspection,4,,
+2026-12-16,rating_changed,1978219,Central Park Hotel,Hotel/bed & breakfast/guest house,Westminster,W2 3SY,AwaitingInspection,2,-0.1854885,51.5112932
+2026-12-16,rating_changed,412049,Domino's Pizza,Restaurant/Cafe/Canteen,Westminster,W2 5QL,AwaitingInspection,2,-0.1972276,51.5187492
+2026-12-16,rating_changed,412573,Park Grand London Hyde Park,Hotel/bed & breakfast/guest house,Westminster,W2 6QA,5,3,-0.1802504,51.5157983
+2026-12-16,rating_changed,412261,Sadaf Restaurant,Restaurant/Cafe/Canteen,Westminster,W2 4UA,5,4,-0.1895737,51.5154839
+2026-12-16,rating_changed,1172693,Sticks'N'Sushi,Restaurant/Cafe/Canteen,Westminster,W1F 9RQ,5,3,-0.1370172,51.5124758
+2026-12-16,removed,2001718,Afiyin,Manufacturers/packers,Croydon,CR0,AwaitingInspection,,,
+2026-12-16,removed,1797249,Albany Lodge Nursing Home,Caring Premises,Croydon,CR0 2BZ,1,,-0.0932279974222183,51.381908416748
+2026-12-16,removed,1969324,Arisekidz,Caring Premises,Croydon,SE25 4RB,1,,-0.0650756,51.3895119
+2026-12-16,removed,937136,Bao Bao,Restaurant/Cafe/Canteen,Croydon,CR0 1LD,5,,-0.0951249971985817,51.3746376037598
+2026-12-16,removed,740993,Bashford & Co,Retailers - other,Croydon,CR2 0EJ,4,,-0.0835810005664825,51.3472442626953
+2026-12-16,removed,1755624,Blossom Cheesecakes By Krisz,Other catering premises,Croydon,CR0,4,,,
+2026-12-16,removed,1032235,Cake Creations By Debbie,Other catering premises,Croydon,CR5,4,,,
+2026-12-16,removed,1704581,Castella Fish And Chips,Takeaway/sandwich shop,Croydon,CR2 6PU,5,,-0.0973739996552467,51.3633689880371
+2026-12-16,removed,1687497,Crumble Mania Express,Takeaway/sandwich shop,Croydon,CR0 1LD,5,,-0.0951249971985817,51.3746376037598
+2026-12-16,removed,1393878,D K Cakes,Other catering premises,Croydon,CR0,4,,,
+2026-12-16,removed,528565,E & J Slush,Restaurant/Cafe/Canteen,Croydon,CR7,5,,,
+2026-12-16,removed,2014135,EJ Bakes & Cupcakes,Other catering premises,Croydon,SE19,AwaitingInspection,,,
+2026-12-16,removed,1694747,Events2Gift,Mobile caterer,Croydon,CR0,5,,,
+2026-12-16,removed,1271028,Foleys Brewing Company,Manufacturers/packers,Croydon,CR5,5,,,
+2026-12-16,removed,293470,Gustoso Restaurant And Bar At Lansdowne Hotel,Hotel/bed & breakfast/guest house,Croydon,CR0 2BX,4,,-0.0970439985394478,51.3772125244141
+2026-12-16,removed,1911576,Himalayan Dumpling,Takeaway/sandwich shop,Croydon,CR0 1LD,5,,-0.0951249971985817,51.3746376037598
+2026-12-16,removed,1973969,Il Raviolo,Mobile caterer,Croydon,SW16,AwaitingInspection,,,
+2026-12-16,removed,1888369,Light In Cake At St Marys Roman Catholic Church,Other catering premises,Croydon,CR0 2AR,AwaitingInspection,,,
+2026-12-16,removed,1050822,McDonalds,Restaurant/Cafe/Canteen,Croydon,CR0 4NX,5,,-0.118069000542164,51.3687324523926
+2026-12-16,removed,1012388,Memory Gate Photo Cafe,Restaurant/Cafe/Canteen,Croydon,CR0 3EX,5,,-0.122097998857498,51.3886070251465
+2026-12-16,removed,1138468,Mr Pretzels,Restaurant/Cafe/Canteen,Croydon,CR0 1UY,5,,-0.100593000650406,51.3761749267578
+2026-12-16,removed,1522897,Peninsula,Takeaway/sandwich shop,Croydon,CR0 1LD,5,,-0.0951249971985817,51.3746376037598
+2026-12-16,removed,1663679,Peri Peri Chicken Bite,Takeaway/sandwich shop,Croydon,CR0 7ER,3,,-0.06241500005126,51.3816184997559
+2026-12-16,removed,1962138,Purley Oaks Pizza,Takeaway/sandwich shop,Croydon,CR2 0QD,AwaitingInspection,,-0.0981975,51.3470599
+2026-12-16,removed,1744941,Riwayati Kitchen,Other catering premises,Croydon,CR0,4,,,
+2026-12-16,removed,481369,S & A Halal Butchers (BB Fatima Foods),Retailers - other,Croydon,SE25 4PP,1,,-0.0681890025734901,51.3953285217285
+2026-12-16,removed,701819,Serving Others Soup Kitchen / Church Of God Of Prophecy,Other catering premises,Croydon,SE25 5DS,4,,-0.0700799971818924,51.3855857849121
+2026-12-16,removed,1487047,Spoon And Rice,Takeaway/sandwich shop,Croydon,CR0 1LD,5,,-0.0951249971985817,51.3746376037598
+2026-12-16,removed,1255143,Sue The Cake Fairy,Other catering premises,Croydon,CR8,AwaitingInspection,,,
+2026-12-16,removed,1668785,The Cocktail Party,Mobile caterer,Croydon,SE19,5,,,
+2026-12-16,removed,2008902,The Party Plug,Restaurant/Cafe/Canteen,Croydon,SE25 4TA,AwaitingInspection,,-0.0729015,51.399614
+2026-12-16,removed,4335,Tops Pizza/Wingos Piri Piri,Takeaway/sandwich shop,Croydon,CR0 1NE,5,,-0.100022003054619,51.3694839477539
+2026-12-16,removed,1553323,Touch Of Class Caribbean Cuisine,Mobile caterer,Croydon,SW16,AwaitingInspection,,,
+2026-12-16,removed,6266,Victory Club,Restaurant/Cafe/Canteen,Croydon,SE25 6XY,5,,-0.0803949981927872,51.3973655700684
+2026-12-16,removed,1835235,Alfonso's Grill,Takeaway/sandwich shop,Hackney,E8 2PB,5,,-0.0756453,51.548831
+2026-12-16,removed,1973618,The Nurturing Nest Daycare,Caring Premises,Hackney,N16 6TA,AwaitingInspection,,-0.0661908,51.574871
+2026-12-16,removed,1941154,The Whole Pie,Mobile caterer,Hackney,E5 8PJ,AwaitingInspection,,-0.0645752,51.5578482
+2026-12-16,removed,1980686,Weeknight Diner,Other catering premises,Hackney,N1 4HU,AwaitingInspection,,-0.0808979,51.544313
+2026-12-16,removed,2010549,Elite Burgers,Takeaway/sandwich shop,Redbridge,E18 1AY,AwaitingInspection,,0.0249281,51.5936117
+2026-12-16,removed,1262663,Fat Fish Fishmongers and Butcher,Retailers - other,Redbridge,IG8 0HQ,5,,0.0338045,51.6080893
+2026-12-16,removed,1279643,Rj’s Fried Chicken,Takeaway/sandwich shop,Redbridge,IG2 7JD,5,,0.099036,51.577516
+2026-12-16,removed,1759187,The Ursuline Preparatory School,School/college/university,Redbridge,IG1 4QR,5,,,
+2026-12-16,removed,1911796,Totally Crumble,Restaurant/Cafe/Canteen,Redbridge,IG3,AwaitingInspection,,,
