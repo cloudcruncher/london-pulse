@@ -1,4 +1,14 @@
 event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-17,new,2026601,Feathr Supplements,Retailers - other,Greenwich,SE10 0WQ,,AwaitingInspection,,
+2026-12-17,new,2026599,Guinness World Records London,Restaurant/Cafe/Canteen,Greenwich,SE10 0DX,,AwaitingInspection,,
+2026-12-17,new,1966442,Smokay BBQ,Other catering premises,Greenwich,SE28,,AwaitingInspection,,
+2026-12-17,new,2026602,St Alfege School Food Bank,Other catering premises,Greenwich,SE10 9RB,,AwaitingInspection,,
+2026-12-17,new,2026603,TMDiaries8,Other catering premises,Greenwich,SE18,,AwaitingInspection,,
+2026-12-17,new,694772,Temple Pharmacy Ltd,Retailers - other,Greenwich,SE18 2NB,,Exempt,,
+2026-12-17,new,1919659,The Desi Spot,Takeaway/sandwich shop,Greenwich,SE18 1AH,,AwaitingInspection,,
+2026-12-17,new,2026604,The Oaks Care Home,Caring Premises,Greenwich,SE9 3PW,,AwaitingInspection,,
+2026-12-17,new,1170959,Totally Kidz,Caring Premises,Greenwich,SE8 3GH,,5,,
+2026-12-17,new,2026600,wildflour,Other catering premises,Greenwich,SE18,,AwaitingInspection,,
 2026-12-17,new,2026476,Allawiyahs Kitchen,Other catering premises,Merton,CR4,,AwaitingInspection,,
 2026-12-17,new,2026472,Ascot Tea Company,Mobile caterer,Merton,SW19 8UG,,AwaitingInspection,,
 2026-12-17,new,2026469,Bake My Day,Retailers - other,Merton,SW20,,AwaitingInspection,,
@@ -38,8 +48,15 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-17,rating_changed,1453203,DR HAMMER,Takeaway/sandwich shop,Camden,WC1V 7BW,0,4,-0.121673,51.517267
 2026-12-17,rating_changed,1747397,Bella Puglia Cafe,Restaurant/Cafe/Canteen,Ealing,W5 5EQ,5,3,,
 2026-12-17,rating_changed,1032813,Gurdwara Sri Guru Singh Sabha,Other catering premises,Ealing,UB2,5,2,,
+2026-12-17,rating_changed,1924077,Acacia House,Caring Premises,Greenwich,SE28 0DW,AwaitingInspection,5,,
+2026-12-17,rating_changed,1989297,Chestnut Cafe,Restaurant/Cafe/Canteen,Greenwich,SE13 7QS,AwaitingInspection,5,,
+2026-12-17,rating_changed,695500,Greenwich Tavern,Restaurant/Cafe/Canteen,Greenwich,SE10 9JH,4,5,,
+2026-12-17,rating_changed,1635747,House of Denna Ltd,Restaurant/Cafe/Canteen,Greenwich,SE18 6ST,3,5,,
+2026-12-17,rating_changed,1933058,Matoke Mama,Other catering premises,Greenwich,SE2,AwaitingInspection,5,,
 2026-12-17,rating_changed,1069652,TIWA N TIWA,Restaurant/Cafe/Canteen,Greenwich,SE18 1JQ,3,4,0.0927429,51.4870351
 2026-12-17,rating_changed,1924082,The Eastern Table,Other catering premises,Greenwich,SE2,AwaitingInspection,4,,
+2026-12-17,rating_changed,1545411,Top Chef Cafe,Restaurant/Cafe/Canteen,Greenwich,SE9 1DA,1,4,,
+2026-12-17,rating_changed,2023703,WHSmith,Retailers - other,Greenwich,SE10 0DY,AwaitingInspection,5,,
 2026-12-17,rating_changed,346409,Allans Bakery And Cafe,Retailers - other,Hammersmith and Fulham,W12 8LR,4,3,-0.220969,51.50484
 2026-12-17,rating_changed,344852,Cooks & Partners Ltd,Other catering premises,Hammersmith and Fulham,SW6 2BW,5,3,-0.186597,51.474485
 2026-12-17,rating_changed,1639572,Hayber Restaurant,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W12 7LJ,2,4,-0.2310454,51.5064046
@@ -94,6 +111,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-17,rating_changed,1930330,Meat Stop,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6NU,AwaitingInspection,5,,
 2026-12-17,rating_changed,50440,Ninety One Living Room,Pub/bar/nightclub,Tower Hamlets,E1 6QL,AwaitingInspection,5,,
 2026-12-17,rating_changed,1704607,Pink Aisle London,Takeaway/sandwich shop,Tower Hamlets,E1 6QR,AwaitingInspection,5,,
+2026-12-17,rating_changed,1961337,Ponchokhana Dine & Events,Restaurant/Cafe/Canteen,Tower Hamlets,E1 2EG,0,4,,
 2026-12-17,rating_changed,1963660,Pret a Manger (Europe) Ltd,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6EG,AwaitingInspection,5,,
 2026-12-17,rating_changed,1785618,"Rokas Code Shop, Euro Dot Limited",Takeaway/sandwich shop,Tower Hamlets,E14 9AN,AwaitingInspection,5,,
 2026-12-17,rating_changed,1786989,Singaporean Food,Takeaway/sandwich shop,Tower Hamlets,E1,AwaitingInspection,5,,
@@ -110,6 +128,16 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-17,rating_changed,1571804,Knight Express,Retailers - other,Wandsworth,SW17 9JG,3,1,-0.1601252,51.422322
 2026-12-17,rating_changed,580307,Cafe Murano,Restaurant/Cafe/Canteen,Westminster,SW1A 1HD,2,4,-0.1396076,51.5072651
 2026-12-17,rating_changed,2011084,RISE & BUN,Retailers - other,Westminster,W1F 9JG,AwaitingInspection,3,-0.1367155,51.5113918
+2026-12-17,removed,1226528,Apna Grill,Restaurant/Cafe/Canteen,Greenwich,SE18 1AH,5,,0.0857591,51.4870876
+2026-12-17,removed,1845970,Asakealadun/Phys Delight,Other catering premises,Greenwich,SE28,4,,,
+2026-12-17,removed,1350889,Divine cakes by Milda,Other catering premises,Greenwich,SE18,5,,,
+2026-12-17,removed,1635753,GREENWICH ALCOHOL VAPES & CIGAR DELIVERY / GREENWICH DRINKS & SNACK DELIVERY / 24/7 GREENWICH ALCOHOL DELIVERY / APPLEBERRY FOODS,Retailers - other,Greenwich,SE7 7SJ,4,,0.0289373,51.49011121
+2026-12-17,removed,1245929,Garlic My Bread,Retailers - other,Greenwich,SE18,5,,,
+2026-12-17,removed,1641982,Kitchen Plaza,Restaurant/Cafe/Canteen,Greenwich,SE18 1SL,3,,0.088154,51.4887446
+2026-12-17,removed,1972702,Pon,Other catering premises,Greenwich,SE9,AwaitingInspection,,,
+2026-12-17,removed,1451407,The Oaks Care Home,Caring Premises,Greenwich,SE9 3PW,5,,0.0740289,51.4320613
+2026-12-17,removed,1924065,buddie food services limited,Distributors/Transporters,Greenwich,SE10 0NU,AwaitingInspection,,0.0032671,51.493688
+2026-12-17,removed,1976647,ticasa,Other catering premises,Greenwich,SE2,AwaitingInspection,,,
 2026-12-17,removed,199907,Berties Burger Van,Mobile caterer,Merton,"",5,,,
 2026-12-17,removed,1588763,Cafe 110,Other catering premises,Merton,SW19 1AW,5,,-0.1872966,51.4202878
 2026-12-17,removed,2002002,Dishoom Permit Room,Restaurant/Cafe/Canteen,Merton,SW19 7NA,AwaitingInspection,,-0.2086814,51.4225038
