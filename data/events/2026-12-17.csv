@@ -1,4 +1,33 @@
 event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-17,new,2026476,Allawiyahs Kitchen,Other catering premises,Merton,CR4,,AwaitingInspection,,
+2026-12-17,new,2026472,Ascot Tea Company,Mobile caterer,Merton,SW19 8UG,,AwaitingInspection,,
+2026-12-17,new,2026469,Bake My Day,Retailers - other,Merton,SW20,,AwaitingInspection,,
+2026-12-17,new,2026480,Cafe 110,Restaurant/Cafe/Canteen,Merton,SW19 1AW,,AwaitingInspection,,
+2026-12-17,new,2026470,Comfort’s Blend,Other catering premises,Merton,CR4 1XQ,,AwaitingInspection,,
+2026-12-17,new,2026468,Etherean Mission UK,Retailers - other,Merton,CR4 2DG,,AwaitingInspection,,
+2026-12-17,new,2026484,Grill n Griddle,Takeaway/sandwich shop,Merton,CR4 4EA,,AwaitingInspection,,
+2026-12-17,new,2026483,IMMERSE SOCIAL CLUB,Restaurant/Cafe/Canteen,Merton,SW19 7BD,,AwaitingInspection,,
+2026-12-17,new,2026478,Kaya’s Cafe,Restaurant/Cafe/Canteen,Merton,CR4 2AP,,AwaitingInspection,,
+2026-12-17,new,2026471,Mai Thai Restaurant,Other catering premises,Merton,SW19 1QE,,AwaitingInspection,,
+2026-12-17,new,2026482,Ro Vietnamese,Takeaway/sandwich shop,Merton,SW19 2RD,,AwaitingInspection,,
+2026-12-17,new,2026474,STRORI,Other catering premises,Merton,SW19,,AwaitingInspection,,
+2026-12-17,new,1288905,Southwestraders Ltd,Retailers - other,Merton,CR4,,AwaitingInspection,,
+2026-12-17,new,2026481,Sproutsy,Other catering premises,Merton,SW19,,AwaitingInspection,,
+2026-12-17,new,2026479,The Candy Rose,Retailers - other,Merton,CR4,,AwaitingInspection,,
+2026-12-17,new,2026473,V&P Worldwide LTD/V&P Pantry,Distributors/Transporters,Merton,SW20 8DN,,AwaitingInspection,,
+2026-12-17,new,2026477,Wilson Wellbeing Centre,Retailers - other,Merton,CR4 2LF,,AwaitingInspection,,
+2026-12-17,new,2026475,Young Merton,Retailers - other,Merton,CR4 3ND,,AwaitingInspection,,
+2026-12-17,new,2026452,10 FBG UK Ltd t/a Meet Up,Restaurant/Cafe/Canteen,Tower Hamlets,E1 5HR,,AwaitingInspection,,
+2026-12-17,new,2026456,7th Eleven Limited,Manufacturers/packers,Tower Hamlets,E1 5NF,,AwaitingInspection,,
+2026-12-17,new,2026457,Boqadio,Takeaway/sandwich shop,Tower Hamlets,E1 7TD,,AwaitingInspection,,
+2026-12-17,new,2026450,Burnt Bakery and Restaurant,Other catering premises,Tower Hamlets,E2 9RF,,AwaitingInspection,,
+2026-12-17,new,2026454,Candy Flosss Creperie,Retailers - other,Tower Hamlets,E1 2LX,,AwaitingInspection,,
+2026-12-17,new,2026453,HongwanDuck,Retailers - other,Tower Hamlets,E1 2PH,,AwaitingInspection,,
+2026-12-17,new,1999115,Shareeb Ltd,Retailers - other,Tower Hamlets,E1 5,,AwaitingInspection,,
+2026-12-17,new,2026455,Slurp Dirty Soda,Takeaway/sandwich shop,Tower Hamlets,E1 6PU,,AwaitingInspection,,
+2026-12-17,new,49812,The Carpenters Arms,Pub/bar/nightclub,Tower Hamlets,E1 5RN,,AwaitingInspection,,
+2026-12-17,new,2026449,The Felix Project,Retailers - other,Tower Hamlets,E2 9HE,,AwaitingInspection,,
+2026-12-17,new,2026451,Yomi Cake Ltd,Restaurant/Cafe/Canteen,Tower Hamlets,E2 6EH,,AwaitingInspection,,
 2026-12-17,rating_changed,2019135,Alpha Club @ St Paulinus,Caring Premises,Bexley,DA1 4RW,AwaitingInspection,4,0.177270993590355,51.4544792175293
 2026-12-17,rating_changed,532632,Meera Nursing Home Ltd,Caring Premises,Brent,NW9 0QR,AwaitingInspection,4,-0.2680127,51.5942078
 2026-12-17,rating_changed,2002081,Love A Slice,Restaurant/Cafe/Canteen,Bromley,BR3 1DZ,AwaitingInspection,4,-0.0302268,51.4067548
@@ -30,6 +59,11 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-17,rating_changed,1402478,Caprini,Restaurant/Cafe/Canteen,Lambeth,SE1 8UD,4,2,-0.1117252,51.5040858
 2026-12-17,rating_changed,2019596,Muhiim,Restaurant/Cafe/Canteen,Lambeth,SW16 6HH,AwaitingInspection,1,-0.1314092,51.4268657
 2026-12-17,rating_changed,1832969,A&S Food & Wine,Retailers - other,Lewisham,SE4 2EL,3,4,-0.042819,51.464296
+2026-12-17,rating_changed,1941381,Koji Spirit Works,Manufacturers/packers,Merton,SW19 2RL,AwaitingInspection,5,,
+2026-12-17,rating_changed,616893,Lloyds Local,Retailers - other,Merton,SW19 1LH,4,5,,
+2026-12-17,rating_changed,1883359,Osman Squad pre school Ltd,School/college/university,Merton,CR4 2DJ,4,5,,
+2026-12-17,rating_changed,1991862,RISE Education School LTD,School/college/university,Merton,CR4 3ED,AwaitingInspection,5,,
+2026-12-17,rating_changed,200075,Shahi Catering,Takeaway/sandwich shop,Merton,SW19 8UG,4,5,,
 2026-12-17,rating_changed,864131,Bharuchi Halal Meat Corner,Retailers - other,Newham,E6 1BX,3,1,0.042952,51.538605
 2026-12-17,rating_changed,640938,Hartley Primary School,School/college/university,Newham,E6 1NT,5,3,,
 2026-12-17,rating_changed,1789974,Quicks Convenience Store,Retailers - other,Newham,E6 1LG,3,1,0.04545,51.533543
@@ -40,7 +74,34 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-17,rating_changed,1622174,Nirala,Retailers - other,Redbridge,IG3 8RH,5,3,0.101028,51.564998
 2026-12-17,rating_changed,1575221,Ivy Tree Nursery Hampton Limited,Caring Premises,Richmond-Upon-Thames,TW12 1NB,5,1,,
 2026-12-17,rating_changed,1813204,Vacherin limited,Restaurant/Cafe/Canteen,Southwark,SE1 2AF,5,4,-0.081349,51.505363
+2026-12-17,rating_changed,904004,13 Express Roman Road,Retailers - other,Tower Hamlets,E2 0QY,5,AwaitingInspection,,
+2026-12-17,rating_changed,1963737,Alby's Pizza,Restaurant/Cafe/Canteen,Tower Hamlets,E14 4DH,AwaitingInspection,5,,
+2026-12-17,rating_changed,1786982,Arepa,Takeaway/sandwich shop,Tower Hamlets,E1,AwaitingInspection,5,,
+2026-12-17,rating_changed,1907065,BaxterStorey - CBRE,Restaurant/Cafe/Canteen,Tower Hamlets,E14 4QJ,AwaitingInspection,5,,
+2026-12-17,rating_changed,1919149,Brush & Lever,Takeaway/sandwich shop,Tower Hamlets,E1 5LP,AwaitingInspection,5,,
+2026-12-17,rating_changed,1644476,Bubble & Chai,Retailers - other,Tower Hamlets,E1 7QR,5,1,,
+2026-12-17,rating_changed,1786986,Chai Baba,Takeaway/sandwich shop,Tower Hamlets,E1,AwaitingInspection,5,,
+2026-12-17,rating_changed,2024039,Citrus and Co,Other catering premises,Tower Hamlets,E14,AwaitingInspection,5,,
+2026-12-17,rating_changed,1893585,Crate To Plate,Manufacturers/packers,Tower Hamlets,E14 3RX,AwaitingInspection,5,,
+2026-12-17,rating_changed,1786991,Dutch Pancakes,Takeaway/sandwich shop,Tower Hamlets,E1,AwaitingInspection,5,,
+2026-12-17,rating_changed,1904860,Elias Ali,Retailers - other,Tower Hamlets,E1,AwaitingInspection,5,,
+2026-12-17,rating_changed,1924432,Fatchoy Canteen,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6PX,AwaitingInspection,5,,
+2026-12-17,rating_changed,1987970,H&W Catering Ltd,Restaurant/Cafe/Canteen,Tower Hamlets,E14 9XQ,AwaitingInspection,5,,
+2026-12-17,rating_changed,2024033,Imad's Syrian Kitchen,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6PL,AwaitingInspection,5,,
+2026-12-17,rating_changed,44733,KFC,Restaurant/Cafe/Canteen,Tower Hamlets,EC3N 4EE,AwaitingInspection,5,,
+2026-12-17,rating_changed,1786992,La Katsu,Takeaway/sandwich shop,Tower Hamlets,E1,AwaitingInspection,5,,
+2026-12-17,rating_changed,2021675,Lazeez Bites,Other catering premises,Tower Hamlets,E1 5,AwaitingInspection,5,,
+2026-12-17,rating_changed,1930330,Meat Stop,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6NU,AwaitingInspection,5,,
+2026-12-17,rating_changed,50440,Ninety One Living Room,Pub/bar/nightclub,Tower Hamlets,E1 6QL,AwaitingInspection,5,,
+2026-12-17,rating_changed,1704607,Pink Aisle London,Takeaway/sandwich shop,Tower Hamlets,E1 6QR,AwaitingInspection,5,,
+2026-12-17,rating_changed,1963660,Pret a Manger (Europe) Ltd,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6EG,AwaitingInspection,5,,
+2026-12-17,rating_changed,1785618,"Rokas Code Shop, Euro Dot Limited",Takeaway/sandwich shop,Tower Hamlets,E14 9AN,AwaitingInspection,5,,
+2026-12-17,rating_changed,1786989,Singaporean Food,Takeaway/sandwich shop,Tower Hamlets,E1,AwaitingInspection,5,,
+2026-12-17,rating_changed,1794881,Spicy Wok,Restaurant/Cafe/Canteen,Tower Hamlets,E14 9TS,4,5,,
+2026-12-17,rating_changed,2024040,Subway,Restaurant/Cafe/Canteen,Tower Hamlets,E14 9GE,AwaitingInspection,5,,
 2026-12-17,rating_changed,55806,The Market Coffee House,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6AG,2,4,-0.0765452,51.5189455
+2026-12-17,rating_changed,1967203,Thomas Franks London,Other catering premises,Tower Hamlets,E1 8EE,4,5,,
+2026-12-17,rating_changed,1629928,Tikka Express,Takeaway/sandwich shop,Tower Hamlets,E1,4,5,,
 2026-12-17,rating_changed,1735243,Aldi Stores,Retailers - supermarkets/hypermarkets,Waltham Forest,E11 1HH,1,4,0.0115675,51.5692743
 2026-12-17,rating_changed,1567640,Candy Floss Creperie,Restaurant/Cafe/Canteen,Waltham Forest,E11 3AW,5,1,0.0140264,51.5700594
 2026-12-17,rating_changed,2013726,Crop & Cleaver,Retailers - other,Waltham Forest,E10 6JP,AwaitingInspection,3,-0.007933,51.5701288
@@ -49,3 +110,25 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-17,rating_changed,1571804,Knight Express,Retailers - other,Wandsworth,SW17 9JG,3,1,-0.1601252,51.422322
 2026-12-17,rating_changed,580307,Cafe Murano,Restaurant/Cafe/Canteen,Westminster,SW1A 1HD,2,4,-0.1396076,51.5072651
 2026-12-17,rating_changed,2011084,RISE & BUN,Retailers - other,Westminster,W1F 9JG,AwaitingInspection,3,-0.1367155,51.5113918
+2026-12-17,removed,199907,Berties Burger Van,Mobile caterer,Merton,"",5,,,
+2026-12-17,removed,1588763,Cafe 110,Other catering premises,Merton,SW19 1AW,5,,-0.1872966,51.4202878
+2026-12-17,removed,2002002,Dishoom Permit Room,Restaurant/Cafe/Canteen,Merton,SW19 7NA,AwaitingInspection,,-0.2086814,51.4225038
+2026-12-17,removed,1901392,Junior Adventures Group,Other catering premises,Merton,SM4 6HG,5,,-0.1862332,51.3882945
+2026-12-17,removed,455429,Mai Thai,Restaurant/Cafe/Canteen,Merton,SW19 1QE,4,,-0.202646,51.4195619
+2026-12-17,removed,1003637,WHITTARDS,Retailers - other,Merton,SW19 8ND,5,,-0.2040874,51.421679
+2026-12-17,removed,1961727,foodieshood,Other catering premises,Merton,SW19,AwaitingInspection,,,
+2026-12-17,removed,1860871,13Express Roman Rd,Retailers - other,Tower Hamlets,E2 0QY,5,,-0.046382,51.529507
+2026-12-17,removed,1926331,Abedins Fruit & Veg,Retailers - other,Tower Hamlets,E2,5,,-0.062354,51.526706
+2026-12-17,removed,1720865,BaxterStorey,Restaurant/Cafe/Canteen,Tower Hamlets,E14 5NR,5,,-0.019379,51.502561
+2026-12-17,removed,1786988,Beijing Dumpling,Takeaway/sandwich shop,Tower Hamlets,E1,AwaitingInspection,,-0.0720541,51.5203107
+2026-12-17,removed,1738074,Brick Lane Pizza Shop,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6PU,AwaitingInspection,,-0.071429,51.51815
+2026-12-17,removed,1488386,Bronson's Burgers,Takeaway/sandwich shop,Tower Hamlets,E14 4AS,5,,-0.0254638,51.5078897
+2026-12-17,removed,1736247,Deshi Tea House,Restaurant/Cafe/Canteen,Tower Hamlets,E1 1DB,AwaitingInspection,,-0.060978,51.519183
+2026-12-17,removed,1786981,Dumpling House,Takeaway/sandwich shop,Tower Hamlets,E1,AwaitingInspection,,-0.0720541,51.5203107
+2026-12-17,removed,1911378,Gnocchi Bar,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6EA,AwaitingInspection,,-0.0769744,51.5203914
+2026-12-17,removed,1911373,K+M Box,Takeaway/sandwich shop,Tower Hamlets,E1 6AA,AwaitingInspection,,-0.07594,51.519186
+2026-12-17,removed,1561007,MEplace,Caring Premises,Tower Hamlets,E9 5NW,5,,-0.0262074,51.5423444
+2026-12-17,removed,2001562,Mumbai Spice and Grill,Mobile caterer,Tower Hamlets,E14 5AJ,AwaitingInspection,,-0.019475,51.504344
+2026-12-17,removed,89973,Shelley Food & Wine,Retailers - other,Tower Hamlets,E1 1DN,AwaitingInspection,,-0.0631236,51.5186525
+2026-12-17,removed,1592001,Urban Baristas,Takeaway/sandwich shop,Tower Hamlets,E1W 1JP,4,,-0.071376,51.506081
+2026-12-17,removed,1914182,Urban Fusion Grill,Takeaway/sandwich shop,Tower Hamlets,E1 6QR,AwaitingInspection,,-0.0720541,51.5203107
