@@ -1,0 +1,51 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-17,rating_changed,2019135,Alpha Club @ St Paulinus,Caring Premises,Bexley,DA1 4RW,AwaitingInspection,4,0.177270993590355,51.4544792175293
+2026-12-17,rating_changed,532632,Meera Nursing Home Ltd,Caring Premises,Brent,NW9 0QR,AwaitingInspection,4,-0.2680127,51.5942078
+2026-12-17,rating_changed,2002081,Love A Slice,Restaurant/Cafe/Canteen,Bromley,BR3 1DZ,AwaitingInspection,4,-0.0302268,51.4067548
+2026-12-17,rating_changed,2009959,Melody’s Fried Chicken,Takeaway/sandwich shop,Bromley,BR3 3PS,AwaitingInspection,4,-0.0369487,51.4025599
+2026-12-17,rating_changed,1987569,The Green Batch,Retailers - other,Bromley,BR7 6NR,AwaitingInspection,3,0.0747297,51.4119858
+2026-12-17,rating_changed,2009326,Camden Smash Burger and Wings,Retailers - other,Camden,NW1 8NH,AwaitingInspection,0,-0.1425385,51.5397033
+2026-12-17,rating_changed,1314200,DASHUO LTD,Restaurant/Cafe/Canteen,Camden,NW1 1JD,2,1,-0.1297073,51.5290769
+2026-12-17,rating_changed,1453203,DR HAMMER,Takeaway/sandwich shop,Camden,WC1V 7BW,0,4,-0.121673,51.517267
+2026-12-17,rating_changed,1747397,Bella Puglia Cafe,Restaurant/Cafe/Canteen,Ealing,W5 5EQ,5,3,,
+2026-12-17,rating_changed,1032813,Gurdwara Sri Guru Singh Sabha,Other catering premises,Ealing,UB2,5,2,,
+2026-12-17,rating_changed,1069652,TIWA N TIWA,Restaurant/Cafe/Canteen,Greenwich,SE18 1JQ,3,4,0.0927429,51.4870351
+2026-12-17,rating_changed,1924082,The Eastern Table,Other catering premises,Greenwich,SE2,AwaitingInspection,4,,
+2026-12-17,rating_changed,346409,Allans Bakery And Cafe,Retailers - other,Hammersmith and Fulham,W12 8LR,4,3,-0.220969,51.50484
+2026-12-17,rating_changed,344852,Cooks & Partners Ltd,Other catering premises,Hammersmith and Fulham,SW6 2BW,5,3,-0.186597,51.474485
+2026-12-17,rating_changed,1639572,Hayber Restaurant,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W12 7LJ,2,4,-0.2310454,51.5064046
+2026-12-17,rating_changed,1609093,Mabelle,Takeaway/sandwich shop,Hammersmith and Fulham,SW6 4RF,4,3,-0.2035193,51.4720301
+2026-12-17,rating_changed,345333,Pizza Pronto/Bamboo Moon,Takeaway/sandwich shop,Hammersmith and Fulham,W14 8TD,4,3,-0.206856,51.49289
+2026-12-17,rating_changed,1989215,7 Moons ltd,Retailers - other,Hillingdon,UB8 1LH,AwaitingInspection,4,-0.4807021,51.545972
+2026-12-17,rating_changed,1992993,Esquires Coffee,Restaurant/Cafe/Canteen,Hillingdon,HA6 3AG,AwaitingInspection,4,-0.4247037,51.6118666
+2026-12-17,rating_changed,1992972,Khorshid Restaurant,Restaurant/Cafe/Canteen,Hillingdon,UB7 7QH,AwaitingInspection,1,-0.472931,51.51286
+2026-12-17,rating_changed,1989218,Shahs Halal Food,Restaurant/Cafe/Canteen,Hillingdon,HA4 0AL,AwaitingInspection,4,-0.411752,51.570928
+2026-12-17,rating_changed,1788942,Amigos Hounslow,Restaurant/Cafe/Canteen,Hounslow,TW4 7HT,5,4,-0.3892778,51.4735583
+2026-12-17,rating_changed,928530,Coffee and Cream / Cake Stop,Restaurant/Cafe/Canteen,Hounslow,TW4 7HW,5,4,-0.3873768,51.473097
+2026-12-17,rating_changed,1772657,Flamingo Flames,Restaurant/Cafe/Canteen,Hounslow,TW4 7HW,5,3,-0.3881885,51.4732808
+2026-12-17,rating_changed,1822133,Naan Stop,Takeaway/sandwich shop,Hounslow,TW4 7DJ,4,3,,
+2026-12-17,rating_changed,1584315,Holloway SDA Church,Retailers - other,Islington,N7 0RN,5,4,-0.1189092,51.5570334
+2026-12-17,rating_changed,1982190,PAM Thai,Restaurant/Cafe/Canteen,Islington,EC1M 6HA,AwaitingInspection,3,-0.1035274,51.5193222
+2026-12-17,rating_changed,334843,Nam Long Le Shaker,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW5 0LJ,5,3,-0.183594,51.490652
+2026-12-17,rating_changed,1402478,Caprini,Restaurant/Cafe/Canteen,Lambeth,SE1 8UD,4,2,-0.1117252,51.5040858
+2026-12-17,rating_changed,2019596,Muhiim,Restaurant/Cafe/Canteen,Lambeth,SW16 6HH,AwaitingInspection,1,-0.1314092,51.4268657
+2026-12-17,rating_changed,1832969,A&S Food & Wine,Retailers - other,Lewisham,SE4 2EL,3,4,-0.042819,51.464296
+2026-12-17,rating_changed,864131,Bharuchi Halal Meat Corner,Retailers - other,Newham,E6 1BX,3,1,0.042952,51.538605
+2026-12-17,rating_changed,640938,Hartley Primary School,School/college/university,Newham,E6 1NT,5,3,,
+2026-12-17,rating_changed,1789974,Quicks Convenience Store,Retailers - other,Newham,E6 1LG,3,1,0.04545,51.533543
+2026-12-17,rating_changed,864080,SJV Cash & Carry,Retailers - other,Newham,E6 3BA,1,4,0.0503001,51.5321196
+2026-12-17,rating_changed,1639031,Select Magazin Romanesc,Retailers - other,Newham,E6 1AD,4,3,0.0379298,51.5369757
+2026-12-17,rating_changed,1202562,Ilford Halal Meat Bazar,Retailers - other,Redbridge,IG1 1DG,2,1,0.0740187,51.5594095
+2026-12-17,rating_changed,443549,K F C,Takeaway/sandwich shop,Redbridge,IG3 8RQ,5,4,0.099733,51.564752
+2026-12-17,rating_changed,1622174,Nirala,Retailers - other,Redbridge,IG3 8RH,5,3,0.101028,51.564998
+2026-12-17,rating_changed,1575221,Ivy Tree Nursery Hampton Limited,Caring Premises,Richmond-Upon-Thames,TW12 1NB,5,1,,
+2026-12-17,rating_changed,1813204,Vacherin limited,Restaurant/Cafe/Canteen,Southwark,SE1 2AF,5,4,-0.081349,51.505363
+2026-12-17,rating_changed,55806,The Market Coffee House,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6AG,2,4,-0.0765452,51.5189455
+2026-12-17,rating_changed,1735243,Aldi Stores,Retailers - supermarkets/hypermarkets,Waltham Forest,E11 1HH,1,4,0.0115675,51.5692743
+2026-12-17,rating_changed,1567640,Candy Floss Creperie,Restaurant/Cafe/Canteen,Waltham Forest,E11 3AW,5,1,0.0140264,51.5700594
+2026-12-17,rating_changed,2013726,Crop & Cleaver,Retailers - other,Waltham Forest,E10 6JP,AwaitingInspection,3,-0.007933,51.5701288
+2026-12-17,rating_changed,947756,Morning Glory Pre-school,Caring Premises,Waltham Forest,E11 3NN,5,4,0.0162715,51.55753
+2026-12-17,rating_changed,1805695,Aladdin Grocery Shop Ltd,Retailers - other,Wandsworth,SW16 6NR,3,4,-0.1405629,51.4251919
+2026-12-17,rating_changed,1571804,Knight Express,Retailers - other,Wandsworth,SW17 9JG,3,1,-0.1601252,51.422322
+2026-12-17,rating_changed,580307,Cafe Murano,Restaurant/Cafe/Canteen,Westminster,SW1A 1HD,2,4,-0.1396076,51.5072651
+2026-12-17,rating_changed,2011084,RISE & BUN,Retailers - other,Westminster,W1F 9JG,AwaitingInspection,3,-0.1367155,51.5113918
