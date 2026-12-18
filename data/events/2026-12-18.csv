@@ -1,0 +1,59 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-18,new,2026680,Art de Huile,Retailers - other,Kensington and Chelsea,"",,AwaitingInspection,-0.1651426,51.4975866
+2026-12-18,new,2026681,B Kitchen,Takeaway/sandwich shop,Kensington and Chelsea,W11 3RB,,AwaitingInspection,-0.20657,51.507156
+2026-12-18,new,2026683,Balakona Lebanese Restaurant & Shisha Lounge,Restaurant/Cafe/Canteen,Kensington and Chelsea,"",,AwaitingInspection,-0.1874572,51.494889
+2026-12-18,new,2026684,Holbunz,Takeaway/sandwich shop,Kensington and Chelsea,W10 6RP,,AwaitingInspection,-0.220028,51.516398
+2026-12-18,new,2026682,Madura Canteen,Restaurant/Cafe/Canteen,Kensington and Chelsea,W8 7RG,,AwaitingInspection,-0.197052,51.500023
+2026-12-18,new,2026679,Radicchio & Co ltd,Caring Premises,Kensington and Chelsea,"",,AwaitingInspection,,
+2026-12-18,new,2026678,Vitis Vivendum,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW7 4QT,,AwaitingInspection,-0.1840148,51.4976195
+2026-12-18,rating_changed,1950032,Magazin Romanesc,Retailers - other,Barking and Dagenham,IG11 8ED,AwaitingInspection,1,0.079935,51.538495
+2026-12-18,rating_changed,531973,Al Koofa Mini Market (Koofa Limited),Retailers - supermarkets/hypermarkets,Brent,NW10 2SB,0,3,-0.2347644,51.5473499
+2026-12-18,rating_changed,2013535,JDN Simple Goods,Retailers - other,Bromley,BR4 0QR,AwaitingInspection,4,-0.0149397,51.3798967
+2026-12-18,rating_changed,2022291,8 Chinese,Restaurant/Cafe/Canteen,Camden,NW6 1DS,AwaitingInspection,0,-0.1966081,51.5548451
+2026-12-18,rating_changed,1901654,Triumph Care Services,Caring Premises,Croydon,SW16 4HY,AwaitingInspection,4,-0.1266459,51.4058005
+2026-12-18,rating_changed,1844495,Brothers London Catering,Other catering premises,Ealing,UB2 4BG,2,4,-0.3808829,51.5034424
+2026-12-18,rating_changed,1970103,Curry Leaves Express,Restaurant/Cafe/Canteen,Ealing,UB5 4RR,AwaitingInspection,1,-0.3499703,51.5514445
+2026-12-18,rating_changed,1796582,Indian Villa,Restaurant/Cafe/Canteen,Ealing,W5 3LD,2,1,-0.287078,51.510239
+2026-12-18,rating_changed,1656251,Milan Palace,Restaurant/Cafe/Canteen,Ealing,UB2 4BG,2,4,-0.3813576,51.503467
+2026-12-18,rating_changed,1669919,No87Degrees,Restaurant/Cafe/Canteen,Ealing,W7 3ST,1,3,-0.3352378,51.5089183
+2026-12-18,rating_changed,1662692,The Plough,Pub/bar/nightclub,Ealing,UB1 2JN,3,2,-0.37305,51.513531
+2026-12-18,rating_changed,1525097,Tudor Rose Banqueting Hall,Restaurant/Cafe/Canteen,Ealing,UB2 4BG,2,4,-0.3808829,51.5034424
+2026-12-18,rating_changed,1427074,Lizzie's Cucina,Restaurant/Cafe/Canteen,Enfield,N14 4EY,4,3,-0.134631,51.646838
+2026-12-18,rating_changed,1499418,Metro Cafe,Restaurant/Cafe/Canteen,Enfield,EN3 4TA,2,3,-0.0325573,51.6410776
+2026-12-18,rating_changed,1055561,Orchardside School Pupil Referral,School/college/university,Enfield,EN1 4RL,5,4,-0.0566991,51.6782091
+2026-12-18,rating_changed,694437,Victoria Food Store,Retailers - other,Greenwich,SE7 7NJ,5,4,0.0279529,51.484145
+2026-12-18,rating_changed,1979248,Auntea Jenny,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W12 7GE,AwaitingInspection,4,-0.22128,51.507578
+2026-12-18,rating_changed,1983898,Harris Fish & Chips / Dragon Wok,Takeaway/sandwich shop,Hillingdon,UB9 6PE,AwaitingInspection,1,-0.481833,51.588823
+2026-12-18,rating_changed,1410848,Attica,Restaurant/Cafe/Canteen,Islington,EC1R 4RR,4,3,-0.1098434,51.5258719
+2026-12-18,rating_changed,1973832,The Golden Tooth,Pub/bar/nightclub,Islington,N16 9BU,AwaitingInspection,2,-0.0886494,51.553792
+2026-12-18,rating_changed,2013240,Big Juicy Burgers Kensington Ltd,Restaurant/Cafe/Canteen,Kensington and Chelsea,"",AwaitingInspection,5,-0.1935183,51.4930181
+2026-12-18,rating_changed,1986326,Elior @ Design Museum,Restaurant/Cafe/Canteen,Kensington and Chelsea,W8 6AG,AwaitingInspection,5,-0.1992713,51.4992843
+2026-12-18,rating_changed,334984,Jakobs,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW7 4RB,4,5,-0.184004,51.499156
+2026-12-18,rating_changed,2006542,KetoBee,Manufacturers/packers,Kensington and Chelsea,SW3 5UR,AwaitingInspection,5,-0.1743147,51.4854637
+2026-12-18,rating_changed,1990997,Mangobajito,Restaurant/Cafe/Canteen,Kensington and Chelsea,W10 6RQ,AwaitingInspection,5,-0.22233,51.51576
+2026-12-18,rating_changed,1977799,NHFM - Butchery,Retailers - other,Kensington and Chelsea,W10 6SW,AwaitingInspection,5,-0.215041,51.5154875
+2026-12-18,rating_changed,1958466,North Kensington Community Kitchen,Distributors/Transporters,Kensington and Chelsea,W10 6TH,AwaitingInspection,5,-0.219836,51.512834
+2026-12-18,rating_changed,1969453,"Old Town 97, South Kensington",Restaurant/Cafe/Canteen,Kensington and Chelsea,"",AwaitingInspection,5,,
+2026-12-18,rating_changed,1998833,Sea Island Coffee,Retailers - other,Kensington and Chelsea,"",AwaitingInspection,5,-0.1834576,51.4909833
+2026-12-18,rating_changed,2001275,Swiss Butter,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW7 4SF,AwaitingInspection,5,-0.183555,51.494509
+2026-12-18,rating_changed,2008668,TWO ROMANS IN LOVE INCONTRO BOTTEGA,Retailers - other,Kensington and Chelsea,SW7 4RB,AwaitingInspection,5,-0.1839322,51.4993358
+2026-12-18,rating_changed,1971292,Taikula Chicken,Restaurant/Cafe/Canteen,Kensington and Chelsea,W11 3JZ,AwaitingInspection,5,,
+2026-12-18,rating_changed,1984474,The Playground Theatre COmpany LTD,Restaurant/Cafe/Canteen,Kensington and Chelsea,W10 6RQ,AwaitingInspection,5,-0.22233,51.51576
+2026-12-18,rating_changed,864137,Extra Vlaro,Retailers - other,Newham,E6 1NN,1,4,0.052668,51.533732
+2026-12-18,rating_changed,1885847,Gagaxiang Chinese Restaurant,Takeaway/sandwich shop,Newham,E15 3ET,3,0,0.012565,51.533636
+2026-12-18,rating_changed,1574576,L'Amandine,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW11 9JD,3,4,-0.3192409,51.4212027
+2026-12-18,rating_changed,1724922,Teddington Mini Market,Retailers - other,Richmond-Upon-Thames,TW11 9JD,1,3,-0.3192823,51.4212461
+2026-12-18,rating_changed,1792355,Viet Pho,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6BD,5,4,-0.0740636,51.5176368
+2026-12-18,rating_changed,1333673,Nadeem Halal Meat & Grocery,Retailers - other,Waltham Forest,E10 7EA,1,0,-0.0219057,51.5716961
+2026-12-18,rating_changed,1981397,Chum Chum Thai Takeaway,Takeaway/sandwich shop,Wandsworth,SW11 5TQ,AwaitingInspection,1,-0.1630137,51.4644879
+2026-12-18,rating_changed,1976087,TOFU VEGAN STRAND,Restaurant/Cafe/Canteen,Westminster,WC2R 0LP,AwaitingInspection,1,-0.122179,51.5104144
+2026-12-18,removed,1765892,Banquet Food Design,Other catering premises,Kensington and Chelsea,SW3 5UU,5,,-0.175724,51.484991
+2026-12-18,removed,944844,Cafe De Nata,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW7 2LD,5,,-0.174391,51.494574
+2026-12-18,removed,2011008,Chef & Coach,Mobile caterer,Kensington and Chelsea,W14,AwaitingInspection,,,
+2026-12-18,removed,2014903,GLO2,Retailers - other,Kensington and Chelsea,W11,AwaitingInspection,,,
+2026-12-18,removed,1984486,Midori Agriculture,Importers/Exporters,Kensington and Chelsea,"",AwaitingInspection,,,
+2026-12-18,removed,1855169,Open Mouth Eats,Other catering premises,Kensington and Chelsea,SW10,AwaitingInspection,,,
+2026-12-18,removed,1495575,Shoryu Ramen (Kensington),Restaurant/Cafe/Canteen,Kensington and Chelsea,W8 7RG,5,,-0.1970168,51.5000053
+2026-12-18,removed,1984475,Singapore SLI,Other catering premises,Kensington and Chelsea,W8 6,AwaitingInspection,,,
+2026-12-18,removed,1958512,Smilez Grub Spot,Other catering premises,Kensington and Chelsea,"",AwaitingInspection,,,
+2026-12-18,removed,334677,The Gloucester,Pub/bar/nightclub,Kensington and Chelsea,SW1X 9QR,5,,-0.159465,51.49997
