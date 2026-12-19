@@ -1,0 +1,30 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-19,rating_changed,1939927,Willowmere Care Centre,Caring Premises,Barnet,N11 1EQ,AwaitingInspection,4,-0.148269,51.6293858
+2026-12-19,rating_changed,2016598,Shah's Halal Food,Mobile caterer,Bexley,DA6 7DF,AwaitingInspection,3,,
+2026-12-19,rating_changed,2013524,Metro’s Fried Chicken,Restaurant/Cafe/Canteen,Bromley,BR2 8AT,AwaitingInspection,1,0.0506591,51.3901614
+2026-12-19,rating_changed,2009318,Baba & Laksa,Restaurant/Cafe/Canteen,Camden,WC1X 9LR,AwaitingInspection,3,-0.1159288,51.5286227
+2026-12-19,rating_changed,1760318,Chattpatta,Restaurant/Cafe/Canteen,Ealing,UB1 1QN,4,1,-0.38255,51.512233
+2026-12-19,rating_changed,1931581,Kasa Park Royal,Restaurant/Cafe/Canteen,Ealing,W3 0SL,AwaitingInspection,0,-0.283079,51.524963
+2026-12-19,rating_changed,1211948,Morley's Fried Chicken,Restaurant/Cafe/Canteen,Ealing,W3 7RQ,0,2,-0.2545628,51.5063971
+2026-12-19,rating_changed,1971248,Alici,Restaurant/Cafe/Canteen,Enfield,N22 8YW,AwaitingInspection,4,-0.1165851,51.6098088
+2026-12-19,rating_changed,1990846,Nourish Contract Catering- Brimsdown Primary School,School/college/university,Enfield,EN3 7NA,AwaitingInspection,4,-0.035181,51.654936
+2026-12-19,rating_changed,583204,Skylight Restaurant c/o Pearsons,Other catering premises,Enfield,EN2 6LJ,4,2,-0.082726,51.651954
+2026-12-19,rating_changed,1962417,0086 Mart Woolwich,Retailers - other,Greenwich,SE18 6XX,AwaitingInspection,4,0.0649996,51.4940483
+2026-12-19,rating_changed,1984287,Nazrana,Restaurant/Cafe/Canteen,Greenwich,SE9 6TY,AwaitingInspection,4,0.052428,51.4672172
+2026-12-19,rating_changed,858871,Salut!,Restaurant/Cafe/Canteen,Islington,N1 3PJ,5,1,-0.0872378,51.5458285
+2026-12-19,rating_changed,1958483,USANZIA'S TROPICAL PRESERVES,Other catering premises,Kensington and Chelsea,W10,AwaitingInspection,4,,
+2026-12-19,rating_changed,1424412,Articulates Cafe,Restaurant/Cafe/Canteen,Lambeth,SW4 6QA,1,0,-0.1291829,51.4718659
+2026-12-19,rating_changed,2012366,Imelda's Kitchen Papabi,Restaurant/Cafe/Canteen,Lambeth,SW9 9TQ,AwaitingInspection,1,-0.117840997874737,51.4670791625977
+2026-12-19,rating_changed,1341576,The Hill,Restaurant/Cafe/Canteen,Lambeth,SW16 1EF,3,4,-0.127009,51.436904
+2026-12-19,rating_changed,1092083,The Nel,Pub/bar/nightclub,Lambeth,SW4 9DW,3,1,-0.1463646,51.4536498
+2026-12-19,rating_changed,484727,Wyvil Infants/Primary School,School/college/university,Lambeth,SW8 2TJ,5,2,-0.125493,51.481303
+2026-12-19,rating_changed,1906212,Element Natural Supplements,Importers/Exporters,Lewisham,SE13,AwaitingInspection,4,,
+2026-12-19,rating_changed,1242044,Peckham cellars,Restaurant/Cafe/Canteen,Southwark,SE15 2ND,4,3,-0.0570910014212132,51.4736785888672
+2026-12-19,rating_changed,1177107,The genuine dining co. ltd @ news uk,Restaurant/Cafe/Canteen,Southwark,SE1 9SG,5,4,-0.088131,51.505132
+2026-12-19,rating_changed,1930034,Aspens at Willow Brook Primary School,School/college/university,Waltham Forest,E10 7BH,AwaitingInspection,0,-0.0213369,51.5658503
+2026-12-19,rating_changed,515076,Premier Halal Meat & Poultry,Retailers - other,Waltham Forest,E17 7BH,3,0,-0.0221279,51.5845411
+2026-12-19,rating_changed,1814775,Swirl E10,Pub/bar/nightclub,Waltham Forest,E10 6RE,3,4,-0.0094088,51.5703697
+2026-12-19,rating_changed,514774,Tree Island,Restaurant/Cafe/Canteen,Waltham Forest,E17 7BU,5,0,-0.0236156,51.5841885
+2026-12-19,rating_changed,1986218,Inamo Sukoshi,Restaurant/Cafe/Canteen,Westminster,SW1W 9SJ,AwaitingInspection,4,,
+2026-12-19,rating_changed,1763960,Mrs Bakery,Retailers - other,Westminster,WC2H 7JJ,1,4,-0.1289,51.51181
+2026-12-19,rating_changed,1849319,Punk Royale London Ltd,Restaurant/Cafe/Canteen,Westminster,W1S 3DD,1,4,-0.137767,51.5092863
