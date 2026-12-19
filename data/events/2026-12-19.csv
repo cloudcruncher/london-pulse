@@ -21,6 +21,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-19,rating_changed,1906212,Element Natural Supplements,Importers/Exporters,Lewisham,SE13,AwaitingInspection,4,,
 2026-12-19,rating_changed,1242044,Peckham cellars,Restaurant/Cafe/Canteen,Southwark,SE15 2ND,4,3,-0.0570910014212132,51.4736785888672
 2026-12-19,rating_changed,1177107,The genuine dining co. ltd @ news uk,Restaurant/Cafe/Canteen,Southwark,SE1 9SG,5,4,-0.088131,51.505132
+2026-12-19,rating_changed,1648254,New Chamely,Takeaway/sandwich shop,Tower Hamlets,E1 1JH,4,AwaitingInspection,,
 2026-12-19,rating_changed,1930034,Aspens at Willow Brook Primary School,School/college/university,Waltham Forest,E10 7BH,AwaitingInspection,0,-0.0213369,51.5658503
 2026-12-19,rating_changed,515076,Premier Halal Meat & Poultry,Retailers - other,Waltham Forest,E17 7BH,3,0,-0.0221279,51.5845411
 2026-12-19,rating_changed,1814775,Swirl E10,Pub/bar/nightclub,Waltham Forest,E10 6RE,3,4,-0.0094088,51.5703697
