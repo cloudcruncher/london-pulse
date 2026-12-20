@@ -1,0 +1,23 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-20,rating_changed,1806357,Chixee Bite,Restaurant/Cafe/Canteen,Barking and Dagenham,RM8 2AJ,4,1,0.115259,51.551406
+2026-12-20,rating_changed,1359678,Lydia Oduro Enterprise Trading as LO,Retailers - other,Barking and Dagenham,RM8 2AR,3,1,0.1132715,51.5515505
+2026-12-20,rating_changed,1918498,The Refugee Help Centre,Takeaway/sandwich shop,Camden,WC1B 3QJ,AwaitingInspection,4,-0.1278306,51.5182467
+2026-12-20,rating_changed,906935,Jesus Is Lord Embassy Food Bank,Retailers - other,Croydon,CR0 9UG,5,4,-0.00339500000700355,51.3439292907715
+2026-12-20,rating_changed,1979512,VertutA,Mobile caterer,Croydon,SE19,AwaitingInspection,4,,
+2026-12-20,rating_changed,1657261,Mindo’s,Takeaway/sandwich shop,Greenwich,SE9 3AY,4,3,0.0572104,51.4301365
+2026-12-20,rating_changed,1544218,Cantinetta Antinori,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW1X 9JR,5,4,-0.1594939,51.5001149
+2026-12-20,rating_changed,1560738,Diba Restaurant,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW3 5UZ,5,3,-0.176734,51.484206
+2026-12-20,rating_changed,1984395,Bialie Assured Culinary,Takeaway/sandwich shop,Newham,E13 8EE,AwaitingInspection,3,0.0212021,51.5219777
+2026-12-20,rating_changed,1833698,Forest Island,Retailers - other,Newham,E7 0EW,5,4,0.0246974,51.5494653
+2026-12-20,rating_changed,640505,Greggs,Retailers - other,Newham,E20 1EH,5,4,,
+2026-12-20,rating_changed,1396759,Hummingbird Caribbean Restaurant,Restaurant/Cafe/Canteen,Newham,E7 0EW,5,1,0.0254,51.550896
+2026-12-20,rating_changed,1649962,Joe Blakes,Restaurant/Cafe/Canteen,Newham,E20 1GP,5,3,-0.0063590002246201,51.5443458557129
+2026-12-20,rating_changed,1987653,Masala Masters By Saira,Other catering premises,Newham,E16,AwaitingInspection,4,,
+2026-12-20,rating_changed,2007386,Taza Food (Q119 & Q120),Mobile caterer,Newham,E13 9BA,AwaitingInspection,4,,
+2026-12-20,rating_changed,364404,Zeret kitchen,Restaurant/Cafe/Canteen,Southwark,SE5 0ED,5,3,-0.094861,51.478516
+2026-12-20,rating_changed,430850,Mum's Cafe,Restaurant/Cafe/Canteen,Sutton,CR0 4QR,5,3,-0.13191,51.3672069
+2026-12-20,rating_changed,1845594,Cake Inn,Retailers - other,Waltham Forest,E17 7AD,0,3,-0.03216,51.58202
+2026-12-20,rating_changed,1809800,Corno Rosso,Takeaway/sandwich shop,Waltham Forest,E17 7FY,3,4,-0.0324049,51.5806007
+2026-12-20,rating_changed,535494,Pizza Hut,Takeaway/sandwich shop,Waltham Forest,E17 7JY,4,0,-0.0285058,51.5825981
+2026-12-20,rating_changed,1975803,Street Food Paella,Takeaway/sandwich shop,Waltham Forest,E17 7FY,AwaitingInspection,4,-0.0324049,51.5806007
+2026-12-20,rating_changed,1371840,Atis Eccleston Yards,Restaurant/Cafe/Canteen,Westminster,SW1W 9NF,5,3,-0.1482824,51.4936151
