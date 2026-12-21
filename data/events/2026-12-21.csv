@@ -3,16 +3,94 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-21,new,2027272,Crunpy,Restaurant/Cafe/Canteen,Bexley,DA16 3HQ,,AwaitingInspection,,
 2026-12-21,new,2027273,Nar Sidcup,Restaurant/Cafe/Canteen,Bexley,DA15 7DU,,AwaitingInspection,,
 2026-12-21,new,2027270,Olleco London East,Retailers - other,Bexley,DA8 1EW,,AwaitingInspection,,
+2026-12-21,new,2027401,Bat & Ball City,Restaurant/Cafe/Canteen,City of London Corporation,EC3R 5AR,,5,,
+2026-12-21,new,1988746,ATIS Whiteleys,Restaurant/Cafe/Canteen,Westminster,W2 4BJ,,AwaitingInspection,,
+2026-12-21,new,1982114,Afrikana Kitchen,Restaurant/Cafe/Canteen,Westminster,W2 2DZ,,AwaitingInspection,,
+2026-12-21,new,1988723,Bancone Oxford Street,Restaurant/Cafe/Canteen,Westminster,W1C 1JG,,AwaitingInspection,,
+2026-12-21,new,2027403,Caffe Nero,Restaurant/Cafe/Canteen,Westminster,SW1V 1JT,,AwaitingInspection,,
+2026-12-21,new,1876411,Cottage Peri Peri,Restaurant/Cafe/Canteen,Westminster,W2 1EA,,0,,
+2026-12-21,new,2021391,Crosstown,Takeaway/sandwich shop,Westminster,W1F 7TA,,AwaitingInspection,,
+2026-12-21,new,1986201,Davies Street Restaurant Limited,Restaurant/Cafe/Canteen,Westminster,W1K 3DR,,AwaitingInspection,,
+2026-12-21,new,2024940,Dickens Tavern,Pub/bar/nightclub,Westminster,W2 1HH,,3,,
+2026-12-21,new,1986190,Diplomatic,Restaurant/Cafe/Canteen,Westminster,W2 1EG,,1,,
+2026-12-21,new,2024915,Duke of York,Pub/bar/nightclub,Westminster,W1S 1AF,,5,,
+2026-12-21,new,2024939,Fountains Abbey,Pub/bar/nightclub,Westminster,W2 1RL,,5,,
+2026-12-21,new,1916444,Gift Galore,Retailers - other,Westminster,W1C 2QP,,Exempt,,
+2026-12-21,new,2024919,Goat Tavern,Pub/bar/nightclub,Westminster,W1S 4RP,,5,,
+2026-12-21,new,2024920,Golden Lion,Pub/bar/nightclub,Westminster,W1D 5BH,,5,,
+2026-12-21,new,2024910,Grafton Arms,Pub/bar/nightclub,Westminster,SW1P 2HP,,5,,
+2026-12-21,new,2024932,Greencoat Boy,Pub/bar/nightclub,Westminster,SW1P 1PJ,,AwaitingInspection,,
+2026-12-21,new,2024931,Imperial,Pub/bar/nightclub,Westminster,WC2H 7BL,,5,,
+2026-12-21,new,2027402,Joe Blake?s,Restaurant/Cafe/Canteen,Westminster,WC2N 6NQ,,4,,
+2026-12-21,new,1983599,Kafenion,Restaurant/Cafe/Canteen,Westminster,W1U 5AS,,AwaitingInspection,,
+2026-12-21,new,2024941,Kings Head,Pub/bar/nightclub,Westminster,W2 4AH,,4,,
+2026-12-21,new,2027404,Lingling's Crepes,Restaurant/Cafe/Canteen,Westminster,WC2H 7BA,,AwaitingInspection,,
+2026-12-21,new,1920935,Loris,Restaurant/Cafe/Canteen,Westminster,W1A 1AB,,AwaitingInspection,,
+2026-12-21,new,1986191,Lotus Realm,Restaurant/Cafe/Canteen,Westminster,W1T 3LE,,AwaitingInspection,,
+2026-12-21,new,1839466,Megamarket,Retailers - other,Westminster,W2 2HZ,,1,,
+2026-12-21,new,2027300,Miracle on Russell Street,Pub/bar/nightclub,Westminster,WC2B 5HZ,,AwaitingInspection,,
+2026-12-21,new,1988724,Nando's,Restaurant/Cafe/Canteen,Westminster,W2 2EG,,AwaitingInspection,,
+2026-12-21,new,1893188,O'Bled,Restaurant/Cafe/Canteen,Westminster,NW8 8ET,,4,,
+2026-12-21,new,2008923,Shake Shack,Restaurant/Cafe/Canteen,Westminster,W2 1HU,,AwaitingInspection,,
+2026-12-21,new,1986200,Starbucks Coffee Company,Restaurant/Cafe/Canteen,Westminster,SW1V 1JT,,5,,
+2026-12-21,new,908540,The Cock & Bottle,Pub/bar/nightclub,Westminster,W11 2RP,,5,,
+2026-12-21,new,2013691,Willy's,Retailers - other,Westminster,W2 4BD,,AwaitingInspection,,
+2026-12-21,new,1916443,Z Hotel Leicester Square,Hotel/bed & breakfast/guest house,Westminster,WC2H 0HA,,5,,
 2026-12-21,rating_changed,2019123,Cosmo International Supermarket,Retailers - other,Bexley,DA1 4ES,AwaitingInspection,4,,
 2026-12-21,rating_changed,1992784,Dartford Royals Football Club,Restaurant/Cafe/Canteen,Bexley,DA8 1JB,AwaitingInspection,5,,
 2026-12-21,rating_changed,1990343,Matchallama,Mobile caterer,Bexley,DA16,AwaitingInspection,5,,
 2026-12-21,rating_changed,1754228,Orchard Primary School Breakfast/After School & Holiday Club,Caring Premises,Bexley,DA14 6LW,AwaitingInspection,5,,
 2026-12-21,rating_changed,1990349,Pebbles & Pip Sweets,Mobile caterer,Bexley,DA1,AwaitingInspection,5,,
+2026-12-21,rating_changed,1972402,Priya's Indian Restaurant,Restaurant/Cafe/Canteen,City of London Corporation,EC3M 8AA,AwaitingInspection,5,,
+2026-12-21,rating_changed,1991675,"Thomas & Tate, Markel Insurance",Other catering premises,City of London Corporation,EC3M 3BY,AwaitingInspection,5,,
 2026-12-21,rating_changed,1700784,Dalla,Restaurant/Cafe/Canteen,Hackney,E9 6LH,5,1,-0.0494632,51.5469744
 2026-12-21,rating_changed,468927,Planet E9,Retailers - other,Hackney,E9 6NA,4,1,-0.0520991,51.5466256
 2026-12-21,rating_changed,1750089,Alliance In Partnership @ Hollyfield School,School/college/university,Kingston-Upon-Thames,KT6 4TU,5,1,-0.299066,51.396821
 2026-12-21,rating_changed,1965574,Authentic Srilankan Food,Other catering premises,Kingston-Upon-Thames,KT6,AwaitingInspection,4,,
 2026-12-21,rating_changed,1889883,Rio's Piri Piri Kingston,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT2 6QJ,4,3,-0.292348,51.4106294
 2026-12-21,rating_changed,1900628,Coffee Bean Collection,Restaurant/Cafe/Canteen,Sutton,KT4 8HG,1,4,-0.2446773,51.3806582
+2026-12-21,rating_changed,1991836,Bartlett Mitchell Ltd c/o Colliers International,Other catering premises,Westminster,W1U 1FD,AwaitingInspection,5,,
+2026-12-21,rating_changed,427997,Caffe Nero,Restaurant/Cafe/Canteen,Westminster,SW1V 1QS,2,5,,
+2026-12-21,rating_changed,1991831,Concert Artistes Association Kitchen,Other catering premises,Westminster,WC2E 9HP,AwaitingInspection,AwaitingPublication,,
+2026-12-21,rating_changed,412846,Da Corradi Caffe,Restaurant/Cafe/Canteen,Westminster,W1J 7UJ,3,5,,
+2026-12-21,rating_changed,1991830,Dream Games,Restaurant/Cafe/Canteen,Westminster,W1W 8PZ,AwaitingInspection,5,,
+2026-12-21,rating_changed,2006614,Holland and Barrett,Retailers - other,Westminster,W2 4UA,AwaitingInspection,5,,
+2026-12-21,rating_changed,1863944,Mister Nice Mayfair,Restaurant/Cafe/Canteen,Westminster,W1K 3DR,0,1,,
+2026-12-21,rating_changed,2013705,Sarasins & Partners,Other catering premises,Westminster,W1U 7GA,AwaitingInspection,5,,
+2026-12-21,rating_changed,1172693,Sticks'N'Sushi,Restaurant/Cafe/Canteen,Westminster,W1F 9RQ,3,4,,
+2026-12-21,rating_changed,1982117,THE CHEESE DOT BAKERY,Retailers - other,Westminster,W1T 1QE,AwaitingInspection,5,,
+2026-12-21,rating_changed,1978197,Waitrose,Retailers - supermarkets/hypermarkets,Westminster,SW1E 5DH,AwaitingInspection,5,,
+2026-12-21,rating_changed,1731265,Yolk,Restaurant/Cafe/Canteen,Westminster,SW1E 5JH,5,AwaitingPublication,-0.1406923,51.497375
 2026-12-21,removed,837949,Hello Burger,Restaurant/Cafe/Canteen,Bexley,DA15 7DU,5,,0.102545,51.431374
 2026-12-21,removed,1979210,Pani Puri Junction,Mobile caterer,Bexley,SE2,AwaitingInspection,,,
+2026-12-21,removed,1864417,Barnaby,Restaurant/Cafe/Canteen,City of London Corporation,EC4M 9EB,5,,-0.0936192,51.5132443
+2026-12-21,removed,1055957,"Bartlett Mitchell, Octopus Investments",Restaurant/Cafe/Canteen,City of London Corporation,EC1N 2HT,5,,-0.108295,51.517536
+2026-12-21,removed,2022541,Caffe Nero,Restaurant/Cafe/Canteen,Westminster,SW1V 1JT,AwaitingInspection,,-0.1443294,51.4949749
+2026-12-21,removed,414090,Churchill Gardens Primary School,School/college/university,Westminster,SW1V 3EU,5,,,
+2026-12-21,removed,1876952,Cottage Peri Peri,Restaurant/Cafe/Canteen,Westminster,W2 1EA,0,,-0.1711185,51.5210429
+2026-12-21,removed,1982096,Davies Street Restaurant Limited,Restaurant/Cafe/Canteen,Westminster,W1K 3DR,AwaitingInspection,,-0.1473879,51.5112012
+2026-12-21,removed,427916,Dickens Tavern,Restaurant/Cafe/Canteen,Westminster,W2 1HH,3,,-0.1744567,51.5157892
+2026-12-21,removed,1946237,Diplomatic,Restaurant/Cafe/Canteen,Westminster,W2 1EG,1,,-0.1766428,51.5242043
+2026-12-21,removed,428042,Duke Of York Public House,Restaurant/Cafe/Canteen,Westminster,W1S 1AF,5,,-0.1458974,51.5141902
+2026-12-21,removed,427828,Fountains Abbey Public House,Restaurant/Cafe/Canteen,Westminster,W2 1RL,5,,-0.1729865,51.5168724
+2026-12-21,removed,1920909,Gift Galore,Retailers - other,Westminster,W1C 2QP,Exempt,,-0.157918,51.5133128
+2026-12-21,removed,427979,Golden Lion Public House,Restaurant/Cafe/Canteen,Westminster,W1D 5BH,5,,-0.1315534,51.5125147
+2026-12-21,removed,427845,Greencoat Boy Public House,Restaurant/Cafe/Canteen,Westminster,SW1P 1PJ,5,,-0.135934,51.4962986
+2026-12-21,removed,1843879,"Gusto Pizza, Xtreme's Burgers Maidavale Vale, Xtreme's Mexican Taco, Xtreme's Spag Lover, Xtreme's Doner Specialist, Xtreme's Hotdog",Takeaway/sandwich shop,Westminster,W9 2AH,2,,-0.1973763,51.5237424
+2026-12-21,removed,1629541,Gut&Glo,Other catering premises,Westminster,W9 3,4,,,
+2026-12-21,removed,2006599,Joe Blake?s,Restaurant/Cafe/Canteen,Westminster,WC2N 6NQ,4,,-0.1242772,51.508262
+2026-12-21,removed,428105,Kings Head Public House,Restaurant/Cafe/Canteen,Westminster,W2 4AH,4,,-0.1891486,51.5123929
+2026-12-21,removed,2024908,Lingling's Crepes,Restaurant/Cafe/Canteen,Westminster,WC2H 7BA,AwaitingInspection,,-0.1300141,51.5117438
+2026-12-21,removed,1955265,Lotus Realm,Restaurant/Cafe/Canteen,Westminster,W1T 3LE,AwaitingInspection,,-0.135829,51.5165126
+2026-12-21,removed,1840649,Megamarket,Retailers - other,Westminster,W2 2HZ,1,,-0.1637233,51.5153249
+2026-12-21,removed,1890831,O'Bled,Restaurant/Cafe/Canteen,Westminster,NW8 8ET,4,,-0.1708412,51.5232867
+2026-12-21,removed,414356,Peter's Snack Bar,Restaurant/Cafe/Canteen,Westminster,WC2E 8BE,5,,-0.1229392,51.5120625
+2026-12-21,removed,410992,Robinsfield Infant School,School/college/university,Westminster,NW8 6PX,5,,,
+2026-12-21,removed,412200,St Moritz Club & Restaurant,Restaurant/Cafe/Canteen,Westminster,W1F 8WJ,4,,-0.1350024,51.5145211
+2026-12-21,removed,1976077,Starbucks Coffee Company,Restaurant/Cafe/Canteen,Westminster,SW1V 1JT,5,,,
+2026-12-21,removed,1662335,Super Bubble Station,Restaurant/Cafe/Canteen,Westminster,WC2H 7BA,4,,-0.1300141,51.5117438
+2026-12-21,removed,772664,The Goat Tavern,Pub/bar/nightclub,Westminster,W1S 4RP,5,,-0.1412994,51.5088926
+2026-12-21,removed,428130,The Grafton Arms,Restaurant/Cafe/Canteen,Westminster,SW1P 2HP,5,,-0.1341002,51.4974565
+2026-12-21,removed,427790,The Imperial,Restaurant/Cafe/Canteen,Westminster,WC2H 7BL,5,,-0.1310251,51.5109866
+2026-12-21,removed,1568170,The Pantry,Retailers - other,Westminster,SW7 2AZ,5,,-0.1748886,51.4988627
+2026-12-21,removed,1912115,Z Hotel Leicester Square,Hotel/bed & breakfast/guest house,Westminster,WC2H 0HA,5,,-0.1286265,51.5096062
