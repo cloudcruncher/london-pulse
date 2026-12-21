@@ -1,0 +1,18 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-21,new,2027271,Cafe On The Broadway,Restaurant/Cafe/Canteen,Bexley,DA6 7DE,,AwaitingInspection,,
+2026-12-21,new,2027272,Crunpy,Restaurant/Cafe/Canteen,Bexley,DA16 3HQ,,AwaitingInspection,,
+2026-12-21,new,2027273,Nar Sidcup,Restaurant/Cafe/Canteen,Bexley,DA15 7DU,,AwaitingInspection,,
+2026-12-21,new,2027270,Olleco London East,Retailers - other,Bexley,DA8 1EW,,AwaitingInspection,,
+2026-12-21,rating_changed,2019123,Cosmo International Supermarket,Retailers - other,Bexley,DA1 4ES,AwaitingInspection,4,,
+2026-12-21,rating_changed,1992784,Dartford Royals Football Club,Restaurant/Cafe/Canteen,Bexley,DA8 1JB,AwaitingInspection,5,,
+2026-12-21,rating_changed,1990343,Matchallama,Mobile caterer,Bexley,DA16,AwaitingInspection,5,,
+2026-12-21,rating_changed,1754228,Orchard Primary School Breakfast/After School & Holiday Club,Caring Premises,Bexley,DA14 6LW,AwaitingInspection,5,,
+2026-12-21,rating_changed,1990349,Pebbles & Pip Sweets,Mobile caterer,Bexley,DA1,AwaitingInspection,5,,
+2026-12-21,rating_changed,1700784,Dalla,Restaurant/Cafe/Canteen,Hackney,E9 6LH,5,1,-0.0494632,51.5469744
+2026-12-21,rating_changed,468927,Planet E9,Retailers - other,Hackney,E9 6NA,4,1,-0.0520991,51.5466256
+2026-12-21,rating_changed,1750089,Alliance In Partnership @ Hollyfield School,School/college/university,Kingston-Upon-Thames,KT6 4TU,5,1,-0.299066,51.396821
+2026-12-21,rating_changed,1965574,Authentic Srilankan Food,Other catering premises,Kingston-Upon-Thames,KT6,AwaitingInspection,4,,
+2026-12-21,rating_changed,1889883,Rio's Piri Piri Kingston,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT2 6QJ,4,3,-0.292348,51.4106294
+2026-12-21,rating_changed,1900628,Coffee Bean Collection,Restaurant/Cafe/Canteen,Sutton,KT4 8HG,1,4,-0.2446773,51.3806582
+2026-12-21,removed,837949,Hello Burger,Restaurant/Cafe/Canteen,Bexley,DA15 7DU,5,,0.102545,51.431374
+2026-12-21,removed,1979210,Pani Puri Junction,Mobile caterer,Bexley,SE2,AwaitingInspection,,,
