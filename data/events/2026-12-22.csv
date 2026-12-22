@@ -1,0 +1,56 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-22,new,2001242,Acasa Magazin Romanesc,Retailers - other,Newham,E12 5AD,,3,0.0468162,51.5505598
+2026-12-22,new,2027583,Biryani Fusion / Mr Biryani,Takeaway/sandwich shop,Newham,E6 1LA,,AwaitingInspection,0.052724,51.53303
+2026-12-22,new,2027580,Building Cafe,Other catering premises,Newham,E20 1HZ,,AwaitingInspection,-0.0123345,51.5437469
+2026-12-22,new,2027584,From My Kitchen To You,Other catering premises,Newham,E12,,AwaitingInspection,,
+2026-12-22,new,2027579,Kimbapuk Ltd,Takeaway/sandwich shop,Newham,E15 1LN,,AwaitingInspection,0.005546,51.5514
+2026-12-22,new,1901088,Lobo Moon Fish,Retailers - other,Newham,E13 9BA,,4,0.035136,51.5344703
+2026-12-22,new,2027585,ManyFun,Other catering premises,Newham,E20,,AwaitingInspection,,
+2026-12-22,new,2027581,Max's Grill Peri Peri,Takeaway/sandwich shop,Newham,E13 8HR,,AwaitingInspection,0.018342,51.520146
+2026-12-22,new,2023385,Premier,Retailers - other,Newham,E13 0HG,,AwaitingInspection,0.0142405,51.5252631
+2026-12-22,new,2021644,R D Dabeli,Other catering premises,Newham,E7 8,,5,,
+2026-12-22,new,2005622,Royal Express,Retailers - other,Newham,E6 2JA,,3,0.0515112,51.5388411
+2026-12-22,new,1006756,Shindes Pure Veg,Restaurant/Cafe/Canteen,Newham,E7 8LF,,0,0.0331260003149509,51.538459777832
+2026-12-22,new,2001236,St John's Church Of England,Other catering premises,Newham,E15 1NG,,AwaitingInspection,0.0029896,51.5418676
+2026-12-22,new,2027578,Tavo's Chicken,Takeaway/sandwich shop,Newham,E16 2AA,,AwaitingInspection,0.0177252,51.5048259
+2026-12-22,new,2014624,Thampus Cakes,Other catering premises,Newham,E6 5,,AwaitingInspection,,
+2026-12-22,new,1984391,The Dessert Junction,Retailers - other,Newham,E6 1AD,,5,0.0351258,51.537474
+2026-12-22,new,2027582,The Hungry Pony,Mobile caterer,Newham,E16,,AwaitingInspection,,
+2026-12-22,new,2025755,Vigna Convenience Store,Retailers - supermarkets/hypermarkets,Newham,E7 0HA,,AwaitingInspection,0.0255778,51.5526934
+2026-12-22,new,2025757,XIX Nineteen,Restaurant/Cafe/Canteen,Newham,E15 4QZ,,AwaitingInspection,-0.000216,51.53907
+2026-12-22,rating_changed,1751422,MOOZAK'S FRENCH TACOS,Takeaway/sandwich shop,Camden,NW1 8RP,3,0,,
+2026-12-22,rating_changed,2009312,NINI,Restaurant/Cafe/Canteen,Camden,NW5 1LJ,AwaitingInspection,2,-0.1463929,51.5562748
+2026-12-22,rating_changed,2022215,Polpettas,Takeaway/sandwich shop,Camden,NW1 8NZ,AwaitingInspection,0,-0.1426491,51.5419442
+2026-12-22,rating_changed,1968637,WHAT THE DUCK,Takeaway/sandwich shop,Camden,NW1 8JZ,AwaitingInspection,0,,
+2026-12-22,rating_changed,293973,Williamson's Tavern,Pub/bar/nightclub,City of London Corporation,EC4M 9EH,5,4,-0.094117,51.513278
+2026-12-22,rating_changed,859623,Affogato,Restaurant/Cafe/Canteen,Croydon,SW16 4AQ,5,4,-0.122694000601768,51.409839630127
+2026-12-22,rating_changed,2022419,Grillo's Peri Peri & Pizza,Takeaway/sandwich shop,Croydon,CR0 6AB,AwaitingInspection,4,-0.0857549980282784,51.3798446655273
+2026-12-22,rating_changed,1853774,St Mary's Catholic High School,School/college/university,Croydon,CR9 2EE,3,4,,
+2026-12-22,rating_changed,1994421,Kabul Dry Fruit,Retailers - other,Ealing,UB1 1LA,AwaitingInspection,4,-0.3798416,51.5112694
+2026-12-22,rating_changed,1651646,Yayla Food Centre,Retailers - other,Enfield,N18 2JB,1,3,-0.064314,51.613821
+2026-12-22,rating_changed,1800299,Selekt Chicken,Restaurant/Cafe/Canteen,Greenwich,SE18 6ED,3,4,0.0675126,51.4890834
+2026-12-22,rating_changed,277490,Everest Supermarket,Retailers - other,Harrow,HA2 8HB,4,2,,
+2026-12-22,rating_changed,276550,K7 Enterprises,Retailers - other,Harrow,UB5 4BX,3,4,-0.3725601,51.5546373
+2026-12-22,rating_changed,1454795,Feel Good Broth (HCA),Other catering premises,Islington,N1 8,5,4,,
+2026-12-22,rating_changed,1788549,Monster Doner Kebbab & Peri Peri,Takeaway/sandwich shop,Islington,N4 2HY,4,1,-0.1054163,51.5640911
+2026-12-22,rating_changed,483131,Happy Nursery Days,Caring Premises,Lambeth,SW2 2RX,5,1,-0.11591,51.444405
+2026-12-22,rating_changed,844271,The Livity School,School/college/university,Lambeth,SW16 2PW,5,3,-0.123358,51.436467
+2026-12-22,rating_changed,1011151,Price cutter,Retailers - other,Southwark,SE5 0SU,3,4,-0.104137971971523,51.4786542344924
+2026-12-22,rating_changed,1100647,Shakedown bar & restaurant,Restaurant/Cafe/Canteen,Southwark,SE1 2JX,5,4,-0.07681314,51.50196446
+2026-12-22,rating_changed,54697,Preem Restaurant and Balti House,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6RL,5,1,-0.0716913,51.5202236
+2026-12-22,rating_changed,1963659,Taj Stores,Retailers - other,Tower Hamlets,E1 6QH,AwaitingInspection,1,-0.0721776,51.5196291
+2026-12-22,rating_changed,777480,Harry's Fish n Chips,Takeaway/sandwich shop,Waltham Forest,E4 6LQ,5,3,0.0058534,51.6191185
+2026-12-22,rating_changed,1203315,Villa Shawarma & Grill/La Villa Pizza,Restaurant/Cafe/Canteen,Waltham Forest,E17 4PP,5,3,-0.0188314,51.5906452
+2026-12-22,rating_changed,1572416,Gazette,Restaurant/Cafe/Canteen,Wandsworth,SW11 3UY,5,3,-0.1824602,51.4660582
+2026-12-22,rating_changed,929712,Flocafe Espresso Rooms,Restaurant/Cafe/Canteen,Westminster,W1K 5RW,5,3,-0.1484519,51.5141046
+2026-12-22,rating_changed,1602042,Harris  Hoole,Restaurant/Cafe/Canteen,Westminster,W1T 3JP,5,3,-0.1392182,51.5182301
+2026-12-22,rating_changed,412246,Paul Uk,Restaurant/Cafe/Canteen,Westminster,SW3 1JD,5,2,-0.1652663,51.4991712
+2026-12-22,removed,1993185,Chicken Villa,Takeaway/sandwich shop,Newham,E13 8HR,AwaitingInspection,,0.018342,51.520146
+2026-12-22,removed,2023378,It's Herby,Other catering premises,Newham,E16,AwaitingInspection,,,
+2026-12-22,removed,1519924,Khans Fishmongers,Retailers - other,Newham,E7 8BA,1,,0.024826,51.547714
+2026-12-22,removed,1931452,Mota Mamu,Takeaway/sandwich shop,Newham,E6 1HU,0,,0.0531172,51.5344882
+2026-12-22,removed,2014638,PG Patisserie,Other catering premises,Newham,E15,AwaitingInspection,,,
+2026-12-22,removed,1922411,Roast & Crust,Takeaway/sandwich shop,Newham,E15 1LN,3,,0.005546,51.5514
+2026-12-22,removed,2014614,Soleli,Other catering premises,Newham,E20,AwaitingInspection,,,
+2026-12-22,removed,1665419,Star Value Supermarket,Retailers - other,Newham,E7 8DA,4,,0.0317709,51.5460035
+2026-12-22,removed,1991884,ZongZong,Other catering premises,Newham,E6 5,AwaitingInspection,,,
