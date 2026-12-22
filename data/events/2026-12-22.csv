@@ -40,6 +40,12 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-22,new,2027793,Whitchurch Grocery,Retailers - other,Havering,RM3 9AA,,AwaitingInspection,,
 2026-12-22,new,374022,Whybridge Infants School,School/college/university,Havering,RM13 7AR,,5,,
 2026-12-22,new,373924,Whybridge Junior School,School/college/university,Havering,RM13 7AH,,5,,
+2026-12-22,new,2027958,Another Batch / Rika (52),Retailers - other,Merton,SW19,,AwaitingInspection,,
+2026-12-22,new,2027956,Chef Tuoyo Takeaway,Takeaway/sandwich shop,Merton,CR4 3NB,,AwaitingInspection,,
+2026-12-22,new,2027957,DRINKS WHOLESALE GROUP LTD,Retailers - other,Merton,CR4 3HG,,AwaitingInspection,,
+2026-12-22,new,2027961,MISO Korean Street Food,Restaurant/Cafe/Canteen,Merton,SM4 5LF,,AwaitingInspection,,
+2026-12-22,new,2027959,Medina Street Food,Restaurant/Cafe/Canteen,Merton,SW17 0RD,,AwaitingInspection,,
+2026-12-22,new,2027960,food supplements,Other catering premises,Merton,SW19,,AwaitingInspection,,
 2026-12-22,new,2001242,Acasa Magazin Romanesc,Retailers - other,Newham,E12 5AD,,3,0.0468162,51.5505598
 2026-12-22,new,2027583,Biryani Fusion / Mr Biryani,Takeaway/sandwich shop,Newham,E6 1LA,,AwaitingInspection,0.052724,51.53303
 2026-12-22,new,2027580,Building Cafe,Other catering premises,Newham,E20 1HZ,,AwaitingInspection,-0.0123345,51.5437469
@@ -59,6 +65,9 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-22,new,2027582,The Hungry Pony,Mobile caterer,Newham,E16,,AwaitingInspection,,
 2026-12-22,new,2025755,Vigna Convenience Store,Retailers - supermarkets/hypermarkets,Newham,E7 0HA,,AwaitingInspection,0.0255778,51.5526934
 2026-12-22,new,2025757,XIX Nineteen,Restaurant/Cafe/Canteen,Newham,E15 4QZ,,AwaitingInspection,-0.000216,51.53907
+2026-12-22,new,2027969,Prepped Co,Manufacturers/packers,Richmond-Upon-Thames,SW13,,AwaitingInspection,,
+2026-12-22,new,2027967,Pureway Naturals,Other catering premises,Richmond-Upon-Thames,TW10,,AwaitingInspection,,
+2026-12-22,new,2027968,STRUKTUR,Retailers - other,Richmond-Upon-Thames,SW13 9QP,,AwaitingInspection,,
 2026-12-22,new,2027657,Blueprint coffee,Restaurant/Cafe/Canteen,Southwark,SE5 8RS,,AwaitingInspection,,
 2026-12-22,new,2027654,Crosstown,Takeaway/sandwich shop,Southwark,"",,AwaitingInspection,,
 2026-12-22,new,2027659,Falafel tree,Takeaway/sandwich shop,Southwark,SE1 4PH,,AwaitingInspection,,
@@ -102,6 +111,16 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-22,new,2027786,The Big Savers,Takeaway/sandwich shop,Waltham Forest,E17 7BX,,AwaitingInspection,,
 2026-12-22,new,2027790,Wake Cup,Restaurant/Cafe/Canteen,Waltham Forest,E4 7BE,,AwaitingInspection,,
 2026-12-22,new,1488116,Yoyo Grocery Co,Retailers - other,Waltham Forest,E10 7QE,,5,,
+2026-12-22,new,2027978,Axisibelle,Manufacturers/packers,Wandsworth,SW15,,AwaitingInspection,,
+2026-12-22,new,2027971,Balmido,Distributors/Transporters,Wandsworth,SW11,,AwaitingInspection,,
+2026-12-22,new,2027972,Banh banh Vietnamese,Takeaway/sandwich shop,Wandsworth,SW18 5JS,,AwaitingInspection,,
+2026-12-22,new,2027970,DATE+,Retailers - other,Wandsworth,SW11,,AwaitingInspection,,
+2026-12-22,new,2027974,Firma Specialty Coffee,Restaurant/Cafe/Canteen,Wandsworth,SW15 2PA,,AwaitingInspection,,
+2026-12-22,new,2027973,Laser Quest Wandsworth,Retailers - other,Wandsworth,SW18 4RD,,AwaitingInspection,,
+2026-12-22,new,2027977,Let’s Get Plated,Other catering premises,Wandsworth,SW17,,AwaitingInspection,,
+2026-12-22,new,2027975,Lorien breakfast and desserts,Restaurant/Cafe/Canteen,Wandsworth,SW15 5QJ,,AwaitingInspection,,
+2026-12-22,new,2027976,Ose Ose Ltd,Takeaway/sandwich shop,Wandsworth,SW8 4FN,,AwaitingInspection,,
+2026-12-22,new,2027979,Phakoon Thai Kitchen,Other catering premises,Wandsworth,SW12 9SG,,AwaitingInspection,,
 2026-12-22,rating_changed,1751422,MOOZAK'S FRENCH TACOS,Takeaway/sandwich shop,Camden,NW1 8RP,3,0,,
 2026-12-22,rating_changed,2009312,NINI,Restaurant/Cafe/Canteen,Camden,NW5 1LJ,AwaitingInspection,2,-0.1463929,51.5562748
 2026-12-22,rating_changed,2022215,Polpettas,Takeaway/sandwich shop,Camden,NW1 8NZ,AwaitingInspection,0,-0.1426491,51.5419442
@@ -111,6 +130,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-22,rating_changed,2022419,Grillo's Peri Peri & Pizza,Takeaway/sandwich shop,Croydon,CR0 6AB,AwaitingInspection,4,-0.0857549980282784,51.3798446655273
 2026-12-22,rating_changed,1853774,St Mary's Catholic High School,School/college/university,Croydon,CR9 2EE,3,4,,
 2026-12-22,rating_changed,1994421,Kabul Dry Fruit,Retailers - other,Ealing,UB1 1LA,AwaitingInspection,4,-0.3798416,51.5112694
+2026-12-22,rating_changed,1841186,Phat Buns,Restaurant/Cafe/Canteen,Enfield,N13 5ED,0,3,,
 2026-12-22,rating_changed,1651646,Yayla Food Centre,Retailers - other,Enfield,N18 2JB,1,3,-0.064314,51.613821
 2026-12-22,rating_changed,1800299,Selekt Chicken,Restaurant/Cafe/Canteen,Greenwich,SE18 6ED,3,4,0.0675126,51.4890834
 2026-12-22,rating_changed,2020044,Cookie Cloud London,Other catering premises,Harrow,HA5,AwaitingInspection,5,,
@@ -134,6 +154,15 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-22,rating_changed,1788549,Monster Doner Kebbab & Peri Peri,Takeaway/sandwich shop,Islington,N4 2HY,4,1,-0.1054163,51.5640911
 2026-12-22,rating_changed,483131,Happy Nursery Days,Caring Premises,Lambeth,SW2 2RX,5,1,-0.11591,51.444405
 2026-12-22,rating_changed,844271,The Livity School,School/college/university,Lambeth,SW16 2PW,5,3,-0.123358,51.436467
+2026-12-22,rating_changed,1905559,Bovingdons Warehouse,Distributors/Transporters,Merton,SW19 3HX,AwaitingInspection,5,,
+2026-12-22,rating_changed,1888162,Decarum,Other catering premises,Merton,SW19,AwaitingInspection,5,,
+2026-12-22,rating_changed,480172,Jin Go Gae,Restaurant/Cafe/Canteen,Merton,KT3 4NL,0,5,,
+2026-12-22,rating_changed,1089043,Legend Kebab,Other catering premises,Merton,KT3 6NB,1,5,,
+2026-12-22,rating_changed,1937895,MAROKY,Other catering premises,Merton,CR4,AwaitingInspection,5,,
+2026-12-22,rating_changed,480276,Polonez Polish Delicatessen,Retailers - other,Merton,SM4 5LJ,3,5,,
+2026-12-22,rating_changed,1883361,Tales of sugar and crumbs,Other catering premises,Merton,SM4,AwaitingInspection,5,,
+2026-12-22,rating_changed,1015143,Sakura Sushi & Bao Buns,Takeaway/sandwich shop,Redbridge,E18 1QH,1,4,,
+2026-12-22,rating_changed,1977040,Caterlink @ Clarendon Riverside,School/college/university,Richmond-Upon-Thames,TW10 7ED,AwaitingInspection,5,,
 2026-12-22,rating_changed,1974426,A & j sanchez limited,Restaurant/Cafe/Canteen,Southwark,SE5 8RS,AwaitingInspection,5,,
 2026-12-22,rating_changed,2010203,Blacksheep coffee,Restaurant/Cafe/Canteen,Southwark,SE1 9EU,AwaitingInspection,5,,
 2026-12-22,rating_changed,1274670,Crux coffee n food ltd,Mobile caterer,Southwark,SE16 7LL,4,5,,
@@ -167,7 +196,11 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-22,rating_changed,1994011,Melo Coffee House Co,Restaurant/Cafe/Canteen,Waltham Forest,E4 9LQ,AwaitingInspection,5,,
 2026-12-22,rating_changed,1333670,Roosters Piri Piri,Takeaway/sandwich shop,Waltham Forest,E17 7JY,0,3,,
 2026-12-22,rating_changed,1203315,Villa Shawarma & Grill/La Villa Pizza,Restaurant/Cafe/Canteen,Waltham Forest,E17 4PP,5,3,-0.0188314,51.5906452
+2026-12-22,rating_changed,1902138,Cape T Ltd,Other catering premises,Wandsworth,SW18,AwaitingInspection,5,,
 2026-12-22,rating_changed,1572416,Gazette,Restaurant/Cafe/Canteen,Wandsworth,SW11 3UY,5,3,-0.1824602,51.4660582
+2026-12-22,rating_changed,1950550,Sainsburys Ltd,Retailers - supermarkets/hypermarkets,Wandsworth,SW11 3JX,AwaitingInspection,5,,
+2026-12-22,rating_changed,1977129,chewfun,Takeaway/sandwich shop,Wandsworth,SW8 4DE,AwaitingInspection,5,,
+2026-12-22,rating_changed,1967248,husskitchen,Takeaway/sandwich shop,Wandsworth,SW18 5SG,AwaitingInspection,5,,
 2026-12-22,rating_changed,929712,Flocafe Espresso Rooms,Restaurant/Cafe/Canteen,Westminster,W1K 5RW,5,3,-0.1484519,51.5141046
 2026-12-22,rating_changed,1602042,Harris  Hoole,Restaurant/Cafe/Canteen,Westminster,W1T 3JP,5,3,-0.1392182,51.5182301
 2026-12-22,rating_changed,412246,Paul Uk,Restaurant/Cafe/Canteen,Westminster,SW3 1JD,5,2,-0.1652663,51.4991712
@@ -191,6 +224,11 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-22,removed,1740250,Tamba Kids Tiney Home Nursery,Caring Premises,Havering,RM5,Exempt,,,
 2026-12-22,removed,854614,The Junction,Pub/bar/nightclub,Havering,RM14 2TD,5,,0.250535,51.558431
 2026-12-22,removed,1725576,Trendy Grill & Burger,Restaurant/Cafe/Canteen,Havering,RM12 5AA,3,,0.1991118,51.5489933
+2026-12-22,removed,1981425,Basil Bush LTD,Retailers - other,Merton,SW19 2RL,AwaitingInspection,,-0.1850284,51.4129302
+2026-12-22,removed,1545665,Bliss in the Park,Other catering premises,Merton,SW19 8PN,4,,,
+2026-12-22,removed,1905564,Rebalance Me UK,Other catering premises,Merton,SW19,AwaitingInspection,,,
+2026-12-22,removed,1368586,Stay Belvedere Hotels Ltd,Other catering premises,Merton,SW19 2BH,5,,,
+2026-12-22,removed,1424396,Willows PreSchool,Other catering premises,Merton,"",5,,,
 2026-12-22,removed,1993185,Chicken Villa,Takeaway/sandwich shop,Newham,E13 8HR,AwaitingInspection,,0.018342,51.520146
 2026-12-22,removed,2023378,It's Herby,Other catering premises,Newham,E16,AwaitingInspection,,,
 2026-12-22,removed,1519924,Khans Fishmongers,Retailers - other,Newham,E7 8BA,1,,0.024826,51.547714
@@ -200,6 +238,18 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-22,removed,2014614,Soleli,Other catering premises,Newham,E20,AwaitingInspection,,,
 2026-12-22,removed,1665419,Star Value Supermarket,Retailers - other,Newham,E7 8DA,4,,0.0317709,51.5460035
 2026-12-22,removed,1991884,ZongZong,Other catering premises,Newham,E6 5,AwaitingInspection,,,
+2026-12-22,removed,1704046,Allianz Stadium Twickenham Hotel,Hotel/bed & breakfast/guest house,Richmond-Upon-Thames,TW2 7BA,5,,-0.3400578,51.4551844
+2026-12-22,removed,1977019,Cafe 82,Other catering premises,Richmond-Upon-Thames,TW1,AwaitingInspection,,,
+2026-12-22,removed,1905600,Cap & Crown,Other catering premises,Richmond-Upon-Thames,TW12,AwaitingInspection,,,
+2026-12-22,removed,1574862,Chestnuts Day Nursery,Caring Premises,Richmond-Upon-Thames,TW1 3AE,5,,-0.3252412,51.4506123
+2026-12-22,removed,1704073,Elleray Hall Day Centre,Other catering premises,Richmond-Upon-Thames,TW11 0HG,5,,,
+2026-12-22,removed,1616402,"KOOSA Kids Breakfast, After School and",Other catering premises,Richmond-Upon-Thames,TW10 6NE,5,,,
+2026-12-22,removed,1643079,Meadlands Junior Adventures Group,Other catering premises,Richmond-Upon-Thames,SW14 7RT,5,,,
+2026-12-22,removed,1970020,PREP-R Foods,Other catering premises,Richmond-Upon-Thames,TW10,AwaitingInspection,,,
+2026-12-22,removed,1983136,Premier Inn London Twickenham East,Hotel/bed & breakfast/guest house,Richmond-Upon-Thames,TW2 5PE,AwaitingInspection,,,
+2026-12-22,removed,1574620,Regency Fish Bar,Takeaway/sandwich shop,Richmond-Upon-Thames,TW11 8UB,4,,-0.3458195,51.4311755
+2026-12-22,removed,1574963,Ruby Fish Bar,Takeaway/sandwich shop,Richmond-Upon-Thames,TW2 5AH,3,,-0.3464556,51.4442413
+2026-12-22,removed,1575151,St Catherine's After School Club,School/college/university,Richmond-Upon-Thames,TW1 4QJ,5,,,
 2026-12-22,removed,364791,J & j butchers,Retailers - other,Southwark,SE15 4RZ,3,,-0.068174,51.469024
 2026-12-22,removed,365030,Jacks bar,Pub/bar/nightclub,Southwark,SE1 8DD,5,,-0.1060196,51.5042017
 2026-12-22,removed,853318,Lolak afrique restaurant,Restaurant/Cafe/Canteen,Southwark,SE15 4SE,0,,-0.068554,51.468193
@@ -221,3 +271,5 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-22,removed,1154094,Sweet Jeelees,Retailers - other,Waltham Forest,E10,5,,,
 2026-12-22,removed,1267511,Wake Cup,Restaurant/Cafe/Canteen,Waltham Forest,E4 7BE,5,,0.0057821,51.6322397
 2026-12-22,removed,1756207,Whippyj,Mobile caterer,Waltham Forest,E17,5,,,
+2026-12-22,removed,1573247,Del Boys Salt Beef Bar,Restaurant/Cafe/Canteen,Wandsworth,SW17 0RJ,3,,-0.1665332,51.4283497
+2026-12-22,removed,1572652,Megan's In The Tonsleys,Restaurant/Cafe/Canteen,Wandsworth,SW18 1TG,4,,-0.1890462,51.4597309
