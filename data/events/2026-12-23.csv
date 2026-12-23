@@ -1,0 +1,60 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-23,rating_changed,1950702,Cafe Igor,Mobile caterer,Barnet,N11,AwaitingInspection,4,,
+2026-12-23,rating_changed,757634,Lahore Tikka Masala,Restaurant/Cafe/Canteen,Barnet,HA8 7HX,3,2,-0.277675,51.61237
+2026-12-23,rating_changed,1775837,Mantu,Restaurant/Cafe/Canteen,Barnet,HA8 7AU,4,2,-0.275329,51.615186
+2026-12-23,rating_changed,1489853,Anerley Chippy,Takeaway/sandwich shop,Bromley,SE20 8AJ,2,4,-0.067054,51.41236
+2026-12-23,rating_changed,987828,Taylors Catering,Other catering premises,Bromley,BR3,5,2,,
+2026-12-23,rating_changed,1551142,The Dutchie Express / Lucky Crabs Kitchen / Mac 'n' Cheese/Roti Jerk & Tingz/Jamaica Love Jerk Centre,Takeaway/sandwich shop,Bromley,SE20 7UN,3,2,-0.068522,51.404156
+2026-12-23,rating_changed,1960281,Dubai Bites,Restaurant/Cafe/Canteen,Camden,W1T 2HQ,AwaitingInspection,2,-0.1347656,51.5206683
+2026-12-23,rating_changed,2009308,Frost Atelier Co,Restaurant/Cafe/Canteen,Camden,NW1 8RP,AwaitingInspection,0,-0.1439007,51.5427284
+2026-12-23,rating_changed,2009302,Gold Dynasty Asian Fusion Restaurant / Korean House,Restaurant/Cafe/Canteen,Camden,NW1 8RP,AwaitingInspection,0,-0.1439007,51.5427284
+2026-12-23,rating_changed,1417962,Munchkins Restaurant London Ltd,Restaurant/Cafe/Canteen,Camden,WC1B 3PP,3,1,-0.1271299,51.5177589
+2026-12-23,rating_changed,1998205,SWISS & CO CAFFE,Restaurant/Cafe/Canteen,Camden,NW3 5JJ,AwaitingInspection,3,-0.178273,51.5461897
+2026-12-23,rating_changed,1998235,THE BISCUIT,Restaurant/Cafe/Canteen,Camden,WC1A 1LT,AwaitingInspection,1,-0.125508993864059,51.5179290771484
+2026-12-23,rating_changed,1989651,TOKO MARKET,Retailers - other,Camden,NW3 6LB,AwaitingInspection,4,-0.1783447,51.5454804
+2026-12-23,rating_changed,1045125,Glade Fisheries,Takeaway/sandwich shop,Croydon,CR5 1SJ,4,3,-0.1158516,51.3024163
+2026-12-23,rating_changed,1822314,Angrid Thai,Restaurant/Cafe/Canteen,Ealing,W5 2XA,4,1,-0.306361,51.513316
+2026-12-23,rating_changed,1827084,Brilliant Gastro,Pub/bar/nightclub,Ealing,UB1 1GH,AwaitingPublication,3,-0.389554,51.5063945
+2026-12-23,rating_changed,2019706,D3 Pizza,Takeaway/sandwich shop,Ealing,W13 9AU,AwaitingInspection,1,-0.316093,51.511253
+2026-12-23,rating_changed,1370226,Greenford Winemart,Retailers - other,Ealing,UB6 9PH,0,4,-0.353577,51.527602
+2026-12-23,rating_changed,2019707,Hasoun Grill,Takeaway/sandwich shop,Ealing,W7 1HA,AwaitingInspection,2,-0.3371962,51.5152857
+2026-12-23,rating_changed,1406073,ISS Facility Services Education At Selborne Primary School,School/college/university,Ealing,UB6 8JD,5,3,-0.3365057,51.5369926
+2026-12-23,rating_changed,2019521,GECE Butchers,Retailers - other,Enfield,EN3 7BB,AwaitingInspection,1,-0.0354609,51.6505631
+2026-12-23,rating_changed,1977203,Golden Oven LTD,Takeaway/sandwich shop,Enfield,EN3 6AF,AwaitingInspection,1,-0.0344,51.671316
+2026-12-23,rating_changed,317176,Nisa Local,Retailers - other,Enfield,N11 2SD,4,3,-0.125976,51.610991
+2026-12-23,rating_changed,715429,Jummy Foods,Retailers - other,Greenwich,"",4,3,0.0701491,51.4906826
+2026-12-23,rating_changed,1598104,Taste of West Africa,Takeaway/sandwich shop,Greenwich,SE18 6AN,4,3,0.0722395,51.4906
+2026-12-23,rating_changed,1557608,Woolwich Meat & Grocery,Retailers - other,Greenwich,SE18 7BZ,2,3,0.0717554,51.4908431
+2026-12-23,rating_changed,1229284,Baytee Halal Supermarket,Retailers - supermarkets/hypermarkets,Hammersmith and Fulham,W12 0NS,5,4,-0.239127,51.506651
+2026-12-23,rating_changed,346041,Naama,Retailers - other,Hammersmith and Fulham,W12 7LL,5,4,-0.234083,51.506656
+2026-12-23,rating_changed,1979258,Woody Grill,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W12 8LJ,AwaitingInspection,3,-0.2252305,51.5051208
+2026-12-23,rating_changed,2011279,Flatteino,Restaurant/Cafe/Canteen,Harrow,HA1 1JX,AwaitingInspection,4,-0.3373728,51.5816519
+2026-12-23,rating_changed,276369,Wenzel's,Retailers - other,Harrow,HA2 7SY,5,4,-0.361727,51.586094
+2026-12-23,rating_changed,520253,Hot Spot,Takeaway/sandwich shop,Hillingdon,UB3 5DU,AwaitingInspection,1,-0.43493,51.485463
+2026-12-23,rating_changed,1980762,Mr. Shawarma London,Takeaway/sandwich shop,Hillingdon,UB10 0NS,AwaitingInspection,4,-0.444624,51.528611
+2026-12-23,rating_changed,2016232,The Soldiers Return 1828,Pub/bar/nightclub,Hillingdon,UB10 8LG,AwaitingInspection,1,-0.441393,51.567917
+2026-12-23,rating_changed,1662251,ITS Convenient,Retailers - other,Hounslow,TW3 1NA,1,2,-0.3595905,51.4697456
+2026-12-23,rating_changed,1973827,Monsoon Indian Takeaway,Takeaway/sandwich shop,Islington,N1 3PB,AwaitingInspection,4,-0.0901147,51.5436004
+2026-12-23,rating_changed,2021122,KT3 SHOP,Retailers - other,Kingston-Upon-Thames,KT3 4BH,AwaitingInspection,2,-0.2558573,51.3997346
+2026-12-23,rating_changed,1386225,Kings Cafe House,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT3 3RJ,2,3,-0.2720334,51.4025722
+2026-12-23,rating_changed,700892,A.K. Chicken,Takeaway/sandwich shop,Lambeth,SE27 9AU,1,3,-0.106704,51.439769
+2026-12-23,rating_changed,482951,Ambleside Lodge,Caring Premises,Lambeth,SW16 1QE,4,3,-0.135288,51.428987
+2026-12-23,rating_changed,1999733,Norigami Sushi,Restaurant/Cafe/Canteen,Lambeth,SW4 7BG,AwaitingInspection,2,-0.1353923,51.4601215
+2026-12-23,rating_changed,1958281,South Bank Colleges Nursery,School/college/university,Lambeth,SW4 9BL,AwaitingInspection,2,-0.1414095,51.4587062
+2026-12-23,rating_changed,1649341,Flourish Kitchen,Restaurant/Cafe/Canteen,Lewisham,SE6 2HG,3,1,-0.017834,51.446178
+2026-12-23,rating_changed,1770929,Spice Republic / Greedy Chef / Y F C,Takeaway/sandwich shop,Lewisham,SE26 4RQ,3,1,-0.0583259,51.4335009
+2026-12-23,rating_changed,782133,Collins Newsagents,Retailers - other,Newham,E15 2JL,4,1,-0.004996,51.53791
+2026-12-23,rating_changed,1780803,DT Cash & Carry,Retailers - other,Newham,E7 8QJ,3,4,0.042174,51.542818
+2026-12-23,rating_changed,1670063,Local Express,Retailers - other,Newham,E16 1QB,5,1,0.0186613,51.5156994
+2026-12-23,rating_changed,830641,P And P News,Retailers - other,Newham,E15 1HA,3,1,0.010033,51.547186
+2026-12-23,rating_changed,1545586,Rodina 2 Restaurant,Restaurant/Cafe/Canteen,Newham,E15 4QS,4,3,0.000189,51.540421
+2026-12-23,rating_changed,1575025,Mr Cod,Takeaway/sandwich shop,Richmond-Upon-Thames,TW11 8LX,5,4,-0.3387118,51.4323968
+2026-12-23,rating_changed,1979987,La ruta ltd,Restaurant/Cafe/Canteen,Southwark,SE16 4RT,AwaitingInspection,4,-0.0619764,51.4981482
+2026-12-23,rating_changed,1025498,Servewell cafe,Restaurant/Cafe/Canteen,Southwark,SE16 4NY,5,4,-0.0602619983255863,51.4990539550781
+2026-12-23,rating_changed,514465,KFC,Takeaway/sandwich shop,Waltham Forest,E10 5QN,5,4,-0.0081892,51.559315
+2026-12-23,rating_changed,1707355,Karak Chaii,Restaurant/Cafe/Canteen,Waltham Forest,E10 6JP,5,1,-0.0082035,51.5712035
+2026-12-23,rating_changed,2009244,SUGAR RUSH,Restaurant/Cafe/Canteen,Waltham Forest,E11 4PB,AwaitingInspection,0,0.0077076,51.5602669
+2026-12-23,rating_changed,468146,Joy King Lau,Restaurant/Cafe/Canteen,Westminster,WC2H 7BL,1,0,-0.1310927,51.5110955
+2026-12-23,rating_changed,2024906,KAMU,Restaurant/Cafe/Canteen,Westminster,W1F 9NG,AwaitingInspection,3,-0.1365785,51.5126307
+2026-12-23,rating_changed,1474150,Mercato Metropolitano,Pub/bar/nightclub,Westminster,W1K 6ZA,AwaitingInspection,2,,
+2026-12-23,rating_changed,1890841,The Meatery,Restaurant/Cafe/Canteen,Westminster,W2 2JE,4,2,-0.162461,51.5144598
