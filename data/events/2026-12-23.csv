@@ -1,4 +1,41 @@
 event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-23,new,2028039,Bahce Cafe Restaurant,Restaurant/Cafe/Canteen,Enfield,EN3 5JE,,AwaitingInspection,,
+2026-12-23,new,2028042,CK Performing Arts,Caring Premises,Enfield,EN2 6NS,,AwaitingInspection,,
+2026-12-23,new,2028040,More Malva,Other catering premises,Enfield,N9 7,,AwaitingInspection,,
+2026-12-23,new,2028037,Pure Fruits,Other catering premises,Enfield,N18,,AwaitingInspection,,
+2026-12-23,new,2028038,THECAKEHIVEE,Other catering premises,Enfield,EN3,,AwaitingInspection,,
+2026-12-23,new,2028041,The Sunday Matcha Club,Other catering premises,Enfield,EN1,,AwaitingInspection,,
+2026-12-23,new,2028130,Breadstall Pizza,Restaurant/Cafe/Canteen,Hackney,E8 1DU,,5,,
+2026-12-23,new,2028131,Papas Locas,Restaurant/Cafe/Canteen,Hackney,E9 5LX,,AwaitingInspection,,
+2026-12-23,new,2028129,The Boat,Distributors/Transporters,Hackney,E8 4QN,,AwaitingInspection,,
+2026-12-23,new,2028050,Bonbon and Bloom,Other catering premises,Hillingdon,UB10,,AwaitingInspection,,
+2026-12-23,new,2028052,Doaba Kitchen,Takeaway/sandwich shop,Hillingdon,UB4 0RU,,AwaitingInspection,,
+2026-12-23,new,2028144,Neighbours Table,Other catering premises,Hillingdon,HA6,,AwaitingInspection,,
+2026-12-23,new,520442,Rosedale Academy - Primary School,School/college/university,Hillingdon,UB3 2SE,,5,,
+2026-12-23,new,537417,Ruislip Garden News,Retailers - other,Hillingdon,HA4 6LR,,4,,
+2026-12-23,new,2028051,Your Local,Retailers - other,Hillingdon,UB8 2PR,,AwaitingInspection,,
+2026-12-23,new,2028053,joelstreetpizza LTD,Restaurant/Cafe/Canteen,Hillingdon,HA6 1PF,,AwaitingInspection,,
+2026-12-23,new,2028063,5 Star Food + Wine,Retailers - other,Lewisham,SE6 2DT,,AwaitingInspection,,
+2026-12-23,new,2028066,"B3 (Bakes, Brews and Botanicals)",Other catering premises,Lewisham,SE6,,AwaitingInspection,,
+2026-12-23,new,2028054,Bravo Pizza,Other catering premises,Lewisham,SE6,,AwaitingInspection,,
+2026-12-23,new,2028056,Felix,Distributors/Transporters,Lewisham,SE8 5HY,,AwaitingInspection,,
+2026-12-23,new,2028064,Found Wine Bar,Restaurant/Cafe/Canteen,Lewisham,SE13 6RT,,AwaitingInspection,,
+2026-12-23,new,2028069,Garden In A Jar,Manufacturers/packers,Lewisham,SE26,,AwaitingInspection,,
+2026-12-23,new,2028058,Hills of Troy,Other catering premises,Lewisham,SE26,,AwaitingInspection,,
+2026-12-23,new,2028065,KFC - Lewisham Shopping Centre,Restaurant/Cafe/Canteen,Lewisham,SE13 6JG,,AwaitingInspection,,
+2026-12-23,new,2028055,Kozan,Restaurant/Cafe/Canteen,Lewisham,SE26 4QB,,AwaitingInspection,,
+2026-12-23,new,2028059,"Little Cubs Day Nursery, Catford Green",Caring Premises,Lewisham,SE6 4BS,,AwaitingInspection,,
+2026-12-23,new,2028061,"Little Cubs Day Nursery, Lee",Caring Premises,Lewisham,SE12 8NR,,AwaitingInspection,,
+2026-12-23,new,2028070,Love 2 Party Events & Catering,Other catering premises,Lewisham,SE6,,AwaitingInspection,,
+2026-12-23,new,2028068,Sidney's Cafe Limited,Restaurant/Cafe/Canteen,Lewisham,SE23 1LN,,AwaitingInspection,,
+2026-12-23,new,2028067,Spoonful of Ghar,Takeaway/sandwich shop,Lewisham,SE10,,AwaitingInspection,,
+2026-12-23,new,255297,Twice Sweet,Retailers - other,Lewisham,SE26 5QF,,4,,
+2026-12-23,new,2028062,Watandar,Restaurant/Cafe/Canteen,Lewisham,SE13 6NZ,,AwaitingInspection,,
+2026-12-23,new,2028060,Wok Express,Takeaway/sandwich shop,Lewisham,SE6 2RA,,AwaitingInspection,,
+2026-12-23,new,2028230,Arch,Other catering premises,Tower Hamlets,E1 5QU,,AwaitingInspection,,
+2026-12-23,new,2028135,Eggcellence,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6EA,,AwaitingInspection,,
+2026-12-23,new,2028231,Go Mezza,Takeaway/sandwich shop,Tower Hamlets,E2 9DT,,AwaitingInspection,,
+2026-12-23,new,1986039,Munch Mix,Restaurant/Cafe/Canteen,Tower Hamlets,E2 9ED,,AwaitingInspection,,
 2026-12-23,rating_changed,1950702,Cafe Igor,Mobile caterer,Barnet,N11,AwaitingInspection,4,,
 2026-12-23,rating_changed,757634,Lahore Tikka Masala,Restaurant/Cafe/Canteen,Barnet,HA8 7HX,3,2,-0.277675,51.61237
 2026-12-23,rating_changed,1775837,Mantu,Restaurant/Cafe/Canteen,Barnet,HA8 7AU,4,2,-0.275329,51.615186
@@ -19,19 +56,39 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-23,rating_changed,1370226,Greenford Winemart,Retailers - other,Ealing,UB6 9PH,0,4,-0.353577,51.527602
 2026-12-23,rating_changed,2019707,Hasoun Grill,Takeaway/sandwich shop,Ealing,W7 1HA,AwaitingInspection,2,-0.3371962,51.5152857
 2026-12-23,rating_changed,1406073,ISS Facility Services Education At Selborne Primary School,School/college/university,Ealing,UB6 8JD,5,3,-0.3365057,51.5369926
+2026-12-23,rating_changed,1981721,Ellas Pattisserie,Restaurant/Cafe/Canteen,Enfield,N21 3RS,AwaitingInspection,5,,
 2026-12-23,rating_changed,2019521,GECE Butchers,Retailers - other,Enfield,EN3 7BB,AwaitingInspection,1,-0.0354609,51.6505631
 2026-12-23,rating_changed,1977203,Golden Oven LTD,Takeaway/sandwich shop,Enfield,EN3 6AF,AwaitingInspection,1,-0.0344,51.671316
+2026-12-23,rating_changed,317387,Harrys Store,Retailers - other,Enfield,N17 0RY,3,5,,
 2026-12-23,rating_changed,317176,Nisa Local,Retailers - other,Enfield,N11 2SD,4,3,-0.125976,51.610991
+2026-12-23,rating_changed,1990841,SuBian Cuisines & Sauces LTD,Other catering premises,Enfield,N14,AwaitingInspection,5,,
 2026-12-23,rating_changed,715429,Jummy Foods,Retailers - other,Greenwich,"",4,3,0.0701491,51.4906826
 2026-12-23,rating_changed,1598104,Taste of West Africa,Takeaway/sandwich shop,Greenwich,SE18 6AN,4,3,0.0722395,51.4906
 2026-12-23,rating_changed,1557608,Woolwich Meat & Grocery,Retailers - other,Greenwich,SE18 7BZ,2,3,0.0717554,51.4908431
+2026-12-23,rating_changed,470392,Basing House,Pub/bar/nightclub,Hackney,E2 8AA,3,5,,
+2026-12-23,rating_changed,1272102,Black Sheep Coffee,Other catering premises,Hackney,EC2A 3BR,4,5,,
+2026-12-23,rating_changed,1264379,Co-op Food,Retailers - supermarkets/hypermarkets,Hackney,EC1V 1JQ,3,5,,
+2026-12-23,rating_changed,1214916,Cofanic Organic cafe,Other catering premises,Hackney,E8 3DF,3,5,,
+2026-12-23,rating_changed,622420,Dream Bags Jaguar Shoes,Pub/bar/nightclub,Hackney,E2 8DA,4,5,,
+2026-12-23,rating_changed,470402,Kingsland Groceries Sea Food,Retailers - other,Hackney,E8 2JP,3,5,,
+2026-12-23,rating_changed,469618,Spread Eagle,Pub/bar/nightclub,Hackney,E2 8AA,3,5,,
+2026-12-23,rating_changed,1980692,The Bean Stop,Restaurant/Cafe/Canteen,Hackney,N16 8NT,AwaitingInspection,5,,
+2026-12-23,rating_changed,468848,The Dolphin,Pub/bar/nightclub,Hackney,E8 3RH,3,5,,
 2026-12-23,rating_changed,1229284,Baytee Halal Supermarket,Retailers - supermarkets/hypermarkets,Hammersmith and Fulham,W12 0NS,5,4,-0.239127,51.506651
 2026-12-23,rating_changed,346041,Naama,Retailers - other,Hammersmith and Fulham,W12 7LL,5,4,-0.234083,51.506656
 2026-12-23,rating_changed,1979258,Woody Grill,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W12 8LJ,AwaitingInspection,3,-0.2252305,51.5051208
 2026-12-23,rating_changed,2011279,Flatteino,Restaurant/Cafe/Canteen,Harrow,HA1 1JX,AwaitingInspection,4,-0.3373728,51.5816519
 2026-12-23,rating_changed,276369,Wenzel's,Retailers - other,Harrow,HA2 7SY,5,4,-0.361727,51.586094
+2026-12-23,rating_changed,1669729,Field End Infant School,School/college/university,Hillingdon,HA4 9PQ,4,5,,
+2026-12-23,rating_changed,1900159,Hayes Park School,School/college/university,Hillingdon,UB4 8BE,4,5,,
 2026-12-23,rating_changed,520253,Hot Spot,Takeaway/sandwich shop,Hillingdon,UB3 5DU,AwaitingInspection,1,-0.43493,51.485463
+2026-12-23,rating_changed,2022997,Infinity Bites,Retailers - other,Hillingdon,UB7,AwaitingInspection,5,,
+2026-12-23,rating_changed,1992971,Lakeview Restaurant,Restaurant/Cafe/Canteen,Hillingdon,UB11 1AZ,AwaitingInspection,5,,
 2026-12-23,rating_changed,1980762,Mr. Shawarma London,Takeaway/sandwich shop,Hillingdon,UB10 0NS,AwaitingInspection,4,-0.444624,51.528611
+2026-12-23,rating_changed,1989221,Nando's Chickenland Limited,Other catering premises,Hillingdon,UB3 3EX,AwaitingInspection,5,,
+2026-12-23,rating_changed,1788479,Nourish Prep,Takeaway/sandwich shop,Hillingdon,HA6 1PQ,4,5,,
+2026-12-23,rating_changed,520467,Pre School Playhouse,Caring Premises,Hillingdon,HA4 6PD,4,5,,
+2026-12-23,rating_changed,2019803,Tasty MoMo,Other catering premises,Hillingdon,UB8,AwaitingInspection,4,,
 2026-12-23,rating_changed,2016232,The Soldiers Return 1828,Pub/bar/nightclub,Hillingdon,UB10 8LG,AwaitingInspection,1,-0.441393,51.567917
 2026-12-23,rating_changed,1662251,ITS Convenient,Retailers - other,Hounslow,TW3 1NA,1,2,-0.3595905,51.4697456
 2026-12-23,rating_changed,1973827,Monsoon Indian Takeaway,Takeaway/sandwich shop,Islington,N1 3PB,AwaitingInspection,4,-0.0901147,51.5436004
@@ -41,8 +98,21 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-23,rating_changed,482951,Ambleside Lodge,Caring Premises,Lambeth,SW16 1QE,4,3,-0.135288,51.428987
 2026-12-23,rating_changed,1999733,Norigami Sushi,Restaurant/Cafe/Canteen,Lambeth,SW4 7BG,AwaitingInspection,2,-0.1353923,51.4601215
 2026-12-23,rating_changed,1958281,South Bank Colleges Nursery,School/college/university,Lambeth,SW4 9BL,AwaitingInspection,2,-0.1414095,51.4587062
+2026-12-23,rating_changed,1956993,Amazon UK Services Ltd,Distributors/Transporters,Lewisham,SE12 0TX,AwaitingInspection,5,,
+2026-12-23,rating_changed,1636235,Chicken World,Takeaway/sandwich shop,Lewisham,SE6 3ND,3,5,,
 2026-12-23,rating_changed,1649341,Flourish Kitchen,Restaurant/Cafe/Canteen,Lewisham,SE6 2HG,3,1,-0.017834,51.446178
+2026-12-23,rating_changed,1646550,Gengelly's,Hotel/bed & breakfast/guest house,Lewisham,SE14 5LW,3,5,,
+2026-12-23,rating_changed,1720392,Lewisham Food Market,Retailers - other,Lewisham,SE13 5JH,3,0,,
+2026-12-23,rating_changed,1704534,Londis,Retailers - other,Lewisham,SE13 5PR,4,5,,
+2026-12-23,rating_changed,2006479,New Jerusalem Kingdom(Church  of First Born) Limited,Retailers - other,Lewisham,SE12,AwaitingInspection,5,,
+2026-12-23,rating_changed,1600061,Samrigya Cash & Carry,Distributors/Transporters,Lewisham,SE13 6QA,3,5,,
 2026-12-23,rating_changed,1770929,Spice Republic / Greedy Chef / Y F C,Takeaway/sandwich shop,Lewisham,SE26 4RQ,3,1,-0.0583259,51.4335009
+2026-12-23,rating_changed,1600353,Station Hotel,Pub/bar/nightclub,Lewisham,SE13 5NB,4,5,,
+2026-12-23,rating_changed,1976524,Taylorshaw at Drumbeat School,School/college/university,Lewisham,BR1 5LE,5,AwaitingInspection,,
+2026-12-23,rating_changed,2023615,Taylorshaw at Rathern Primary  School,School/college/university,Lewisham,SE6 4NL,AwaitingInspection,5,,
+2026-12-23,rating_changed,2012878,The Communist Kebab,Restaurant/Cafe/Canteen,Lewisham,SE14 6TJ,AwaitingInspection,2,,
+2026-12-23,rating_changed,1987380,The Good Living Store,Retailers - other,Lewisham,SE6 4FD,AwaitingInspection,5,,
+2026-12-23,rating_changed,1997963,Xua Xia Shop LTD,Retailers - other,Lewisham,SE13 5NS,AwaitingInspection,0,,
 2026-12-23,rating_changed,782133,Collins Newsagents,Retailers - other,Newham,E15 2JL,4,1,-0.004996,51.53791
 2026-12-23,rating_changed,1780803,DT Cash & Carry,Retailers - other,Newham,E7 8QJ,3,4,0.042174,51.542818
 2026-12-23,rating_changed,1670063,Local Express,Retailers - other,Newham,E16 1QB,5,1,0.0186613,51.5156994
@@ -51,6 +121,9 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-23,rating_changed,1575025,Mr Cod,Takeaway/sandwich shop,Richmond-Upon-Thames,TW11 8LX,5,4,-0.3387118,51.4323968
 2026-12-23,rating_changed,1979987,La ruta ltd,Restaurant/Cafe/Canteen,Southwark,SE16 4RT,AwaitingInspection,4,-0.0619764,51.4981482
 2026-12-23,rating_changed,1025498,Servewell cafe,Restaurant/Cafe/Canteen,Southwark,SE16 4NY,5,4,-0.0602619983255863,51.4990539550781
+2026-12-23,rating_changed,148439,McDonalds Bethnal Green,Restaurant/Cafe/Canteen,Tower Hamlets,E2 0DJ,5,AwaitingInspection,,
+2026-12-23,rating_changed,362437,Ponchokhana,Restaurant/Cafe/Canteen,Tower Hamlets,E1 1DB,1,3,,
+2026-12-23,rating_changed,893480,Yuu Kitchen,Restaurant/Cafe/Canteen,Tower Hamlets,E1 6NE,3,AwaitingInspection,,
 2026-12-23,rating_changed,514465,KFC,Takeaway/sandwich shop,Waltham Forest,E10 5QN,5,4,-0.0081892,51.559315
 2026-12-23,rating_changed,1707355,Karak Chaii,Restaurant/Cafe/Canteen,Waltham Forest,E10 6JP,5,1,-0.0082035,51.5712035
 2026-12-23,rating_changed,2009244,SUGAR RUSH,Restaurant/Cafe/Canteen,Waltham Forest,E11 4PB,AwaitingInspection,0,0.0077076,51.5602669
@@ -58,3 +131,68 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-23,rating_changed,2024906,KAMU,Restaurant/Cafe/Canteen,Westminster,W1F 9NG,AwaitingInspection,3,-0.1365785,51.5126307
 2026-12-23,rating_changed,1474150,Mercato Metropolitano,Pub/bar/nightclub,Westminster,W1K 6ZA,AwaitingInspection,2,,
 2026-12-23,rating_changed,1890841,The Meatery,Restaurant/Cafe/Canteen,Westminster,W2 2JE,4,2,-0.162461,51.5144598
+2026-12-23,removed,317812,Argos,Retailers - other,Enfield,N18 3HA,5,,-0.041177,51.611747
+2026-12-23,removed,1733567,CK Performing Arts,Caring Premises,Enfield,N21 1PP,4,,-0.108707,51.647358
+2026-12-23,removed,1636348,Golden Baskets,Other catering premises,Enfield,N9 8,5,,,
+2026-12-23,removed,1619204,Kenan Hasan,Mobile caterer,Enfield,N9 8EH,4,,-0.0424476,51.6320203
+2026-12-23,removed,1659730,Mascots London,Mobile caterer,Enfield,N13,4,,,
+2026-12-23,removed,1792019,Mesto Salad Bar,Takeaway/sandwich shop,Enfield,N13 4UR,4,,-0.1098879,51.6128394
+2026-12-23,removed,1822634,Ahmad Groceries,Retailers - other,Hackney,E9 6QU,3,,-0.0479736,51.5432657
+2026-12-23,removed,852214,Big Babol Viva Tapas,Restaurant/Cafe/Canteen,Hackney,N16 7XN,5,,-0.0748427,51.5507603
+2026-12-23,removed,469435,Bobby's Superstore,Retailers - other,Hackney,E9 5QA,4,,-0.0360987,51.5497583
+2026-12-23,removed,469982,Broadway Wines,Retailers - other,Hackney,E8 4QJ,4,,-0.06126,51.5370654
+2026-12-23,removed,1931095,Daikor,Restaurant/Cafe/Canteen,Hackney,EC2A 4PX,AwaitingInspection,,-0.0811314,51.5240296
+2026-12-23,removed,2013509,Earthbeencoffee,Takeaway/sandwich shop,Hackney,E8 2NP,AwaitingInspection,,-0.0716463,51.5482347
+2026-12-23,removed,470691,Just Ripe,Retailers - other,Hackney,N16 6LH,4,,,
+2026-12-23,removed,653679,MAP Maison,Restaurant/Cafe/Canteen,Hackney,E8 4DL,5,,-0.0769821,51.5386735
+2026-12-23,removed,470367,People's Choice,Takeaway/sandwich shop,Hackney,E5 0LH,5,,-0.044855,51.5531058
+2026-12-23,removed,521937,St. Mary's Secret Garden Ltd,Restaurant/Cafe/Canteen,Hackney,E2 8EL,5,,-0.0738418,51.5327902
+2026-12-23,removed,1751242,Sushi Garden,Takeaway/sandwich shop,Hackney,E2 8JL,5,,-0.0737951,51.5304829
+2026-12-23,removed,469905,Tesco,Retailers - other,Hackney,E8 2NS,5,,-0.075087,51.550098
+2026-12-23,removed,468897,The Ministry Of Stories,Retailers - other,Hackney,N1 6PJ,5,,-0.0803906,51.5313555
+2026-12-23,removed,469116,The Wishing Well,Pub/bar/nightclub,Hackney,E8 1HP,4,,-0.0544719,51.5494976
+2026-12-23,removed,1935148,URBAN FOOD LAB LTD,Distributors/Transporters,Hackney,E2 8JL,AwaitingInspection,,-0.0737951,51.5304829
+2026-12-23,removed,1426631,Yeast Bakery Ltd,Restaurant/Cafe/Canteen,Hackney,E8 4QS,4,,,
+2026-12-23,removed,1628855,Yield Supplements Ltd,Retailers - other,Hackney,EC2A 4NE,5,,-0.0836019,51.5256168
+2026-12-23,removed,1493649,sarahcakenbake,Other catering premises,Hackney,E8 4,5,,,
+2026-12-23,removed,1705582,Afrikana Hayes,Restaurant/Cafe/Canteen,Hillingdon,UB3 4BQ,5,,-0.4195722,51.5043849
+2026-12-23,removed,1985967,Chohan Sweets,Manufacturers/packers,Hillingdon,UB3 1ST,Exempt,,-0.4333093,51.5061692
+2026-12-23,removed,1679723,Gainz,Other catering premises,Hillingdon,UB10,5,,,
+2026-12-23,removed,1992989,Grab & Go HYD,Mobile caterer,Hillingdon,UB4 0JN,AwaitingInspection,,-0.3927032,51.5121125
+2026-12-23,removed,1603015,Junior Adventures Group,School/college/university,Hillingdon,HA4 6EZ,4,,-0.425429,51.567641
+2026-12-23,removed,1730460,NOM cafe LLP,Restaurant/Cafe/Canteen,Hillingdon,UB4 0JN,5,,-0.3958512,51.5148192
+2026-12-23,removed,1284195,Nisa Local,Retailers - other,Hillingdon,UB8 2PR,5,,-0.472916,51.537453
+2026-12-23,removed,1980765,Rollin' Momos,Mobile caterer,Hillingdon,UB4,AwaitingInspection,,,
+2026-12-23,removed,1807500,Rolls N Rice,Takeaway/sandwich shop,Hillingdon,HA6 1PA,4,,-0.409838,51.601385
+2026-12-23,removed,1992988,The Fancy Treat Co.,Mobile caterer,Hillingdon,UB4,AwaitingInspection,,,
+2026-12-23,removed,1000600,West London Somaliland Centre,Restaurant/Cafe/Canteen,Hillingdon,UB3 2HR,0,,-0.4155997,51.5099237
+2026-12-23,removed,1770927,5 Star Food & Wine,Retailers - other,Lewisham,SE6 2DT,1,,-0.0166786,51.4437209
+2026-12-23,removed,1770874,Alia Ashrafi's Koru Kids Home Nursery,Caring Premises,Lewisham,SE8,Exempt,,,
+2026-12-23,removed,1889275,BBSUPLEMENTS,Other catering premises,Lewisham,SE13,AwaitingInspection,,,
+2026-12-23,removed,1787327,Be Water,Other catering premises,Lewisham,SE13,AwaitingInspection,,,
+2026-12-23,removed,1832966,Bean There Drunk That,Mobile caterer,Lewisham,SE13,AwaitingInspection,,,
+2026-12-23,removed,2006478,Bright beginnings childminding,Caring Premises,Lewisham,SE14,AwaitingInspection,,,
+2026-12-23,removed,1599157,Childminder,Caring Premises,Lewisham,SE23,Exempt,,,
+2026-12-23,removed,1811298,Creative Buddies Tiney Home,Caring Premises,Lewisham,SE23,Exempt,,,
+2026-12-23,removed,1875185,Femme Spoon,Other catering premises,Lewisham,SE9,AwaitingInspection,,,
+2026-12-23,removed,1852784,Kings & Queens tiney home nursery,Caring Premises,Lewisham,SE13,5,,,
+2026-12-23,removed,1600470,Kingzcakes Limited,Restaurant/Cafe/Canteen,Lewisham,SE14,5,,,
+2026-12-23,removed,1600387,Kozan Kebab - Fish & Chips,Restaurant/Cafe/Canteen,Lewisham,SE26 4QB,5,,-0.055098,51.4268466
+2026-12-23,removed,1599586,Little Elms Daycare Nursery Lee Ltd,Caring Premises,Lewisham,SE12 8NR,5,,0.006836,51.453151
+2026-12-23,removed,1987360,Little Gnomes,Caring Premises,Lewisham,BR1,5,,,
+2026-12-23,removed,1770901,Lolo Day Care,Caring Premises,Lewisham,SE4,Exempt,,,
+2026-12-23,removed,1770862,Mel Turkerman Koru Kids Home Nursery,Caring Premises,Lewisham,SE26,Exempt,,,
+2026-12-23,removed,1770852,Michelle's Montessori,Caring Premises,Lewisham,SE12,Exempt,,,
+2026-12-23,removed,1782431,ORO,Restaurant/Cafe/Canteen,Lewisham,SE8 5JA,4,,,
+2026-12-23,removed,2014992,Salento Coffee & Pizza,Restaurant/Cafe/Canteen,Lewisham,SE6 2TS,AwaitingInspection,,-0.01983,51.442948
+2026-12-23,removed,1600870,Saville Lunch Club,Restaurant/Cafe/Canteen,Lewisham,SE13 6LJ,4,,-0.0176141,51.45103
+2026-12-23,removed,1770861,Sinthuya Abrahams Koru Kids Home Nursery,Caring Premises,Lewisham,SE14 6RX,Exempt,,-0.0353163,51.4708246
+2026-12-23,removed,1600788,Tropical Cocktails Ltd,Restaurant/Cafe/Canteen,Lewisham,SE13 5FH,4,,-0.0073866,51.4618099
+2026-12-23,removed,1772257,Varenychky,Other catering premises,Lewisham,SE8,4,,,
+2026-12-23,removed,1636211,Watandar Restaurant,Restaurant/Cafe/Canteen,Lewisham,SE13 6NZ,4,,-0.016511,51.45112
+2026-12-23,removed,1600702,Wok Express,Takeaway/sandwich shop,Lewisham,SE6 2RA,2,,-0.0167849,51.4326256
+2026-12-23,removed,1858399,"Lahore Restaurant, The Indian Ocean, Real Grill, Smoke And Char",Other catering premises,Tower Hamlets,E2 0AA,AwaitingInspection,,-0.06703,51.526027
+2026-12-23,removed,2027774,McDonalds Bethnal Green,Restaurant/Cafe/Canteen,Tower Hamlets,E2 0DJ,AwaitingInspection,,,
+2026-12-23,removed,1858400,"Ottoman Grill, Shoreditch Burger Bar, Mad About Burgers, Burger Shack",Other catering premises,Tower Hamlets,E2 0AA,AwaitingInspection,,-0.06703,51.526027
+2026-12-23,removed,1853654,"Prawn Burger Co, Dirty Grill Co, Kaiseki, Thai Street Bun Voyage",Restaurant/Cafe/Canteen,Tower Hamlets,E2 0AA,AwaitingInspection,,-0.06703,51.526027
+2026-12-23,removed,1853655,The Grand Undaal,Restaurant/Cafe/Canteen,Tower Hamlets,E2 0AA,AwaitingInspection,,-0.06703,51.526027
