@@ -1,5 +1,37 @@
 event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-24,new,2028498,Auren Performance (Unit 1626),Other catering premises,Brent,NW10 1BJ,,AwaitingInspection,,
+2026-12-24,new,532590,Better Health Co.,Retailers - other,Brent,NW10,,AwaitingInspection,,
+2026-12-24,new,2028505,Cha Sha (Ealing Road Library),Restaurant/Cafe/Canteen,Brent,HA0 4BA,,3,,
+2026-12-24,new,2028499,Costcutter and Post Office,Retailers - supermarkets/hypermarkets,Brent,NW9 0BT,,AwaitingInspection,,
+2026-12-24,new,2028502,Fati prestige 26,Other catering premises,Brent,NW10,,AwaitingInspection,,
+2026-12-24,new,1885495,Loaf,Takeaway/sandwich shop,Brent,HA9 7NG,,AwaitingInspection,,
+2026-12-24,new,2028500,OAK & BEAN COFFEE HOUSE,Takeaway/sandwich shop,Brent,NW6 7QE,,AwaitingInspection,,
+2026-12-24,new,2028501,Pizza Hut Delivery (Exultant Ltd),Takeaway/sandwich shop,Brent,HA9 6AA,,AwaitingInspection,,
+2026-12-24,new,1802971,Shams Eggless Delights,Other catering premises,Brent,NW9,,4,,
+2026-12-24,new,2028504,The Gold Grain,Takeaway/sandwich shop,Brent,NW2 7JR,,AwaitingInspection,,
+2026-12-24,new,2028503,The Table Bianchi (Unit 2),Other catering premises,Brent,HA9 7UR,,5,,
+2026-12-24,new,2028493,FLUIR COFFEE LIMITED,Mobile caterer,Kensington and Chelsea,W11,,AwaitingInspection,,
+2026-12-24,new,2028494,MERS DRY CLEANERS LTD,Retailers - other,Kensington and Chelsea,W10 6QL,,AwaitingInspection,,
+2026-12-24,new,2028490,Sparkin,Importers/Exporters,Kensington and Chelsea,SW5 9TQ,,AwaitingInspection,,
+2026-12-24,new,2028491,Stacked Burger,Takeaway/sandwich shop,Kensington and Chelsea,"",,AwaitingInspection,,
+2026-12-24,new,2028492,TasteRover,Mobile caterer,Kensington and Chelsea,SW7,,AwaitingInspection,,
+2026-12-24,new,2028496,KFC - Walthamstow,Takeaway/sandwich shop,Waltham Forest,E17 7JR,,AwaitingInspection,,
+2026-12-24,new,515191,KSM Food & Wine,Retailers - other,Waltham Forest,E17 6HD,,0,,
+2026-12-24,new,2028497,The Bridge Kebab,Takeaway/sandwich shop,Waltham Forest,E10 7PN,,AwaitingInspection,,
 2026-12-24,rating_changed,1990350,Belmont Balti House,Takeaway/sandwich shop,Bexley,DA8 1JY,AwaitingInspection,4,0.157412,51.472194
+2026-12-24,rating_changed,532032,Alishba News & Wines,Retailers - supermarkets/hypermarkets,Brent,NW10 4SJ,3,5,,
+2026-12-24,rating_changed,531923,BR Food Market Ltd,Retailers - supermarkets/hypermarkets,Brent,NW10 2QG,5,2,,
+2026-12-24,rating_changed,769585,Bar Troy,Restaurant/Cafe/Canteen,Brent,NW10 2RY,5,2,,
+2026-12-24,rating_changed,532899,Best Foods,Retailers - supermarkets/hypermarkets,Brent,HA0 4AA,3,5,,
+2026-12-24,rating_changed,1178786,Central Mandi and Mazbi Kitchens,Takeaway/sandwich shop,Brent,HA0 1NR,3,Exempt,,
+2026-12-24,rating_changed,533110,Curry Nights,Other catering premises,Brent,NW10 3JH,5,4,,
+2026-12-24,rating_changed,532072,Duniya,Other catering premises,Brent,NW10 4TD,2,1,,
+2026-12-24,rating_changed,531752,Elohim Restaurant/Sabor Brasileiro,Other catering premises,Brent,NW10 5NU,5,2,,
+2026-12-24,rating_changed,1677614,Golden Beef,Retailers - other,Brent,HA9 6PL,2,5,,
+2026-12-24,rating_changed,2021082,London Health Supplies/Naba Enterprises,Other catering premises,Brent,NW9,AwaitingInspection,5,,
+2026-12-24,rating_changed,2021088,Mcdonalds,Takeaway/sandwich shop,Brent,NW6 6JJ,AwaitingInspection,5,,
+2026-12-24,rating_changed,531968,Samak Seafood,Other catering premises,Brent,NW10 2PB,2,3,,
+2026-12-24,rating_changed,533264,Yew Supermarket Ltd,Retailers - supermarkets/hypermarkets,Brent,NW10 9NG,3,1,,
 2026-12-24,rating_changed,1956489,Favorite Chicken and Ribs Orpington,Takeaway/sandwich shop,Bromley,BR5 2HE,AwaitingInspection,3,0.1070947,51.3905627
 2026-12-24,rating_changed,1987577,ODA GRILL HOUSE RESTAURANT,Restaurant/Cafe/Canteen,Bromley,BR3,AwaitingInspection,4,,
 2026-12-24,rating_changed,1853795,Museum Street Cafe,Restaurant/Cafe/Canteen,Camden,WC1A 1LT,1,3,-0.1254683,51.5178583
@@ -9,9 +41,12 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-24,rating_changed,830016,Tasty Bites,Takeaway/sandwich shop,Greenwich,SE18 1QJ,3,4,0.0836934,51.4818466
 2026-12-24,rating_changed,1919659,The Desi Spot,Takeaway/sandwich shop,Greenwich,SE18 1AH,AwaitingInspection,4,0.0857591,51.4870876
 2026-12-24,rating_changed,2011820,Viva cafe bistro,Restaurant/Cafe/Canteen,Greenwich,SE10 9ER,AwaitingInspection,4,0.0068776,51.485503
+2026-12-24,rating_changed,469856,Chicken Express,Takeaway/sandwich shop,Hackney,N1 5LG,1,3,,
 2026-12-24,rating_changed,692188,Fink's Salt & Sweet,Restaurant/Cafe/Canteen,Hackney,N5 2LT,4,0,-0.0962844,51.5612993
+2026-12-24,rating_changed,470484,Kingsway Grocers,Retailers - other,Hackney,E8 2NP,4,5,,
 2026-12-24,rating_changed,470140,The Finsbury,Pub/bar/nightclub,Hackney,N4 1BY,5,4,,
 2026-12-24,rating_changed,469581,The Premises Cafe and Bistro,Restaurant/Cafe/Canteen,Hackney,E2 8JL,1,4,-0.0716008,51.5312291
+2026-12-24,rating_changed,1132791,WAVE We Are Vegan Everything,Other catering premises,Hackney,E8 1FT,5,0,,
 2026-12-24,rating_changed,346399,La Pizzica,Restaurant/Cafe/Canteen,Hammersmith and Fulham,SW6 5HQ,3,4,-0.206163,51.474939
 2026-12-24,rating_changed,781354,Truth,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W6 9PH,5,3,-0.2238707,51.4908109
 2026-12-24,rating_changed,771459,Harrow Convenience Store,Retailers - other,Harrow,HA2 8DU,4,3,-0.353708,51.564742
@@ -20,7 +55,10 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-24,rating_changed,520220,Swallow Inn,Pub/bar/nightclub,Hillingdon,UB10 9NR,3,4,-0.450217992067337,51.5536270141602
 2026-12-24,rating_changed,1985970,Vitto Kitchens,Restaurant/Cafe/Canteen,Hillingdon,UB10 0JQ,AwaitingInspection,4,-0.461203,51.53543
 2026-12-24,rating_changed,334597,Exo-Tikka of India,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW10 0PU,4,2,-0.179577,51.479744
+2026-12-24,rating_changed,333737,La Piccola Deli,Retailers - other,Kensington and Chelsea,W8 6QD,3,5,,
+2026-12-24,rating_changed,334514,Lisboa Patisserie,Retailers - other,Kensington and Chelsea,W10 5NR,4,5,,
 2026-12-24,rating_changed,1316220,Pembridge Food & Wine,Retailers - other,Kensington and Chelsea,W11 3HQ,5,4,-0.1977,51.509547
+2026-12-24,rating_changed,2021464,VITAL ALLIA,Other catering premises,Kensington and Chelsea,W14,AwaitingInspection,5,,
 2026-12-24,rating_changed,1684587,Tyson Mini Market,Retailers - other,Lewisham,SE23 3AA,4,3,-0.052995,51.44576
 2026-12-24,rating_changed,1798018,Flame and Bun/Tinseltown/King of Wings /Dog 'n' Bun/Protein Push,Other catering premises,Merton,SW20 0LR,5,3,-0.2298891,51.4101168
 2026-12-24,rating_changed,1530599,Chicago 30,Takeaway/sandwich shop,Newham,E7 8LT,3,1,0.037523,51.541658
@@ -28,7 +66,12 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-24,rating_changed,1659343,B B Fatima Cash and Carry,Retailers - supermarkets/hypermarkets,Redbridge,RM6 4AL,5,3,0.1275968,51.5704301
 2026-12-24,rating_changed,1060214,Fern Leaf Care Ltd,Restaurant/Cafe/Canteen,Redbridge,IG1 1EL,5,4,0.0751596,51.5556304
 2026-12-24,rating_changed,1197476,Kids Inc Day Nursery,Caring Premises,Redbridge,IG2 6JH,5,4,0.063509002327919,51.575511932373
+2026-12-24,rating_changed,2017367,Atom Coffee,Restaurant/Cafe/Canteen,Waltham Forest,E17 4QH,AwaitingInspection,5,,
+2026-12-24,rating_changed,1516046,Epic Burgers,Restaurant/Cafe/Canteen,Waltham Forest,E4 7EX,4,AwaitingPublication,0.0004764,51.6305407
 2026-12-24,rating_changed,1129620,Gospodina,Retailers - other,Waltham Forest,E17 7JH,1,4,-0.0227797,51.5841564
+2026-12-24,rating_changed,1086201,Jerkfusion,Takeaway/sandwich shop,Waltham Forest,E17 7LD,AwaitingPublication,3,,
+2026-12-24,rating_changed,535494,Pizza Hut,Takeaway/sandwich shop,Waltham Forest,E17 7JY,0,4,,
+2026-12-24,rating_changed,514876,Tesco Express,Retailers - supermarkets/hypermarkets,Waltham Forest,E4 7BE,1,AwaitingPublication,0.0049456,51.6319483
 2026-12-24,rating_changed,2019406,Balham Lebanese cuisine,Mobile caterer,Wandsworth,"",AwaitingInspection,1,,
 2026-12-24,rating_changed,1967253,Joanna's Bistro Limited,Restaurant/Cafe/Canteen,Wandsworth,SW17 9NT,AwaitingInspection,1,-0.1611036,51.4211623
 2026-12-24,rating_changed,1967239,You Want Beef (Battersea Branch),Manufacturers/packers,Wandsworth,SW11 5BA,AwaitingInspection,4,-0.1539321,51.4711993
@@ -38,3 +81,20 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-24,rating_changed,2024932,Greencoat Boy,Pub/bar/nightclub,Westminster,SW1P 1PJ,AwaitingInspection,4,-0.135934,51.4962986
 2026-12-24,rating_changed,411607,Milad Supermarket,Retailers - other,Westminster,W9 1QJ,5,2,-0.1893955,51.5347859
 2026-12-24,rating_changed,427852,Pret A Manger,Restaurant/Cafe/Canteen,Westminster,W1W 5QX,5,4,-0.1437644,51.5234009
+2026-12-24,removed,1551524,Cha Sha - Ealing Library Project Limited,Other catering premises,Brent,HA0 4BA,1,,,
+2026-12-24,removed,1871512,Costcutter & Post Office,Retailers - supermarkets/hypermarkets,Brent,NW9 0BT,3,,-0.264877,51.5841643
+2026-12-24,removed,2021100,Pancakes Bar,Other catering premises,Brent,HA0 4BD,AwaitingInspection,,-0.2972377,51.5467528
+2026-12-24,removed,531717,Rio's Piri Piri,Takeaway/sandwich shop,Brent,HA9 9JS,5,,-0.2775291,51.5656642
+2026-12-24,removed,1664313,Hackney Food Bank LTD,Retailers - other,Hackney,N1 6TL,5,,,
+2026-12-24,removed,943379,The Biscuit Badger Ltd,Manufacturers/packers,Hackney,E8 3SD,5,,-0.0573518,51.5393636
+2026-12-24,removed,333606,Andrews Garage,Retailers - other,Kensington and Chelsea,W11 1UF,4,,-0.212925,51.516354
+2026-12-24,removed,2006540,Root&Leaf Natural Oils,Other catering premises,Kensington and Chelsea,SW5,AwaitingInspection,,,
+2026-12-24,removed,1679438,Baked e4,Retailers - other,Waltham Forest,E4 9,5,,,
+2026-12-24,removed,515579,Belmore,Retailers - other,Waltham Forest,E17 6ND,5,,-0.04099,51.5870155
+2026-12-24,removed,1657515,Bev's Kitchen All Homemade,Retailers - other,Waltham Forest,E10,4,,,
+2026-12-24,removed,1804591,Fluffy Fluffy,Restaurant/Cafe/Canteen,Waltham Forest,E17 9PT,3,,-0.0181981,51.5813005
+2026-12-24,removed,1679425,Lucky Yu Bakery,Retailers - other,Waltham Forest,E17,5,,,
+2026-12-24,removed,1613500,Moroccan Corner,Restaurant/Cafe/Canteen,Waltham Forest,E17 7LD,5,,-0.0328786,51.5816194
+2026-12-24,removed,654309,Royal British Legion Club,Pub/bar/nightclub,Waltham Forest,E4 8HW,5,,-0.0220652,51.6165709
+2026-12-24,removed,1613495,Tesco,Retailers - other,Waltham Forest,E17 6ZJ,5,,-0.0428308,51.5871811
+2026-12-24,removed,1814782,Wins,Manufacturers/packers,Waltham Forest,E10 6RE,4,,-0.009295,51.5703318
