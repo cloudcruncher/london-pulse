@@ -10,6 +10,10 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-24,new,1802971,Shams Eggless Delights,Other catering premises,Brent,NW9,,4,,
 2026-12-24,new,2028504,The Gold Grain,Takeaway/sandwich shop,Brent,NW2 7JR,,AwaitingInspection,,
 2026-12-24,new,2028503,The Table Bianchi (Unit 2),Other catering premises,Brent,HA9 7UR,,5,,
+2026-12-24,new,2028619,CHICKARE,Takeaway/sandwich shop,Bromley,BR6 0LG,,AwaitingInspection,,
+2026-12-24,new,2028620,Flava family CIC - Orion Eden Park,School/college/university,Bromley,BR3 3RD,,Exempt,,
+2026-12-24,new,2028617,Kiki’s Coffee Company,Mobile caterer,Bromley,BR1 2EB,,AwaitingInspection,,
+2026-12-24,new,2028618,Lafourneedalisha,Other catering premises,Bromley,BR1,,AwaitingInspection,,
 2026-12-24,new,2028493,FLUIR COFFEE LIMITED,Mobile caterer,Kensington and Chelsea,W11,,AwaitingInspection,,
 2026-12-24,new,2028494,MERS DRY CLEANERS LTD,Retailers - other,Kensington and Chelsea,W10 6QL,,AwaitingInspection,,
 2026-12-24,new,2028490,Sparkin,Importers/Exporters,Kensington and Chelsea,SW5 9TQ,,AwaitingInspection,,
@@ -34,6 +38,8 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-24,rating_changed,533264,Yew Supermarket Ltd,Retailers - supermarkets/hypermarkets,Brent,NW10 9NG,3,1,,
 2026-12-24,rating_changed,1956489,Favorite Chicken and Ribs Orpington,Takeaway/sandwich shop,Bromley,BR5 2HE,AwaitingInspection,3,0.1070947,51.3905627
 2026-12-24,rating_changed,1987577,ODA GRILL HOUSE RESTAURANT,Restaurant/Cafe/Canteen,Bromley,BR3,AwaitingInspection,4,,
+2026-12-24,rating_changed,2002076,Restaurant Associates at Bank of America,Restaurant/Cafe/Canteen,Bromley,BR1 1LR,AwaitingInspection,5,,
+2026-12-24,rating_changed,1455674,Simply Food & Wine,Retailers - other,Bromley,SE19 2AN,4,5,,
 2026-12-24,rating_changed,1853795,Museum Street Cafe,Restaurant/Cafe/Canteen,Camden,WC1A 1LT,1,3,-0.1254683,51.5178583
 2026-12-24,rating_changed,1746417,Starbucks Coffee Company,Restaurant/Cafe/Canteen,Camden,NW1 2RA,5,3,-0.1273991,51.5284106
 2026-12-24,rating_changed,2019699,Heavenly,Restaurant/Cafe/Canteen,Ealing,W5 5AW,AwaitingInspection,4,-0.3058991,51.5127698
@@ -85,6 +91,8 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-24,removed,1871512,Costcutter & Post Office,Retailers - supermarkets/hypermarkets,Brent,NW9 0BT,3,,-0.264877,51.5841643
 2026-12-24,removed,2021100,Pancakes Bar,Other catering premises,Brent,HA0 4BD,AwaitingInspection,,-0.2972377,51.5467528
 2026-12-24,removed,531717,Rio's Piri Piri,Takeaway/sandwich shop,Brent,HA9 9JS,5,,-0.2775291,51.5656642
+2026-12-24,removed,949254,Franco Manca,Restaurant/Cafe/Canteen,Bromley,BR1 1RY,5,,0.0160924,51.4059044
+2026-12-24,removed,1129715,Naz Balti,Takeaway/sandwich shop,Bromley,BR6 0LG,4,,0.1017707,51.3785274
 2026-12-24,removed,1664313,Hackney Food Bank LTD,Retailers - other,Hackney,N1 6TL,5,,,
 2026-12-24,removed,943379,The Biscuit Badger Ltd,Manufacturers/packers,Hackney,E8 3SD,5,,-0.0573518,51.5393636
 2026-12-24,removed,333606,Andrews Garage,Retailers - other,Kensington and Chelsea,W11 1UF,4,,-0.212925,51.516354
