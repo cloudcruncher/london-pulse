@@ -1,0 +1,40 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-24,rating_changed,1990350,Belmont Balti House,Takeaway/sandwich shop,Bexley,DA8 1JY,AwaitingInspection,4,0.157412,51.472194
+2026-12-24,rating_changed,1956489,Favorite Chicken and Ribs Orpington,Takeaway/sandwich shop,Bromley,BR5 2HE,AwaitingInspection,3,0.1070947,51.3905627
+2026-12-24,rating_changed,1987577,ODA GRILL HOUSE RESTAURANT,Restaurant/Cafe/Canteen,Bromley,BR3,AwaitingInspection,4,,
+2026-12-24,rating_changed,1853795,Museum Street Cafe,Restaurant/Cafe/Canteen,Camden,WC1A 1LT,1,3,-0.1254683,51.5178583
+2026-12-24,rating_changed,1746417,Starbucks Coffee Company,Restaurant/Cafe/Canteen,Camden,NW1 2RA,5,3,-0.1273991,51.5284106
+2026-12-24,rating_changed,2019699,Heavenly,Restaurant/Cafe/Canteen,Ealing,W5 5AW,AwaitingInspection,4,-0.3058991,51.5127698
+2026-12-24,rating_changed,1994439,Pizza House And Grill,Restaurant/Cafe/Canteen,Ealing,UB1 2NP,1,3,-0.371972,51.53044
+2026-12-24,rating_changed,830016,Tasty Bites,Takeaway/sandwich shop,Greenwich,SE18 1QJ,3,4,0.0836934,51.4818466
+2026-12-24,rating_changed,1919659,The Desi Spot,Takeaway/sandwich shop,Greenwich,SE18 1AH,AwaitingInspection,4,0.0857591,51.4870876
+2026-12-24,rating_changed,2011820,Viva cafe bistro,Restaurant/Cafe/Canteen,Greenwich,SE10 9ER,AwaitingInspection,4,0.0068776,51.485503
+2026-12-24,rating_changed,692188,Fink's Salt & Sweet,Restaurant/Cafe/Canteen,Hackney,N5 2LT,4,0,-0.0962844,51.5612993
+2026-12-24,rating_changed,470140,The Finsbury,Pub/bar/nightclub,Hackney,N4 1BY,5,4,,
+2026-12-24,rating_changed,469581,The Premises Cafe and Bistro,Restaurant/Cafe/Canteen,Hackney,E2 8JL,1,4,-0.0716008,51.5312291
+2026-12-24,rating_changed,346399,La Pizzica,Restaurant/Cafe/Canteen,Hammersmith and Fulham,SW6 5HQ,3,4,-0.206163,51.474939
+2026-12-24,rating_changed,781354,Truth,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W6 9PH,5,3,-0.2238707,51.4908109
+2026-12-24,rating_changed,771459,Harrow Convenience Store,Retailers - other,Harrow,HA2 8DU,4,3,-0.353708,51.564742
+2026-12-24,rating_changed,1991446,NIVIS KITCHEN,Other catering premises,Harrow,HA1,AwaitingInspection,4,,
+2026-12-24,rating_changed,1719562,Jones The Grocer,Restaurant/Cafe/Canteen,Hillingdon,TW69 1EW,5,3,,
+2026-12-24,rating_changed,520220,Swallow Inn,Pub/bar/nightclub,Hillingdon,UB10 9NR,3,4,-0.450217992067337,51.5536270141602
+2026-12-24,rating_changed,1985970,Vitto Kitchens,Restaurant/Cafe/Canteen,Hillingdon,UB10 0JQ,AwaitingInspection,4,-0.461203,51.53543
+2026-12-24,rating_changed,334597,Exo-Tikka of India,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW10 0PU,4,2,-0.179577,51.479744
+2026-12-24,rating_changed,1316220,Pembridge Food & Wine,Retailers - other,Kensington and Chelsea,W11 3HQ,5,4,-0.1977,51.509547
+2026-12-24,rating_changed,1684587,Tyson Mini Market,Retailers - other,Lewisham,SE23 3AA,4,3,-0.052995,51.44576
+2026-12-24,rating_changed,1798018,Flame and Bun/Tinseltown/King of Wings /Dog 'n' Bun/Protein Push,Other catering premises,Merton,SW20 0LR,5,3,-0.2298891,51.4101168
+2026-12-24,rating_changed,1530599,Chicago 30,Takeaway/sandwich shop,Newham,E7 8LT,3,1,0.037523,51.541658
+2026-12-24,rating_changed,1801328,Pizzaza,Takeaway/sandwich shop,Newham,E16 2DW,2,3,0.04631,51.502225
+2026-12-24,rating_changed,1659343,B B Fatima Cash and Carry,Retailers - supermarkets/hypermarkets,Redbridge,RM6 4AL,5,3,0.1275968,51.5704301
+2026-12-24,rating_changed,1060214,Fern Leaf Care Ltd,Restaurant/Cafe/Canteen,Redbridge,IG1 1EL,5,4,0.0751596,51.5556304
+2026-12-24,rating_changed,1197476,Kids Inc Day Nursery,Caring Premises,Redbridge,IG2 6JH,5,4,0.063509002327919,51.575511932373
+2026-12-24,rating_changed,1129620,Gospodina,Retailers - other,Waltham Forest,E17 7JH,1,4,-0.0227797,51.5841564
+2026-12-24,rating_changed,2019406,Balham Lebanese cuisine,Mobile caterer,Wandsworth,"",AwaitingInspection,1,,
+2026-12-24,rating_changed,1967253,Joanna's Bistro Limited,Restaurant/Cafe/Canteen,Wandsworth,SW17 9NT,AwaitingInspection,1,-0.1611036,51.4211623
+2026-12-24,rating_changed,1967239,You Want Beef (Battersea Branch),Manufacturers/packers,Wandsworth,SW11 5BA,AwaitingInspection,4,-0.1539321,51.4711993
+2026-12-24,rating_changed,1957725,Coastline Galicia,Retailers - other,Westminster,NW8 0AE,3,1,-0.1843042,51.5374344
+2026-12-24,rating_changed,1540572,Elginmarket,Retailers - other,Westminster,W9 1JU,1,4,-0.1845195,51.5302167
+2026-12-24,rating_changed,741345,Engawa,Restaurant/Cafe/Canteen,Westminster,W1D 7DT,4,2,-0.1345781,51.5111635
+2026-12-24,rating_changed,2024932,Greencoat Boy,Pub/bar/nightclub,Westminster,SW1P 1PJ,AwaitingInspection,4,-0.135934,51.4962986
+2026-12-24,rating_changed,411607,Milad Supermarket,Retailers - other,Westminster,W9 1QJ,5,2,-0.1893955,51.5347859
+2026-12-24,rating_changed,427852,Pret A Manger,Restaurant/Cafe/Canteen,Westminster,W1W 5QX,5,4,-0.1437644,51.5234009
