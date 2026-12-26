@@ -1,0 +1,26 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-26,rating_changed,1950302,Palm Beach Express,Takeaway/sandwich shop,Brent,HA0 4FW,AwaitingInspection,2,-0.2976982,51.5518043
+2026-12-26,rating_changed,533764,Palm Beach Restaurant,Other catering premises,Brent,HA0 4AA,0,1,-0.2986084,51.5513769
+2026-12-26,rating_changed,1363359,Trio Tacos,Other catering premises,Bromley,BR2 9HW,4,1,0.0247891,51.3964112
+2026-12-26,rating_changed,1798579,Prince Albert,Hotel/bed & breakfast/guest house,Camden,NW1 0SG,5,0,-0.1371199,51.5399681
+2026-12-26,rating_changed,2001700,A Ashuq Meals,Other catering premises,Croydon,CR7,AwaitingInspection,4,,
+2026-12-26,rating_changed,1702133,Avenida Brasil Croydon,Restaurant/Cafe/Canteen,Croydon,CR0 1DL,4,3,-0.0991870015859604,51.3671035766602
+2026-12-26,rating_changed,1785785,Royal Garden,Restaurant/Cafe/Canteen,Croydon,CR0 5HQ,5,3,,
+2026-12-26,rating_changed,1766248,Sebby's,Takeaway/sandwich shop,Croydon,SE25 4XB,5,3,-0.0663007,51.3928415
+2026-12-26,rating_changed,2006901,Tulsi Foods,Takeaway/sandwich shop,Ealing,UB6 0RB,AwaitingInspection,4,-0.3198783,51.5515303
+2026-12-26,rating_changed,317529,Mums Cafe,Restaurant/Cafe/Canteen,Enfield,N18 2LX,4,3,-0.052196,51.6155
+2026-12-26,rating_changed,317718,Pizza Go Go,Takeaway/sandwich shop,Enfield,EN1 1BB,5,3,-0.067334,51.642341
+2026-12-26,rating_changed,1394305,Bubble and Sushi,Restaurant/Cafe/Canteen,Hackney,E9 5DG,5,1,-0.0356082,51.5454066
+2026-12-26,rating_changed,1394355,By the bottle,Restaurant/Cafe/Canteen,Hackney,E9 7PX,2,4,-0.0543465,51.5399183
+2026-12-26,rating_changed,1527069,Doree & Co,Restaurant/Cafe/Canteen,Hackney,E5 0LP,2,4,-0.0440299,51.5524986
+2026-12-26,rating_changed,1301303,This is Thingy Ltd,Restaurant/Cafe/Canteen,Hackney,E9 5,1,4,,
+2026-12-26,rating_changed,1782451,A1 Food and Wine,Retailers - other,Hillingdon,HA4 0QP,3,1,-0.381202,51.560817
+2026-12-26,rating_changed,1498459,What's Cookin,Retailers - other,Kensington and Chelsea,"",5,2,-0.205364,51.520199
+2026-12-26,rating_changed,1563450,Jalisco Loughborough,Takeaway/sandwich shop,Lambeth,SW9 8SD,3,2,-0.103377,51.465561
+2026-12-26,rating_changed,641126,William Davies Primary School,School/college/university,Newham,E7 8NL,5,4,0.039919,51.542048
+2026-12-26,rating_changed,1575095,Le Salon Prive,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW1 3EJ,5,3,-0.3187112,51.4536302
+2026-12-26,rating_changed,66087,Han Restaurant,Restaurant/Cafe/Canteen,Tower Hamlets,E14 0ED,2,4,-0.0117344,51.5114347
+2026-12-26,rating_changed,1920923,Kiku Restaurant,Restaurant/Cafe/Canteen,Westminster,W1J 7BE,4,1,-0.1457186,51.5068853
+2026-12-26,rating_changed,411096,Piccolo Bar,Restaurant/Cafe/Canteen,Westminster,W1J 7HU,1,4,-0.1474677,51.5060406
+2026-12-26,rating_changed,1156884,Pizza Pilgrims,Takeaway/sandwich shop,Westminster,WC2E 9AX,5,4,-0.1267344,51.5115926
+2026-12-26,rating_changed,1924116,Takusan,Restaurant/Cafe/Canteen,Westminster,SW1E 5NE,2,4,-0.1443307,51.4963598
