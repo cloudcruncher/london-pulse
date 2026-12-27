@@ -31,6 +31,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-27,rating_changed,514865,Orient Chicken & Pizza,Takeaway/sandwich shop,Waltham Forest,E15 2BX,4,3,-0.0050831,51.5544691
 2026-12-27,rating_changed,1644583,Restaurant Glorioso,Restaurant/Cafe/Canteen,Waltham Forest,E15 2BX,3,1,-0.005094,51.5545503
 2026-12-27,rating_changed,2022528,Workday Meals,Other catering premises,Waltham Forest,E10 7QE,AwaitingInspection,1,-0.0407378,51.5720567
+2026-12-27,removed,1743651,Little Lahore,Takeaway/sandwich shop,Ealing,UB1 1LP,2,,-0.382622,51.511847
 2026-12-27,removed,1969968,Meds Resources Limited,Other catering premises,Merton,SM4,AwaitingInspection,,,
 2026-12-27,removed,1792674,Dhoom,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW1 4BW,4,,-0.3349561,51.4454723
 2026-12-27,removed,1575348,German Doner Kebab,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW1 3LD,5,,-0.3277367,51.4469161
