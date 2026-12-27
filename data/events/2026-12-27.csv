@@ -1,0 +1,39 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-27,new,2028719,Love from Cyprus boutique wine and zivania ltd.,Retailers - other,Merton,SW19 7BD,,AwaitingInspection,-0.201061,51.427294
+2026-12-27,new,2028715,Ocado Wimbledon,Other catering premises,Merton,SW19 8UG,,AwaitingInspection,-0.1926996,51.4357309
+2026-12-27,new,2028717,Rachee Cupcakes,Other catering premises,Merton,CR4,,AwaitingInspection,,
+2026-12-27,new,2028716,St Teresa's RC Primary School,School/college/university,Merton,SM4 6RL,,AwaitingInspection,-0.1821391,51.3890109
+2026-12-27,new,2028718,TRADEFORD LTD.,Distributors/Transporters,Merton,CR4,,AwaitingInspection,,
+2026-12-27,new,2028725,German Doner Kebab,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW1 3LD,,AwaitingInspection,-0.3277367,51.4469161
+2026-12-27,new,2028724,Bartlett Mitchell ltd,Other catering premises,Wandsworth,SW18 4LT,,AwaitingInspection,-0.1902616,51.4468174
+2026-12-27,new,2028720,Natural Fitness Food (Unit G-026B),Takeaway/sandwich shop,Wandsworth,SW11 8BU,,AwaitingInspection,,
+2026-12-27,new,2028722,Nello's,Restaurant/Cafe/Canteen,Wandsworth,SW11 3BU,,AwaitingInspection,-0.1683607,51.4715672
+2026-12-27,new,2028723,QUINOA,Takeaway/sandwich shop,Wandsworth,SW18 4HY,,AwaitingInspection,-0.194935,51.4571002
+2026-12-27,new,2028721,TasteRover,Mobile caterer,Wandsworth,SW8 5EL,,AwaitingInspection,-0.1325742,51.479311
+2026-12-27,rating_changed,1922639,ARIMI MATCHA,Takeaway/sandwich shop,Camden,NW3,AwaitingInspection,1,,
+2026-12-27,rating_changed,1876668,Gipsy Queen,Hotel/bed & breakfast/guest house,Camden,NW5 4BS,AwaitingInspection,0,-0.1547783,51.5508315
+2026-12-27,rating_changed,1083744,Brown and Rosie,Restaurant/Cafe/Canteen,Kensington and Chelsea,W11 3HG,5,4,-0.1974999,51.5100305
+2026-12-27,rating_changed,2008325,Mayas Kitchen,Takeaway/sandwich shop,Kingston-Upon-Thames,KT3 3ST,AwaitingInspection,4,-0.2709902,51.4020115
+2026-12-27,rating_changed,1745875,Canvas & Cream,Restaurant/Cafe/Canteen,Lewisham,SE23 3HF,5,4,-0.055549,51.439823
+2026-12-27,rating_changed,1804106,Mont58 Coffee,Restaurant/Cafe/Canteen,Lewisham,SE26 4BB,5,2,-0.0602368,51.4311854
+2026-12-27,rating_changed,1705434,Paro International food Store Ltd,Retailers - other,Lewisham,SE26 4QJ,3,1,-0.0602593,51.4320132
+2026-12-27,rating_changed,1964522,The Watergate,Restaurant/Cafe/Canteen,Lewisham,SE8 3HR,AwaitingInspection,4,-0.0262769,51.481752
+2026-12-27,rating_changed,199877,Express by Gourmet,Takeaway/sandwich shop,Merton,SW19 1DN,5,0,,
+2026-12-27,rating_changed,1495715,La Farina,Other catering premises,Merton,SW19 8TB,5,2,-0.1873751,51.421365
+2026-12-27,rating_changed,552911,McChina Takeaway,Takeaway/sandwich shop,Merton,SW19 8LA,5,2,-0.1905637,51.4271548
+2026-12-27,rating_changed,1767025,Fat Chaps UK Ltd,Takeaway/sandwich shop,Newham,E15 3ET,5,4,0.012623,51.533626
+2026-12-27,rating_changed,2001240,Jamaica Patty Co.,Takeaway/sandwich shop,Newham,E15 1AZ,AwaitingInspection,4,-0.00331,51.5412647
+2026-12-27,rating_changed,1991889,Shah's Halal Food - Canning Town,Restaurant/Cafe/Canteen,Newham,E16 1EN,AwaitingInspection,4,0.012417,51.517515
+2026-12-27,rating_changed,1231325,Silver Birch Hotel,Hotel/bed & breakfast/guest house,Newham,E7 8AA,2,3,0.0276699997484684,51.546875
+2026-12-27,rating_changed,1574534,The Good Earth Express,Takeaway/sandwich shop,Richmond-Upon-Thames,TW10 6NE,5,3,,
+2026-12-27,rating_changed,1651052,Taca tacos,Restaurant/Cafe/Canteen,Southwark,SE15 4NF,3,4,-0.066768,51.467202
+2026-12-27,rating_changed,2022523,Milk E15 Leyton,Restaurant/Cafe/Canteen,Waltham Forest,E15 2BX,AwaitingInspection,1,-0.0050493,51.5542527
+2026-12-27,rating_changed,514865,Orient Chicken & Pizza,Takeaway/sandwich shop,Waltham Forest,E15 2BX,4,3,-0.0050831,51.5544691
+2026-12-27,rating_changed,1644583,Restaurant Glorioso,Restaurant/Cafe/Canteen,Waltham Forest,E15 2BX,3,1,-0.005094,51.5545503
+2026-12-27,rating_changed,2022528,Workday Meals,Other catering premises,Waltham Forest,E10 7QE,AwaitingInspection,1,-0.0407378,51.5720567
+2026-12-27,removed,1969968,Meds Resources Limited,Other catering premises,Merton,SM4,AwaitingInspection,,,
+2026-12-27,removed,1792674,Dhoom,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW1 4BW,4,,-0.3349561,51.4454723
+2026-12-27,removed,1575348,German Doner Kebab,Restaurant/Cafe/Canteen,Richmond-Upon-Thames,TW1 3LD,5,,-0.3277367,51.4469161
+2026-12-27,removed,1571500,Be At One,Pub/bar/nightclub,Wandsworth,SW11 1HW,5,,-0.1673941,51.460672
+2026-12-27,removed,1572939,Kimmies Jerk Joint,Takeaway/sandwich shop,Wandsworth,SW17 0RJ,4,,,
+2026-12-27,removed,1572027,The Farmers Mistress,Restaurant/Cafe/Canteen,Wandsworth,SW11 3BU,5,,-0.1683607,51.4715672
