@@ -1,0 +1,37 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-29,new,1877911,Nuvola Pizza,Takeaway/sandwich shop,Croydon,CR0 1LD,,0,-0.0951249971985817,51.3746376037598
+2026-12-29,rating_changed,865603,Drake and Morgan at Kings Cross,Restaurant/Cafe/Canteen,Camden,N1C 4AG,5,2,-0.1250015,51.5341277
+2026-12-29,rating_changed,1998215,HAPPY SLICE,Takeaway/sandwich shop,Camden,NW1 8QP,AwaitingInspection,3,-0.1432318,51.540029
+2026-12-29,rating_changed,1968638,Jhol Momo,Takeaway/sandwich shop,Camden,NW1 8QP,AwaitingInspection,3,-0.1432318,51.540029
+2026-12-29,rating_changed,1998227,MURGER HAN DUMPLING,Restaurant/Cafe/Canteen,Camden,W1T 2AG,AwaitingInspection,1,-0.1348985,51.5205895
+2026-12-29,rating_changed,1989692,PASTA EVANGELISTS,Restaurant/Cafe/Canteen,Camden,NW1 8AH,AwaitingInspection,2,-0.1477382,51.5423394
+2026-12-29,rating_changed,2009320,Pho Dung,Takeaway/sandwich shop,Camden,WC1V 7DX,AwaitingInspection,1,-0.1190396,51.5175126
+2026-12-29,rating_changed,1685267,Wofa Joe Market,Retailers - other,Croydon,CR0 1RB,4,2,-0.1026886,51.3735808
+2026-12-29,rating_changed,1856233,Dessert Plug,Restaurant/Cafe/Canteen,Ealing,UB2 5PL,4,0,-0.3839338,51.4990693
+2026-12-29,rating_changed,2023807,Flamin' Peri Peri,Restaurant/Cafe/Canteen,Ealing,UB6 7DH,AwaitingInspection,3,-0.3101627,51.5396827
+2026-12-29,rating_changed,2019689,Kivo Cafe,Restaurant/Cafe/Canteen,Ealing,W13 9AA,AwaitingInspection,2,-0.3183893,51.5109441
+2026-12-29,rating_changed,1835301,Lemon Tree Montessori,Caring Premises,Ealing,W5 3TJ,5,2,-0.298217,51.513333
+2026-12-29,rating_changed,1987043,Foodiesthan,Restaurant/Cafe/Canteen,Harrow,HA2 9TR,AwaitingInspection,2,-0.3709311,51.5727705
+2026-12-29,rating_changed,2026896,Indiawaale by the arth,Restaurant/Cafe/Canteen,Harrow,HA5 4JS,AwaitingInspection,1,-0.3745604,51.6073342
+2026-12-29,rating_changed,1959138,BoBar,Mobile caterer,Havering,RM1,AwaitingInspection,3,,
+2026-12-29,rating_changed,1612532,Impact Food Group @ Dame Tipping Primary School,School/college/university,Havering,RM4 1PS,5,4,0.182072997093201,51.6191558837891
+2026-12-29,rating_changed,2000493,Int Superstore 2 Ltd,Retailers - other,Havering,RM11 1BH,AwaitingInspection,2,0.1935128,51.5688298
+2026-12-29,rating_changed,2021324,RS Ahuja LTD,Retailers - other,Hillingdon,UB3 1ST,AwaitingInspection,4,-0.433353006839752,51.5062599182129
+2026-12-29,rating_changed,2019818,Vale&flour,Other catering premises,Hillingdon,HA4,AwaitingInspection,4,,
+2026-12-29,rating_changed,1736565,City Coffee & Cake,Restaurant/Cafe/Canteen,Islington,N7 7PX,1,4,-0.1108354,51.5617956
+2026-12-29,rating_changed,1385272,Don Emilio Italian Restaurant,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,SW15 3PS,4,2,-0.2577897,51.4349624
+2026-12-29,rating_changed,2019595,Calia,Restaurant/Cafe/Canteen,Lambeth,SW16 1DB,AwaitingInspection,4,-0.127673000097275,51.4376068115234
+2026-12-29,rating_changed,1952471,Kauai Clapham,Restaurant/Cafe/Canteen,Lambeth,SW4 0HG,AwaitingInspection,4,-0.142071,51.466396
+2026-12-29,rating_changed,1991864,ZAYS BAKES,Restaurant/Cafe/Canteen,Merton,KT3 4NW,AwaitingInspection,0,-0.2416663,51.3996147
+2026-12-29,rating_changed,727358,Anand Pan Centre,Retailers - other,Newham,E7 8LL,3,4,0.032959,51.541836
+2026-12-29,rating_changed,1657737,NST Fuchka & Biryani House,Takeaway/sandwich shop,Newham,E7 8LJ,0,3,0.0329989,51.5395793
+2026-12-29,rating_changed,1889691,Nishas Cafe,Restaurant/Cafe/Canteen,Newham,E13 9AR,0,3,0.0353423,51.5361458
+2026-12-29,rating_changed,1496309,Gladwell's,Retailers - other,Southwark,SE5 8QY,5,4,-0.0919015,51.4739809
+2026-12-29,rating_changed,1158677,Times kebab,Takeaway/sandwich shop,Southwark,SE16 3TP,4,2,-0.061468,51.492357
+2026-12-29,rating_changed,1752746,B.Bakery,Mobile caterer,Tower Hamlets,E14 9TS,0,4,-0.0130936,51.499416
+2026-12-29,rating_changed,42249,Whitechapel Mission Kitchen,Other catering premises,Tower Hamlets,E1 1BJ,5,3,-0.05734,51.519329
+2026-12-29,rating_changed,515570,Brookfield House School,School/college/university,Waltham Forest,IG8 9PY,5,4,0.0090493,51.6057818
+2026-12-29,rating_changed,1770754,Midnight,Retailers - other,Waltham Forest,E4 8DB,3,4,-0.0176484,51.6188164
+2026-12-29,rating_changed,1572627,Carmena Day Nursery,Caring Premises,Wandsworth,SW16 1NT,5,4,-0.1435041,51.4258708
+2026-12-29,rating_changed,411081,Misto,Restaurant/Cafe/Canteen,Westminster,W1J 7PE,5,3,-0.1465569,51.5064669
+2026-12-29,rating_changed,413639,St Mary'S Bryanston Square C Of E Primary School,School/college/university,Westminster,W1H 1DL,4,2,-0.1630281,51.5204219
