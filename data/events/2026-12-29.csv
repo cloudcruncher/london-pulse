@@ -1,5 +1,22 @@
 event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
 2026-12-29,new,1877911,Nuvola Pizza,Takeaway/sandwich shop,Croydon,CR0 1LD,,0,-0.0951249971985817,51.3746376037598
+2026-12-29,new,2028805,ANTEP OCACI,Restaurant/Cafe/Canteen,Haringey,N17 6XF,,5,,
+2026-12-29,new,2028801,Brooks Cafe,Restaurant/Cafe/Canteen,Haringey,N22 6TR,,4,,
+2026-12-29,new,875870,Carsi Food Centre,Retailers - other,Haringey,N22 8JR,,4,,
+2026-12-29,new,2028808,Cova Coffee LTD,Restaurant/Cafe/Canteen,Haringey,N15 5AN,,5,,
+2026-12-29,new,1170800,Dacia Mini Market,Retailers - other,Haringey,N15 4RR,,5,,
+2026-12-29,new,2028796,Ellie's Grocery & Wine,Retailers - other,Haringey,N17 8AD,,5,,
+2026-12-29,new,2028803,Fresh BasketCo,Retailers - supermarkets/hypermarkets,Haringey,N8 8TE,,5,,
+2026-12-29,new,1848770,Gold Dynasty Restaurant,Takeaway/sandwich shop,Haringey,N17,,AwaitingInspection,,
+2026-12-29,new,2028810,Happy Vans (KX66 YJL),Retailers - other,Haringey,N15 3RT,,AwaitingInspection,,
+2026-12-29,new,2028798,JMT Liqueurs,Manufacturers/packers,Haringey,N8 0,,5,,
+2026-12-29,new,2028809,Ntaba Grill,Other catering premises,Haringey,N6 4,,5,,
+2026-12-29,new,2028804,Olive-e Afghani / TJ Burgers,Restaurant/Cafe/Canteen,Haringey,N8 0PT,,5,,
+2026-12-29,new,2028802,Samba Sabor Manaba,Manufacturers/packers,Haringey,N17,,AwaitingInspection,,
+2026-12-29,new,2028807,ShakeTastic Muswell Hill,Takeaway/sandwich shop,Haringey,N10 1BT,,AwaitingInspection,,
+2026-12-29,new,2028800,Sparrow Japanese Kitchen,Restaurant/Cafe/Canteen,Haringey,N15 3QR,,5,,
+2026-12-29,new,2028806,Urla,Restaurant/Cafe/Canteen,Haringey,N8 8PT,,AwaitingInspection,,
+2026-12-29,new,2028797,Yucatan Tacos @,Restaurant/Cafe/Canteen,Haringey,N4 2DF,,5,,
 2026-12-29,rating_changed,865603,Drake and Morgan at Kings Cross,Restaurant/Cafe/Canteen,Camden,N1C 4AG,5,2,-0.1250015,51.5341277
 2026-12-29,rating_changed,1998215,HAPPY SLICE,Takeaway/sandwich shop,Camden,NW1 8QP,AwaitingInspection,3,-0.1432318,51.540029
 2026-12-29,rating_changed,1968638,Jhol Momo,Takeaway/sandwich shop,Camden,NW1 8QP,AwaitingInspection,3,-0.1432318,51.540029
@@ -11,6 +28,44 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-29,rating_changed,2023807,Flamin' Peri Peri,Restaurant/Cafe/Canteen,Ealing,UB6 7DH,AwaitingInspection,3,-0.3101627,51.5396827
 2026-12-29,rating_changed,2019689,Kivo Cafe,Restaurant/Cafe/Canteen,Ealing,W13 9AA,AwaitingInspection,2,-0.3183893,51.5109441
 2026-12-29,rating_changed,1835301,Lemon Tree Montessori,Caring Premises,Ealing,W5 3TJ,5,2,-0.298217,51.513333
+2026-12-29,rating_changed,1754141,Alevi Cultural Centre&Cemevi of Eng,Restaurant/Cafe/Canteen,Haringey,N8 0DD,4,5,,
+2026-12-29,rating_changed,422409,Angels Cafe,Restaurant/Cafe/Canteen,Haringey,N4 3ES,5,3,,
+2026-12-29,rating_changed,1590771,Aroma Cafe N2,Restaurant/Cafe/Canteen,Haringey,N2 0PE,4,5,,
+2026-12-29,rating_changed,551941,"Asfer Ltd, Selekt Chicken",Takeaway/sandwich shop,Haringey,N8 0PT,2,5,,
+2026-12-29,rating_changed,423221,Basilico,Takeaway/sandwich shop,Haringey,N8 8SY,5,4,,
+2026-12-29,rating_changed,1355343,Best Supermarket,Retailers - supermarkets/hypermarkets,Haringey,N15 6NJ,4,5,,
+2026-12-29,rating_changed,1672689,Brekky and brunch,Restaurant/Cafe/Canteen,Haringey,N8 9BT,4,3,,
+2026-12-29,rating_changed,1738955,Bro'Kebabish,Takeaway/sandwich shop,Haringey,N15 4DW,3,5,,
+2026-12-29,rating_changed,1501284,Cafe Texture,Restaurant/Cafe/Canteen,Haringey,N6 5AA,4,5,,
+2026-12-29,rating_changed,1613196,Cafe Y Pan,Restaurant/Cafe/Canteen,Haringey,N15 4AJ,5,2,,
+2026-12-29,rating_changed,1716983,Chocolato Ltd,Retailers - other,Haringey,N17,4,5,,
+2026-12-29,rating_changed,1736729,Drumsco,Mobile caterer,Haringey,N4 1TJ,4,5,,
+2026-12-29,rating_changed,1368886,Floral Hall,Restaurant/Cafe/Canteen,Haringey,N8 9DX,4,5,,
+2026-12-29,rating_changed,422930,Hornsey Vale Community Centre,Other catering premises,Haringey,N8 9LP,5,4,,
+2026-12-29,rating_changed,439416,Iceland Foods Plc,Retailers - supermarkets/hypermarkets,Haringey,N4 1LA,5,3,,
+2026-12-29,rating_changed,422325,J Sainsbury Staff Canteen,Restaurant/Cafe/Canteen,Haringey,N4 1UJ,5,4,,
+2026-12-29,rating_changed,422917,Khoai Cafe,Restaurant/Cafe/Canteen,Haringey,N8 8PR,4,2,,
+2026-12-29,rating_changed,1751186,Latin Oasis,Restaurant/Cafe/Canteen,Haringey,N4 1DW,5,3,,
+2026-12-29,rating_changed,815894,Mega Xpress,Retailers - other,Haringey,N15 4JL,5,4,,
+2026-12-29,rating_changed,1919915,Osteria,Restaurant/Cafe/Canteen,Haringey,N8 8TE,4,5,,
+2026-12-29,rating_changed,421993,Oz Food Supermarket,Retailers - other,Haringey,N17 6QA,4,3,,
+2026-12-29,rating_changed,423346,Pizza Go Go,Takeaway/sandwich shop,Haringey,N17 6XF,4,5,,
+2026-12-29,rating_changed,1089195,Rayaan Restaurant,Restaurant/Cafe/Canteen,Haringey,N17 9TA,5,3,,
+2026-12-29,rating_changed,1201445,Roni's,Retailers - other,Haringey,N10 1DJ,5,4,,
+2026-12-29,rating_changed,1584426,Sini BG Fast Food,Retailers - other,Haringey,N22 6BX,3,5,,
+2026-12-29,rating_changed,1338207,Subway,Takeaway/sandwich shop,Haringey,N22 6BH,3,5,,
+2026-12-29,rating_changed,422144,Sunrise Cafe,Restaurant/Cafe/Canteen,Haringey,N11 2EU,4,3,,
+2026-12-29,rating_changed,1255480,The Olive Branch Pub,Pub/bar/nightclub,Haringey,N17 0HJ,5,4,,
+2026-12-29,rating_changed,422579,The Westbury,Pub/bar/nightclub,Haringey,N22 6BS,5,3,,
+2026-12-29,rating_changed,422458,The Woodman,Pub/bar/nightclub,Haringey,N6 5UA,5,4,,
+2026-12-29,rating_changed,502548,Too Too Moo Crouch End,Restaurant/Cafe/Canteen,Haringey,N8 8AA,5,4,,
+2026-12-29,rating_changed,422541,Tops Pizza,Takeaway/sandwich shop,Haringey,N15 4AD,3,5,,
+2026-12-29,rating_changed,422291,Tottenham Hot Spuds,Restaurant/Cafe/Canteen,Haringey,N17 8DP,4,2,,
+2026-12-29,rating_changed,735816,Under 5's Day Nursery,Caring Premises,Haringey,N15 6NU,3,4,,
+2026-12-29,rating_changed,422036,WG Chippy,Takeaway/sandwich shop,Haringey,N22 5JP,5,4,,
+2026-12-29,rating_changed,693694,Wan Loi,Takeaway/sandwich shop,Haringey,N15 4DJ,2,3,,
+2026-12-29,rating_changed,623593,Weston Off Licence,Retailers - other,Haringey,N8 9PP,3,5,,
+2026-12-29,rating_changed,422771,Woodside Children's Centre,Caring Premises,Haringey,N22 5SJ,4,5,,
 2026-12-29,rating_changed,1987043,Foodiesthan,Restaurant/Cafe/Canteen,Harrow,HA2 9TR,AwaitingInspection,2,-0.3709311,51.5727705
 2026-12-29,rating_changed,2026896,Indiawaale by the arth,Restaurant/Cafe/Canteen,Harrow,HA5 4JS,AwaitingInspection,1,-0.3745604,51.6073342
 2026-12-29,rating_changed,1959138,BoBar,Mobile caterer,Havering,RM1,AwaitingInspection,3,,
@@ -35,3 +90,36 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-29,rating_changed,1572627,Carmena Day Nursery,Caring Premises,Wandsworth,SW16 1NT,5,4,-0.1435041,51.4258708
 2026-12-29,rating_changed,411081,Misto,Restaurant/Cafe/Canteen,Westminster,W1J 7PE,5,3,-0.1465569,51.5064669
 2026-12-29,rating_changed,413639,St Mary'S Bryanston Square C Of E Primary School,School/college/university,Westminster,W1H 1DL,4,2,-0.1630281,51.5204219
+2026-12-29,removed,1743528,Ajous Deli,Restaurant/Cafe/Canteen,Haringey,N15 5BY,4,,-0.0756843,51.5841637
+2026-12-29,removed,1991756,Amazon,Distributors/Transporters,Haringey,N11 2UL,5,,,
+2026-12-29,removed,422001,Caribbean Spice,Restaurant/Cafe/Canteen,Haringey,N15 5BY,3,,-0.075722,51.584172
+2026-12-29,removed,422084,Catering @ Area 51 Education,School/college/university,Haringey,N22 6TS,5,,-0.115662,51.601509
+2026-12-29,removed,1595904,Chicha Bakery Ltd @,Takeaway/sandwich shop,Haringey,N4 1TJ,1,,-0.0902253,51.5750762
+2026-12-29,removed,422749,Chicken Bite,Takeaway/sandwich shop,Haringey,N17 9JB,5,,-0.069648,51.591599
+2026-12-29,removed,1672693,El’s Olive Cafe,Restaurant/Cafe/Canteen,Haringey,N8 7PB,5,,-0.1210183,51.5870751
+2026-12-29,removed,1534888,Ethan Retailers,Retailers - other,Haringey,N22 8JW,5,,-0.110242,51.607996
+2026-12-29,removed,422059,Fair Play Out Of School Club,Caring Premises,Haringey,N8 8AE,5,,-0.125735,51.577931
+2026-12-29,removed,1105222,Folk House Zakopane Ltd,Restaurant/Cafe/Canteen,Haringey,N22 6SA,5,,-0.097835,51.593875
+2026-12-29,removed,1105220,Fonseca's Deli Ltd,Retailers - other,Haringey,N6 5AA,5,,-0.1468194,51.5773689
+2026-12-29,removed,1790902,Fresh Pasta and Pizza Woodgreen,Takeaway/sandwich shop,Haringey,N22 6YQ,5,,-0.1086717,51.5944843
+2026-12-29,removed,1991750,Halcyon Bars @,Retailers - other,Haringey,N4 1TJ,5,,-0.0902253,51.5750762
+2026-12-29,removed,1501278,Ikeja Kitchen,Restaurant/Cafe/Canteen,Haringey,N15 4DJ,4,,-0.069227,51.5842823
+2026-12-29,removed,1701806,Kurdish Advice Centre,Other catering premises,Haringey,N8 7AD,4,,-0.1210536,51.5897195
+2026-12-29,removed,1534887,La Torre Restaurant,Restaurant/Cafe/Canteen,Haringey,N8 8DT,2,,-0.124152,51.579911
+2026-12-29,removed,965042,New Crystal Restaurant,Restaurant/Cafe/Canteen,Haringey,N22 6DS,5,,-0.10968,51.596144
+2026-12-29,removed,1523273,New River Cafe & Bar @,Restaurant/Cafe/Canteen,Haringey,N22 5QW,5,,-0.100069,51.604666
+2026-12-29,removed,1416784,Newsbox,Retailers - other,Haringey,N8 9DE,4,,-0.1229548,51.5800111
+2026-12-29,removed,1686993,Pantanal Bar & Restaurant LTD,Restaurant/Cafe/Canteen,Haringey,N15 3PL,3,,-0.09806,51.587099
+2026-12-29,removed,747590,Paramount Tandoori,Restaurant/Cafe/Canteen,Haringey,N22 8HH,0,,-0.110269,51.597952
+2026-12-29,removed,1742016,Prezidential Flavas,Takeaway/sandwich shop,Haringey,N15 4QF,5,,-0.0632094,51.5825464
+2026-12-29,removed,1860017,Rayo Latin Bar,Restaurant/Cafe/Canteen,Haringey,N15 6EP,3,,-0.0817771,51.5789849
+2026-12-29,removed,1343892,Rio Nightclub,Pub/bar/nightclub,Haringey,N22 6DS,5,,-0.109541,51.596025
+2026-12-29,removed,1408971,Royal Hyderabadi,Restaurant/Cafe/Canteen,Haringey,N22 6BX,3,,-0.105418,51.5925253
+2026-12-29,removed,1552054,Safen Restaurant,Restaurant/Cafe/Canteen,Haringey,N22 6YD,5,,-0.1093691,51.5943786
+2026-12-29,removed,1738952,Shell Little Waitrose Hornsey Pk Rd,Retailers - other,Haringey,N8 8JN,5,,-0.128052,51.582284
+2026-12-29,removed,1735126,Tart Beer Co.,Manufacturers/packers,Haringey,N10,5,,,
+2026-12-29,removed,1919897,Taya Woodfired Pizzeria,Takeaway/sandwich shop,Haringey,N8 9BE,5,,-0.1162643,51.5836986
+2026-12-29,removed,1801887,The Grill N8,Restaurant/Cafe/Canteen,Haringey,N8 8TD,5,,-0.1244405,51.5807363
+2026-12-29,removed,1154881,The Post Bar,Restaurant/Cafe/Canteen,Haringey,N15 4BP,3,,-0.0703817,51.5880332
+2026-12-29,removed,1010923,The Village Kitchen,Restaurant/Cafe/Canteen,Haringey,N15 5AA,2,,-0.0782492,51.5852938
+2026-12-29,removed,1003310,lil' falafel,Other catering premises,Haringey,N22,5,,,
