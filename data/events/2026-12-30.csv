@@ -1,4 +1,40 @@
 event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-30,new,2028965,Ajdar Zapata,Restaurant/Cafe/Canteen,Barnet,N12 9RH,,AwaitingInspection,,
+2026-12-30,new,2028956,Angel Hill Food Co @ Public Health England - Colindale,Restaurant/Cafe/Canteen,Barnet,NW9 5EQ,,AwaitingInspection,,
+2026-12-30,new,2028966,Anteplie Baklava,Other catering premises,Barnet,EN5,,AwaitingInspection,,
+2026-12-30,new,2028947,BARNET ELIZABETHANS RUGBY FOOTBALL CLUB,Restaurant/Cafe/Canteen,Barnet,EN5 4NS,,AwaitingInspection,,
+2026-12-30,new,2028948,Baked Bird,Takeaway/sandwich shop,Barnet,NW4 3FP,,AwaitingInspection,,
+2026-12-30,new,757580,Buy 2 Save,Retailers - other,Barnet,NW11 8LL,,5,,
+2026-12-30,new,2028942,CARACOS,Mobile caterer,Barnet,N20,,AwaitingInspection,,
+2026-12-30,new,2028973,Crousty House,Takeaway/sandwich shop,Barnet,N12 0EE,,AwaitingInspection,,
+2026-12-30,new,2028944,DELBUM,Restaurant/Cafe/Canteen,Barnet,EN4 8TF,,AwaitingInspection,,
+2026-12-30,new,2028946,Diginfood7,Mobile caterer,Barnet,EN4,,AwaitingInspection,,
+2026-12-30,new,2028970,EU MINI MARKET,Retailers - other,Barnet,NW11 8EL,,AwaitingInspection,,
+2026-12-30,new,2028959,Goldcrest,Takeaway/sandwich shop,Barnet,N20 0RA,,AwaitingInspection,,
+2026-12-30,new,2028975,Goli Spices,Other catering premises,Barnet,NW11,,AwaitingInspection,,
+2026-12-30,new,2028943,Grill Hunt,Restaurant/Cafe/Canteen,Barnet,NW7 3LL,,5,,
+2026-12-30,new,2028972,Homebite Stories,Other catering premises,Barnet,NW7,,AwaitingInspection,,
+2026-12-30,new,2028963,Hormuz Supermarket,Retailers - other,Barnet,NW11 0AD,,3,,
+2026-12-30,new,2028962,Hyper Vanak,Retailers - other,Barnet,NW4 3XP,,AwaitingInspection,,
+2026-12-30,new,2028958,JOY SPORTS ACADEMY LIMITED,School/college/university,Barnet,NW11 9RR,,AwaitingInspection,,
+2026-12-30,new,2028960,JOY SPORTS ACADEMY LTD,School/college/university,Barnet,N10 1JS,,AwaitingInspection,,
+2026-12-30,new,2028964,Jalaram Urmidhan Fruits And Veg,Retailers - other,Barnet,N12 0EH,,4,,
+2026-12-30,new,2028969,Japan-Mart By Xenon,Other catering premises,Barnet,NW7,,AwaitingInspection,,
+2026-12-30,new,2028952,Jenvas Ltd,Other catering premises,Barnet,NW2,,AwaitingInspection,,
+2026-12-30,new,2028957,Kanthari Kitchen,Other catering premises,Barnet,NW9,,AwaitingInspection,,
+2026-12-30,new,2028953,Maddens Bar,Pub/bar/nightclub,Barnet,N2 9ED,,AwaitingInspection,,
+2026-12-30,new,2028967,Nisa Friern Barnet Road,Retailers - other,Barnet,N11 1ND,,AwaitingInspection,,
+2026-12-30,new,756878,North Middlesex Golf Club,Pub/bar/nightclub,Barnet,N20 0NL,,5,,
+2026-12-30,new,2028974,Patisserie Mavi,Other catering premises,Barnet,NW9,,AwaitingInspection,,
+2026-12-30,new,2028950,PitaGyro,Takeaway/sandwich shop,Barnet,N11 3DA,,AwaitingInspection,,
+2026-12-30,new,2028955,Red Thai Kitchen,Restaurant/Cafe/Canteen,Barnet,N12 9RA,,5,,
+2026-12-30,new,2028961,SK VILLAGE FOOD AND WINE LTD,Retailers - other,Barnet,EN4 8QZ,,AwaitingInspection,,
+2026-12-30,new,2028971,"Sabu Hendon Burger, Pizza & Grill",Restaurant/Cafe/Canteen,Barnet,NW4 4AX,,AwaitingInspection,,
+2026-12-30,new,2028954,Sarasdastarkhan,Other catering premises,Barnet,N12,,AwaitingInspection,,
+2026-12-30,new,2028951,Tradita,Restaurant/Cafe/Canteen,Barnet,NW4 3XH,,AwaitingInspection,,
+2026-12-30,new,2028968,Yasumi Japanese Restaurant,Restaurant/Cafe/Canteen,Barnet,NW4 4JB,,AwaitingInspection,,
+2026-12-30,new,2028945,Yogoo! Natural Frozen Yogurt,Mobile caterer,Barnet,NW4 3FP,,AwaitingInspection,,
+2026-12-30,new,2028949,Zeyt Lebanese Cuisine,Restaurant/Cafe/Canteen,Barnet,EN5 5RU,,AwaitingInspection,,
 2026-12-30,new,2028819,Baked By B,Other catering premises,Kingston-Upon-Thames,KT5,,AwaitingInspection,,
 2026-12-30,new,2028822,Brunch Cafe,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT5 8BH,,AwaitingInspection,-0.2948458,51.4010264
 2026-12-30,new,2028821,Crispychicken,Mobile caterer,Kingston-Upon-Thames,KT1,,AwaitingInspection,,
@@ -16,6 +52,70 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-30,new,2028812,Praline Atelier,Restaurant/Cafe/Canteen,Sutton,KT4 8HZ,,AwaitingInspection,-0.238286,51.377012
 2026-12-30,new,2028817,Sunningdale House,Caring Premises,Sutton,SM1 2JS,,AwaitingInspection,-0.2088029,51.3704932
 2026-12-30,new,2028827,Sw9 Kitchen,Other catering premises,Sutton,SM6,,5,,
+2026-12-30,new,2006617,AUMA,Restaurant/Cafe/Canteen,Westminster,W1H 7QN,,5,,
+2026-12-30,new,2027304,BIOGENA,Retailers - other,Westminster,W1B 5RP,,Exempt,,
+2026-12-30,new,2022541,Caffe Nero,Restaurant/Cafe/Canteen,Westminster,SW1V 1JT,,AwaitingInspection,,
+2026-12-30,new,1876952,Cottage Peri Peri,Restaurant/Cafe/Canteen,Westminster,W2 1EA,,0,,
+2026-12-30,new,1982096,Davies Street Restaurant Limited,Restaurant/Cafe/Canteen,Westminster,W1K 3DR,,AwaitingInspection,,
+2026-12-30,new,1946237,Diplomatic,Restaurant/Cafe/Canteen,Westminster,W2 1EG,,1,,
+2026-12-30,new,2016787,Eleven cafe,Restaurant/Cafe/Canteen,Westminster,SW1V 2ER,,AwaitingInspection,,
+2026-12-30,new,1991838,Farmer J Mayfair,Restaurant/Cafe/Canteen,Westminster,W1J 5HA,,AwaitingInspection,,
+2026-12-30,new,2024938,Garner Hotel London Victoria,Hotel/bed & breakfast/guest house,Westminster,SW1V 2BG,,AwaitingInspection,,
+2026-12-30,new,1920909,Gift Galore,Retailers - other,Westminster,W1C 2QP,,Exempt,,
+2026-12-30,new,1988738,Grabinsky's Catering,Restaurant/Cafe/Canteen,Westminster,SW1W 8QX,,AwaitingInspection,,
+2026-12-30,new,2027313,Guinness Open Gate Brewery London,Restaurant/Cafe/Canteen,Westminster,WC2H 9FA,,5,,
+2026-12-30,new,2024918,Han & Han,Restaurant/Cafe/Canteen,Westminster,SW1W 8PE,,AwaitingInspection,,
+2026-12-30,new,1976101,Honest Greens,Restaurant/Cafe/Canteen,Westminster,SW1W 9SH,,AwaitingInspection,,
+2026-12-30,new,2006599,Joe Blake?s,Restaurant/Cafe/Canteen,Westminster,WC2N 6NQ,,4,,
+2026-12-30,new,2027309,Jubilee Grill,Restaurant/Cafe/Canteen,Westminster,WC2E 8BE,,AwaitingInspection,,
+2026-12-30,new,2022547,La Maritxu,Retailers - other,Westminster,WC2B 5JD,,AwaitingInspection,,
+2026-12-30,new,2027316,Latine Mayfair,Restaurant/Cafe/Canteen,Westminster,W1S 1EY,,AwaitingInspection,,
+2026-12-30,new,2024908,Lingling's Crepes,Restaurant/Cafe/Canteen,Westminster,WC2H 7BA,,AwaitingInspection,,
+2026-12-30,new,1955265,Lotus Realm,Restaurant/Cafe/Canteen,Westminster,W1T 3LE,,AwaitingInspection,,
+2026-12-30,new,1840649,Megamarket,Retailers - other,Westminster,W2 2HZ,,1,,
+2026-12-30,new,2022542,Mr simms,Retailers - other,Westminster,NW1 5RT,,AwaitingInspection,,
+2026-12-30,new,2016785,Native Hyde Park,Hotel/bed & breakfast/guest house,Westminster,W28 3UA,,AwaitingInspection,,
+2026-12-30,new,1890831,O'Bled,Restaurant/Cafe/Canteen,Westminster,NW8 8ET,,4,,
+2026-12-30,new,2021376,ORO,Manufacturers/packers,Westminster,W2 1AY,,AwaitingInspection,,
+2026-12-30,new,2022543,PARKER LONDON VICTORIA,Restaurant/Cafe/Canteen,Westminster,SW1W 9SZ,,AwaitingInspection,,
+2026-12-30,new,1976077,Starbucks Coffee Company,Restaurant/Cafe/Canteen,Westminster,SW1V 1JT,,5,,
+2026-12-30,new,2013690,T4 (Bond Street),Takeaway/sandwich shop,Westminster,W1C 2JS,,AwaitingInspection,,
+2026-12-30,new,2021400,Tagelo,Restaurant/Cafe/Canteen,Westminster,NW8 6PD,,AwaitingInspection,,
+2026-12-30,new,2021394,The Devonshire Hatch,Retailers - other,Westminster,W1D 7HW,,AwaitingInspection,,
+2026-12-30,new,2028891,The Elizabeth,Pub/bar/nightclub,Westminster,SW1W 9QU,,AwaitingInspection,,
+2026-12-30,new,413086,Windermere Hotel,Hotel/bed & breakfast/guest house,Westminster,SW1V 4JE,,5,,
+2026-12-30,new,1912115,Z Hotel Leicester Square,Hotel/bed & breakfast/guest house,Westminster,WC2H 0HA,,5,,
+2026-12-30,rating_changed,1679255,Ai Sushi,Restaurant/Cafe/Canteen,Barnet,N12 9RA,3,1,,
+2026-12-30,rating_changed,2015041,Bangkok Fairways,Restaurant/Cafe/Canteen,Barnet,N20 0NL,AwaitingInspection,5,,
+2026-12-30,rating_changed,2015040,Beaufort Hub,Restaurant/Cafe/Canteen,Barnet,NW9 5JH,AwaitingInspection,5,,
+2026-12-30,rating_changed,1950690,CRYOTEIN,Retailers - other,Barnet,NW9,AwaitingInspection,5,,
+2026-12-30,rating_changed,1516735,Carthage Lounge,Restaurant/Cafe/Canteen,Barnet,NW2 3EE,4,5,,
+2026-12-30,rating_changed,2009711,Crepes Under The Bridge,Mobile caterer,Barnet,NW7,AwaitingInspection,5,,
+2026-12-30,rating_changed,1950685,Crush Kitchen,Other catering premises,Barnet,N12,AwaitingInspection,4,,
+2026-12-30,rating_changed,1901026,Drunken House,Manufacturers/packers,Barnet,NW9,AwaitingInspection,4,,
+2026-12-30,rating_changed,1972352,Eclair Cake Ltd,Other catering premises,Barnet,NW9,AwaitingInspection,5,,
+2026-12-30,rating_changed,1986905,Ellie's Little Kingdom,School/college/university,Barnet,EN4 8XE,AwaitingInspection,5,,
+2026-12-30,rating_changed,1782726,FOOD MARKET LTD,Retailers - other,Barnet,NW11 8HR,4,5,,
+2026-12-30,rating_changed,1999067,Fixation Academy Of Performing Arts,Caring Premises,Barnet,N2 8GA,AwaitingInspection,5,,
+2026-12-30,rating_changed,1059090,Kemble House,Caring Premises,Barnet,N11 3DD,4,5,,
+2026-12-30,rating_changed,1972356,LOYAF Saffron,Distributors/Transporters,Barnet,N3 3,AwaitingInspection,4,,
+2026-12-30,rating_changed,1999045,La Bella Pizzeria,Takeaway/sandwich shop,Barnet,N14 5JN,AwaitingInspection,5,,
+2026-12-30,rating_changed,1691725,Lisas Holistic Therapies,Other catering premises,Barnet,NW11,4,5,,
+2026-12-30,rating_changed,1846783,Meze & Shish,Restaurant/Cafe/Canteen,Barnet,N2 9EB,3,5,,
+2026-12-30,rating_changed,1960730,Minique Atelier,Other catering premises,Barnet,N12,AwaitingInspection,5,,
+2026-12-30,rating_changed,1980924,Mooboo Bubble Tea-Edgware,Takeaway/sandwich shop,Barnet,HA8 7HX,AwaitingInspection,5,,
+2026-12-30,rating_changed,1679253,Nisa Local,Retailers - other,Barnet,NW11 7RR,4,5,,
+2026-12-30,rating_changed,1828707,Non Stop Action,Caring Premises,Barnet,N3 1NR,2,5,,
+2026-12-30,rating_changed,1828708,Non Stop Action,Caring Premises,Barnet,N12 0QU,2,5,,
+2026-12-30,rating_changed,1986912,Pages Of Hendon,Retailers - other,Barnet,NW4 2DX,AwaitingInspection,Exempt,,
+2026-12-30,rating_changed,1972360,Prime Kitchen,Restaurant/Cafe/Canteen,Barnet,EN5 5RU,AwaitingInspection,5,,
+2026-12-30,rating_changed,1842312,Regents Cafe,Restaurant/Cafe/Canteen,Barnet,N3 3LD,3,5,,
+2026-12-30,rating_changed,1999073,Samawar Cafe,Restaurant/Cafe/Canteen,Barnet,N3 2PA,AwaitingInspection,5,,
+2026-12-30,rating_changed,2009695,Sushi Daily,Takeaway/sandwich shop,Barnet,NW2 3BN,AwaitingInspection,5,,
+2026-12-30,rating_changed,1059095,The Good Earth,Restaurant/Cafe/Canteen,Barnet,NW7 4RN,5,2,,
+2026-12-30,rating_changed,2015049,Tochal Deseert & Juice,Restaurant/Cafe/Canteen,Barnet,N20 9BH,AwaitingInspection,5,,
+2026-12-30,rating_changed,1986899,Waitrose,Retailers - supermarkets/hypermarkets,Barnet,NW2 3BN,AwaitingInspection,5,,
+2026-12-30,rating_changed,1866557,Yaksok,Other catering premises,Barnet,NW4,AwaitingInspection,5,,
 2026-12-30,rating_changed,357213,Christ Church,Other catering premises,Bromley,BR3 3LE,5,3,-0.0266154,51.4071437
 2026-12-30,rating_changed,1990788,Lottiebelle bakes,Other catering premises,Bromley,BR4,AwaitingInspection,4,,
 2026-12-30,rating_changed,2022304,German Doner Kebab & Grill,Restaurant/Cafe/Canteen,Camden,W1T 6LX,AwaitingInspection,0,-0.1401387,51.5218148
@@ -30,6 +130,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-30,rating_changed,1990843,Morley's Fried Chicken,Restaurant/Cafe/Canteen,Enfield,EN2 6EF,AwaitingInspection,2,-0.080048,51.65102
 2026-12-30,rating_changed,781130,ROUND HOUSE FOOD & WINE,Retailers - other,Greenwich,SE18 7QT,5,4,0.0820677,51.4847465
 2026-12-30,rating_changed,470015,City Kebab,Restaurant/Cafe/Canteen,Hackney,N16 7HU,5,3,-0.0729749,51.5632294
+2026-12-30,rating_changed,422791,Wood Green Chinese,Restaurant/Cafe/Canteen,Haringey,N22 6EB,AwaitingInspection,4,,
 2026-12-30,rating_changed,1999828,Girnar Cafe,Restaurant/Cafe/Canteen,Harrow,HA3 7BB,AwaitingInspection,2,-0.338567,51.603303
 2026-12-30,rating_changed,1012212,Lana,Restaurant/Cafe/Canteen,Hounslow,TW14 9DF,5,4,-0.407333999872208,51.4503288269043
 2026-12-30,rating_changed,1386513,Doris Venner Pre-School,Caring Premises,Kingston-Upon-Thames,KT4 7LG,3,4,-0.24847899377346,51.3807144165039
@@ -58,10 +159,78 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-30,rating_changed,2013730,Valley House Food and Wine/Valley Food Hub,Retailers - other,Waltham Forest,E4 7PA,AwaitingInspection,3,-0.0129265,51.6366313
 2026-12-30,rating_changed,2020801,Battersea park food & wine,Retailers - other,Wandsworth,SW11 3BL,AwaitingInspection,4,-0.1673662,51.4715276
 2026-12-30,rating_changed,1947947,Trem de Minas,Restaurant/Cafe/Canteen,Wandsworth,SW18 4DR,AwaitingInspection,3,-0.1896993,51.4504573
+2026-12-30,rating_changed,1982120,Albidaa Ltd,Restaurant/Cafe/Canteen,Westminster,W1U 1LA,AwaitingInspection,5,,
 2026-12-30,rating_changed,412519,Bar Soho,Restaurant/Cafe/Canteen,Westminster,W1D 5JL,5,2,-0.1308766,51.5132054
+2026-12-30,rating_changed,874396,Burger And Lobster,Restaurant/Cafe/Canteen,Westminster,W1D 6QF,2,5,,
 2026-12-30,rating_changed,2006624,Elezar,Restaurant/Cafe/Canteen,Westminster,W1S 1FX,AwaitingInspection,4,,
+2026-12-30,rating_changed,1909994,FENIX MAYFAIR,Restaurant/Cafe/Canteen,Westminster,W1J 8HX,4,5,,
+2026-12-30,rating_changed,2000246,Jersey Mike's,Restaurant/Cafe/Canteen,Westminster,W1U 6TU,AwaitingInspection,5,,
+2026-12-30,rating_changed,1243409,Joe & The Juice,Restaurant/Cafe/Canteen,Westminster,W2 4UA,4,5,,
 2026-12-30,rating_changed,1669407,Laderach Chocolate Suisse,Retailers - other,Westminster,WC2E 8RA,5,3,-0.122797,51.5120152
 2026-12-30,rating_changed,1520500,Lina Stores,Restaurant/Cafe/Canteen,Westminster,W1U 2SD,5,4,-0.1501951,51.5162544
+2026-12-30,rating_changed,412488,Mimos Cafe Bar,Restaurant/Cafe/Canteen,Westminster,W2 1HL,2,3,,
+2026-12-30,rating_changed,413748,Riding House Cafe,Restaurant/Cafe/Canteen,Westminster,W1W 7PQ,5,4,,
+2026-12-30,rating_changed,1223906,Tajrish,Restaurant/Cafe/Canteen,Westminster,W2 3QA,5,2,,
+2026-12-30,rating_changed,414010,Tamarind Restaurant,Restaurant/Cafe/Canteen,Westminster,W1J 5PR,4,5,,
 2026-12-30,rating_changed,1582508,Toba,Restaurant/Cafe/Canteen,Westminster,SW1Y 4AH,AwaitingInspection,4,-0.1333139,51.5090576
+2026-12-30,rating_changed,2000242,provender,Restaurant/Cafe/Canteen,Westminster,NW8 6NX,AwaitingInspection,5,,
+2026-12-30,removed,1775827,2 Bro's,Takeaway/sandwich shop,Barnet,N12 0EE,5,,-0.176634,51.613695
+2026-12-30,removed,1660329,Aark Cigars & Wines,Retailers - other,Barnet,N20 9BH,5,,-0.175619,51.633615
+2026-12-30,removed,1711979,Anteplie Baklava,Other catering premises,Barnet,EN5,4,,,
+2026-12-30,removed,1933004,Bobs GF Bakes,Other catering premises,Barnet,N3 3,AwaitingInspection,,,
+2026-12-30,removed,1939893,Chachees Cookies,Other catering premises,Barnet,N20,AwaitingInspection,,,
+2026-12-30,removed,1889826,Cremoso Lab,Other catering premises,Barnet,HA8,AwaitingInspection,,,
+2026-12-30,removed,1517794,Eclair Cake,Retailers - other,Barnet,NW4 1BN,5,,-0.2212057,51.5897929
+2026-12-30,removed,1972346,Epixel,Mobile caterer,Barnet,HA8,AwaitingInspection,,,
+2026-12-30,removed,1933010,Europe Mini Market,Retailers - other,Barnet,NW11 8EL,3,,-0.198237,51.572232
+2026-12-30,removed,1828719,Farsi Restaurant,Restaurant/Cafe/Canteen,Barnet,N3 1XP,2,,-0.191331,51.603347
+2026-12-30,removed,1950681,Fresh Street Food,Other catering premises,Barnet,NW4,AwaitingInspection,,,
+2026-12-30,removed,1519620,Hello Pizzas,Restaurant/Cafe/Canteen,Barnet,NW4 4AX,3,,-0.2298603,51.5874307
+2026-12-30,removed,1960718,Holy Crepe,Mobile caterer,Barnet,EN5,AwaitingInspection,,,
+2026-12-30,removed,1250873,Hormuz Supermarket,Retailers - other,Barnet,NW11 0AD,5,,-0.2001496,51.5861029
+2026-12-30,removed,1889829,HwaHee,Mobile caterer,Barnet,EN4,AwaitingInspection,,,
+2026-12-30,removed,1567700,Jalaram Urmidhan Fruits And Veg,Retailers - other,Barnet,N12 0EH,4,,-0.176488995552063,51.6133689880371
+2026-12-30,removed,1932976,Joy Sports Academy Ltd,School/college/university,Barnet,N3 2AG,AwaitingInspection,,,
+2026-12-30,removed,1175626,Kurk Grilled Chicken,Takeaway/sandwich shop,Barnet,HA8 7EJ,3,,-0.278403,51.610313
+2026-12-30,removed,1964525,Lilialla,Restaurant/Cafe/Canteen,Barnet,NW9,AwaitingInspection,,,
+2026-12-30,removed,1960711,Lina's,Other catering premises,Barnet,EN4,AwaitingInspection,,,
+2026-12-30,removed,1950680,MASURU,Other catering premises,Barnet,N12,AwaitingInspection,,,
+2026-12-30,removed,1390222,Maddens Bar,Pub/bar/nightclub,Barnet,N2 9ED,5,,-0.164383,51.590852
+2026-12-30,removed,1866558,Mahdina,Other catering premises,Barnet,NW4,AwaitingInspection,,,
+2026-12-30,removed,1980896,Melto,Restaurant/Cafe/Canteen,Barnet,NW9 7EE,AwaitingInspection,,-0.239299,51.5775485
+2026-12-30,removed,1854670,NEVER AGAIN LTD,Other catering premises,Barnet,N3 2,AwaitingInspection,,,
+2026-12-30,removed,1986882,PAUZA,Other catering premises,Barnet,N12,AwaitingInspection,,,
+2026-12-30,removed,1980905,Play Time Centre Ltd,Restaurant/Cafe/Canteen,Barnet,NW7 4SD,AwaitingInspection,,-0.2411179,51.615902
+2026-12-30,removed,1766487,Red Thai Restaurant,Restaurant/Cafe/Canteen,Barnet,N12 9RA,5,,-0.176588,51.61739
+2026-12-30,removed,1921478,Sammy-Kate Bakes LTD,Other catering premises,Barnet,EN4,AwaitingInspection,,,
+2026-12-30,removed,757847,Sushi Haven,Takeaway/sandwich shop,Barnet,NW11 9NN,5,,-0.207422,51.578299
+2026-12-30,removed,1358754,Tehran Supermarket,Retailers - other,Barnet,NW4 3XP,5,,-0.229332,51.582714
+2026-12-30,removed,1964526,The Bear's Oven,Other catering premises,Barnet,NW9,AwaitingInspection,,,
+2026-12-30,removed,801405,The Co-operative Food,Retailers - other,Barnet,N11 1ND,5,,-0.14352,51.616035
+2026-12-30,removed,1876498,The Humble Millet Ltd,Other catering premises,Barnet,N20,AwaitingInspection,,,
+2026-12-30,removed,1964528,The Sweet Wheels Company,Mobile caterer,Barnet,NW11,AwaitingInspection,,,
+2026-12-30,removed,1921458,Top Sports,Caring Premises,Barnet,NW9 6DT,AwaitingInspection,,-0.24646115,51.5896352
 2026-12-30,removed,1835778,Tolworth Local,Retailers - other,Kingston-Upon-Thames,KT6 7EL,5,,-0.2820903,51.382013
 2026-12-30,removed,1776252,Global Food City,Retailers - other,Sutton,SM3 8HW,5,,-0.226958,51.371562
+2026-12-30,removed,1652146,BKC Soho,Restaurant/Cafe/Canteen,Westminster,W1D 5ND,5,,-0.1300464,51.513417
+2026-12-30,removed,1789547,BaxterStorey @ Cisco London Splunk,Restaurant/Cafe/Canteen,Westminster,W2 1DG,5,,-0.1779263,51.5190934
+2026-12-30,removed,2027403,Caffe Nero,Restaurant/Cafe/Canteen,Westminster,SW1V 1JT,AwaitingInspection,,-0.1443294,51.4949749
+2026-12-30,removed,1876411,Cottage Peri Peri,Restaurant/Cafe/Canteen,Westminster,W2 1EA,0,,-0.1711185,51.5210429
+2026-12-30,removed,1986201,Davies Street Restaurant Limited,Restaurant/Cafe/Canteen,Westminster,W1K 3DR,AwaitingInspection,,-0.1473879,51.5112012
+2026-12-30,removed,1986190,Diplomatic,Restaurant/Cafe/Canteen,Westminster,W2 1EG,1,,-0.1766428,51.5242043
+2026-12-30,removed,1986187,Dr Juice,Restaurant/Cafe/Canteen,Westminster,W2 2EH,2,,-0.1622711,51.5148795
+2026-12-30,removed,1916444,Gift Galore,Retailers - other,Westminster,W1C 2QP,Exempt,,-0.157918,51.5133128
+2026-12-30,removed,428131,Greggs,Restaurant/Cafe/Canteen,Westminster,SW1P 2HP,5,,-0.134082,51.4971954
+2026-12-30,removed,1889034,Guinness Open Gate Brewery London,Pub/bar/nightclub,Westminster,WC2H 9FA,5,,-0.1255708,51.5132098
+2026-12-30,removed,2027402,Joe Blake?s,Restaurant/Cafe/Canteen,Westminster,WC2N 6NQ,4,,-0.1242772,51.508262
+2026-12-30,removed,2027404,Lingling's Crepes,Restaurant/Cafe/Canteen,Westminster,WC2H 7BA,AwaitingInspection,,-0.1300141,51.5117438
+2026-12-30,removed,1986191,Lotus Realm,Restaurant/Cafe/Canteen,Westminster,W1T 3LE,AwaitingInspection,,-0.135829,51.5165126
+2026-12-30,removed,1839466,Megamarket,Retailers - other,Westminster,W2 2HZ,1,,-0.1637233,51.5153249
+2026-12-30,removed,2027300,Miracle on Russell Street,Pub/bar/nightclub,Westminster,WC2B 5HZ,AwaitingInspection,,-0.1215311,51.5123097
+2026-12-30,removed,1380223,Notes Coffee,Restaurant/Cafe/Canteen,Westminster,NW8 6PD,5,,-0.1726908,51.5336121
+2026-12-30,removed,1893188,O'Bled,Restaurant/Cafe/Canteen,Westminster,NW8 8ET,4,,-0.1708412,51.5232867
+2026-12-30,removed,1228493,Prezzo,Restaurant/Cafe/Canteen,Westminster,SW1W 9SJ,5,,-0.1457445,51.4945387
+2026-12-30,removed,412863,Soho Theatre Bar,Restaurant/Cafe/Canteen,Westminster,W1D 3NE,5,,-0.1327403,51.5145031
+2026-12-30,removed,1986200,Starbucks Coffee Company,Restaurant/Cafe/Canteen,Westminster,SW1V 1JT,5,,,
+2026-12-30,removed,2021377,Tiffanys 1905,Distributors/Transporters,Westminster,W1B 5PW,1,,-0.138709,51.5126915
+2026-12-30,removed,1916443,Z Hotel Leicester Square,Hotel/bed & breakfast/guest house,Westminster,WC2H 0HA,5,,-0.1286265,51.5096062
