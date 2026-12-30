@@ -1,0 +1,67 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-30,new,2028819,Baked By B,Other catering premises,Kingston-Upon-Thames,KT5,,AwaitingInspection,,
+2026-12-30,new,2028822,Brunch Cafe,Restaurant/Cafe/Canteen,Kingston-Upon-Thames,KT5 8BH,,AwaitingInspection,-0.2948458,51.4010264
+2026-12-30,new,2028821,Crispychicken,Mobile caterer,Kingston-Upon-Thames,KT1,,AwaitingInspection,,
+2026-12-30,new,2028824,Desty UK Ltd,Importers/Exporters,Kingston-Upon-Thames,KT2,,AwaitingInspection,,
+2026-12-30,new,2028825,Ewell Express,Retailers - other,Kingston-Upon-Thames,KT6 7EL,,AwaitingInspection,-0.2820903,51.382013
+2026-12-30,new,2028823,Fishmaina (Top Cod),Takeaway/sandwich shop,Kingston-Upon-Thames,KT6 7AB,,AwaitingInspection,-0.2937794,51.3849535
+2026-12-30,new,2028826,Karak Chaii Kingston,Takeaway/sandwich shop,Kingston-Upon-Thames,KT1 1UJ,,AwaitingInspection,-0.3019742,51.4128512
+2026-12-30,new,2028820,New Era Community Mini Mart,Retailers - other,Kingston-Upon-Thames,KT9 2JS,,AwaitingInspection,,
+2026-12-30,new,2028811,Chicken Empire,Takeaway/sandwich shop,Sutton,SM6 9BT,,AwaitingInspection,-0.138951,51.359352
+2026-12-30,new,2028813,Honeybeewala,Retailers - other,Sutton,SM6,,AwaitingInspection,,
+2026-12-30,new,2028816,Hot Grill,Takeaway/sandwich shop,Sutton,SM6 7NY,,AwaitingInspection,-0.1531871,51.3672919
+2026-12-30,new,2028815,Noodle House,Takeaway/sandwich shop,Sutton,SM1 1LW,,AwaitingInspection,-0.19523,51.369873
+2026-12-30,new,2028814,Oddbox Ltd,Distributors/Transporters,Sutton,CR0 4GG,,AwaitingInspection,,
+2026-12-30,new,2028818,Pharma Oasis Ltd,Distributors/Transporters,Sutton,SM3 9QS,,AwaitingInspection,-0.2056188,51.3766044
+2026-12-30,new,2028812,Praline Atelier,Restaurant/Cafe/Canteen,Sutton,KT4 8HZ,,AwaitingInspection,-0.238286,51.377012
+2026-12-30,new,2028817,Sunningdale House,Caring Premises,Sutton,SM1 2JS,,AwaitingInspection,-0.2088029,51.3704932
+2026-12-30,new,2028827,Sw9 Kitchen,Other catering premises,Sutton,SM6,,5,,
+2026-12-30,rating_changed,357213,Christ Church,Other catering premises,Bromley,BR3 3LE,5,3,-0.0266154,51.4071437
+2026-12-30,rating_changed,1990788,Lottiebelle bakes,Other catering premises,Bromley,BR4,AwaitingInspection,4,,
+2026-12-30,rating_changed,2022304,German Doner Kebab & Grill,Restaurant/Cafe/Canteen,Camden,W1T 6LX,AwaitingInspection,0,-0.1401387,51.5218148
+2026-12-30,rating_changed,2022286,Thai House,Retailers - other,Camden,NW1 8AF,AwaitingInspection,1,,
+2026-12-30,rating_changed,2009341,Wok and Fire,Restaurant/Cafe/Canteen,Camden,NW1 8AJ,AwaitingInspection,1,-0.1473992,51.5428736
+2026-12-30,rating_changed,1681964,Babsgrill,Other catering premises,Croydon,"",5,4,-0.1008173,51.3722735
+2026-12-30,rating_changed,2019685,Bake Master Naseer Azizi,Retailers - other,Ealing,UB6 8SG,AwaitingInspection,1,-0.351826,51.527802
+2026-12-30,rating_changed,1034201,Beehive,Takeaway/sandwich shop,Ealing,W5 5DA,5,3,-0.305392,51.5105143
+2026-12-30,rating_changed,2023805,Nuki's Kitchen,Restaurant/Cafe/Canteen,Ealing,W13 9RR,AwaitingInspection,1,-0.318378,51.503966
+2026-12-30,rating_changed,1633671,The Bridge Hotel,Pub/bar/nightclub,Ealing,UB6 8ST,4,2,-0.346678,51.534996
+2026-12-30,rating_changed,1998960,Grandma's kitchen,Restaurant/Cafe/Canteen,Enfield,EN1 2AA,AwaitingInspection,4,-0.07977,51.6518723
+2026-12-30,rating_changed,1990843,Morley's Fried Chicken,Restaurant/Cafe/Canteen,Enfield,EN2 6EF,AwaitingInspection,2,-0.080048,51.65102
+2026-12-30,rating_changed,781130,ROUND HOUSE FOOD & WINE,Retailers - other,Greenwich,SE18 7QT,5,4,0.0820677,51.4847465
+2026-12-30,rating_changed,470015,City Kebab,Restaurant/Cafe/Canteen,Hackney,N16 7HU,5,3,-0.0729749,51.5632294
+2026-12-30,rating_changed,1999828,Girnar Cafe,Restaurant/Cafe/Canteen,Harrow,HA3 7BB,AwaitingInspection,2,-0.338567,51.603303
+2026-12-30,rating_changed,1012212,Lana,Restaurant/Cafe/Canteen,Hounslow,TW14 9DF,5,4,-0.407333999872208,51.4503288269043
+2026-12-30,rating_changed,1386513,Doris Venner Pre-School,Caring Premises,Kingston-Upon-Thames,KT4 7LG,3,4,-0.24847899377346,51.3807144165039
+2026-12-30,rating_changed,483512,Kai Hung Chinese Takeaway,Takeaway/sandwich shop,Lambeth,SE24 0LD,5,0,-0.108123,51.457679
+2026-12-30,rating_changed,1600473,K&K Food Store,Retailers - other,Lewisham,SE13 6JL,1,0,-0.011414,51.46044
+2026-12-30,rating_changed,1598961,The Dolphin,Pub/bar/nightclub,Lewisham,SE26 5HB,5,4,-0.047583,51.425868
+2026-12-30,rating_changed,1636173,Zia Traders,Retailers - other,Lewisham,SE13 6JL,3,0,-0.011414,51.46044
+2026-12-30,rating_changed,1098862,Mubarak Store Ltd,Retailers - other,Newham,E12 5AW,3,4,0.048778,51.551444
+2026-12-30,rating_changed,1673239,Asiatique Restaurant,Other catering premises,Richmond-Upon-Thames,TW1 2EF,3,2,-0.3090366,51.4564226
+2026-12-30,rating_changed,1690077,The Barmy Arms,Other catering premises,Richmond-Upon-Thames,TW1 3DU,5,2,-0.3258983,51.4464223
+2026-12-30,rating_changed,1574700,The Bridge Tavern,Pub/bar/nightclub,Richmond-Upon-Thames,SW13 9DW,5,4,-0.2322704,51.4859289
+2026-12-30,rating_changed,1690055,The Pig & Whistle,Pub/bar/nightclub,Richmond-Upon-Thames,SW14 8LP,2,3,-0.266955,51.4649898
+2026-12-30,rating_changed,363365,Cafe amisha,Restaurant/Cafe/Canteen,Southwark,"",5,4,,
+2026-12-30,rating_changed,1983607,Five feet,Restaurant/Cafe/Canteen,Southwark,SE1 3LD,AwaitingInspection,4,-0.08125,51.5003451
+2026-12-30,rating_changed,1045340,Flavour hut,Restaurant/Cafe/Canteen,Southwark,SE1 5LU,5,4,-0.079023,51.489741
+2026-12-30,rating_changed,1974437,Kismet,Restaurant/Cafe/Canteen,Southwark,SE1 9AL,AwaitingInspection,4,-0.090252,51.505428
+2026-12-30,rating_changed,1084705,Pad thai house ltd,Takeaway/sandwich shop,Southwark,SE1 6DR,4,3,-0.0983716,51.4984564
+2026-12-30,rating_changed,1264076,Tfl foods uk ltd,Retailers - other,Southwark,SE5 9PR,2,0,-0.0939317,51.4715679
+2026-12-30,rating_changed,2018872,Gao Restaurant,Restaurant/Cafe/Canteen,Sutton,SM2 5AJ,AwaitingInspection,5,-0.190707,51.358149
+2026-12-30,rating_changed,2010755,The Little Coffee Shack,Mobile caterer,Sutton,SM5,Exempt,5,,
+2026-12-30,rating_changed,1801339,Beans & Beyond,Restaurant/Cafe/Canteen,Tower Hamlets,E2 7HR,2,1,-0.074088,51.524803
+2026-12-30,rating_changed,1537374,Momlette,Restaurant/Cafe/Canteen,Tower Hamlets,E2 6EH,2,3,-0.069717,51.523517
+2026-12-30,rating_changed,1974811,The Spence Bakery,Retailers - other,Tower Hamlets,E2 6JG,AwaitingInspection,3,-0.0617388,51.5237644
+2026-12-30,rating_changed,2026451,Yomi Cake Ltd,Restaurant/Cafe/Canteen,Tower Hamlets,E2 6EH,AwaitingInspection,4,-0.0682169,51.5236376
+2026-12-30,rating_changed,515486,Hall Lane Mini Market,Retailers - other,Waltham Forest,E4 8NU,3,1,-0.0302243,51.6126345
+2026-12-30,rating_changed,2013730,Valley House Food and Wine/Valley Food Hub,Retailers - other,Waltham Forest,E4 7PA,AwaitingInspection,3,-0.0129265,51.6366313
+2026-12-30,rating_changed,2020801,Battersea park food & wine,Retailers - other,Wandsworth,SW11 3BL,AwaitingInspection,4,-0.1673662,51.4715276
+2026-12-30,rating_changed,1947947,Trem de Minas,Restaurant/Cafe/Canteen,Wandsworth,SW18 4DR,AwaitingInspection,3,-0.1896993,51.4504573
+2026-12-30,rating_changed,412519,Bar Soho,Restaurant/Cafe/Canteen,Westminster,W1D 5JL,5,2,-0.1308766,51.5132054
+2026-12-30,rating_changed,2006624,Elezar,Restaurant/Cafe/Canteen,Westminster,W1S 1FX,AwaitingInspection,4,,
+2026-12-30,rating_changed,1669407,Laderach Chocolate Suisse,Retailers - other,Westminster,WC2E 8RA,5,3,-0.122797,51.5120152
+2026-12-30,rating_changed,1520500,Lina Stores,Restaurant/Cafe/Canteen,Westminster,W1U 2SD,5,4,-0.1501951,51.5162544
+2026-12-30,rating_changed,1582508,Toba,Restaurant/Cafe/Canteen,Westminster,SW1Y 4AH,AwaitingInspection,4,-0.1333139,51.5090576
+2026-12-30,removed,1835778,Tolworth Local,Retailers - other,Kingston-Upon-Thames,KT6 7EL,5,,-0.2820903,51.382013
+2026-12-30,removed,1776252,Global Food City,Retailers - other,Sutton,SM3 8HW,5,,-0.226958,51.371562
