@@ -100,7 +100,6 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-30,rating_changed,1059090,Kemble House,Caring Premises,Barnet,N11 3DD,4,5,,
 2026-12-30,rating_changed,1972356,LOYAF Saffron,Distributors/Transporters,Barnet,N3 3,AwaitingInspection,4,,
 2026-12-30,rating_changed,1999045,La Bella Pizzeria,Takeaway/sandwich shop,Barnet,N14 5JN,AwaitingInspection,5,,
-2026-12-30,rating_changed,1691725,Lisas Holistic Therapies,Other catering premises,Barnet,NW11,4,5,,
 2026-12-30,rating_changed,1846783,Meze & Shish,Restaurant/Cafe/Canteen,Barnet,N2 9EB,3,5,,
 2026-12-30,rating_changed,1960730,Minique Atelier,Other catering premises,Barnet,N12,AwaitingInspection,5,,
 2026-12-30,rating_changed,1980924,Mooboo Bubble Tea-Edgware,Takeaway/sandwich shop,Barnet,HA8 7HX,AwaitingInspection,5,,
@@ -194,6 +193,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-30,removed,1175626,Kurk Grilled Chicken,Takeaway/sandwich shop,Barnet,HA8 7EJ,3,,-0.278403,51.610313
 2026-12-30,removed,1964525,Lilialla,Restaurant/Cafe/Canteen,Barnet,NW9,AwaitingInspection,,,
 2026-12-30,removed,1960711,Lina's,Other catering premises,Barnet,EN4,AwaitingInspection,,,
+2026-12-30,removed,1691725,Lisas Holistic Therapies,Other catering premises,Barnet,NW11,4,,,
 2026-12-30,removed,1950680,MASURU,Other catering premises,Barnet,N12,AwaitingInspection,,,
 2026-12-30,removed,1390222,Maddens Bar,Pub/bar/nightclub,Barnet,N2 9ED,5,,-0.164383,51.590852
 2026-12-30,removed,1866558,Mahdina,Other catering premises,Barnet,NW4,AwaitingInspection,,,
