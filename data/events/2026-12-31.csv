@@ -3,6 +3,22 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-31,new,2028998,TheRollingNoshBox A/T As TheNoshBox,Retailers - other,Bexley,DA8,,AwaitingInspection,,
 2026-12-31,new,2028995,Welling Turkish Grill,Restaurant/Cafe/Canteen,Bexley,DA16 3HE,,AwaitingInspection,,
 2026-12-31,new,2028997,Zorrel,Distributors/Transporters,Bexley,DA8 1FH,,Exempt,,
+2026-12-31,new,374022,Whybridge Infants School,School/college/university,Havering,RM13 7AR,,AwaitingInspection,,
+2026-12-31,new,373924,Whybridge Junior School,School/college/university,Havering,RM13 7AH,,AwaitingInspection,,
+2026-12-31,new,2029020,4R Nepalese Bites,Takeaway/sandwich shop,Newham,E7 9QN,,AwaitingInspection,,
+2026-12-31,new,2029019,Aroma & Bites,Other catering premises,Newham,E6 2,,AwaitingInspection,,
+2026-12-31,new,2007388,Bulve,Other catering premises,Newham,E6 5,,AwaitingInspection,,
+2026-12-31,new,2029028,Cha Cha Chai,Restaurant/Cafe/Canteen,Newham,E6 1PY,,AwaitingInspection,,
+2026-12-31,new,2029023,Hamro Ghar London,Restaurant/Cafe/Canteen,Newham,E13 0QA,,AwaitingInspection,,
+2026-12-31,new,2029022,Hermit Marine Limited,Other catering premises,Newham,E13,,AwaitingInspection,,
+2026-12-31,new,2029027,Italobritish Foods Ltd,Other catering premises,Newham,E16,,AwaitingInspection,,
+2026-12-31,new,2001246,Mithai Ghar,Retailers - other,Newham,E7 9PJ,,AwaitingInspection,,
+2026-12-31,new,2029021,North Side,Mobile caterer,Newham,E20 1YY,,AwaitingInspection,,
+2026-12-31,new,2029026,Pasta Evangelists,Restaurant/Cafe/Canteen,Newham,E20 1ET,,AwaitingInspection,,
+2026-12-31,new,1991893,Unique Day Nursery,Caring Premises,Newham,E12 6RE,,AwaitingInspection,,
+2026-12-31,new,2029029,West Ham Fish And Chips,Takeaway/sandwich shop,Newham,E16 1EN,,AwaitingInspection,,
+2026-12-31,new,2029024,Winsor House,Restaurant/Cafe/Canteen,Newham,E6 5NT,,AwaitingInspection,,
+2026-12-31,new,2029025,ZeddyMealz,Other catering premises,Newham,E7 8,,AwaitingInspection,,
 2026-12-31,new,1499827,Cocomelt London,Restaurant/Cafe/Canteen,Westminster,W1F 8ZW,,0,-0.1345322,51.5143877
 2026-12-31,rating_changed,1844392,La Popa Magazin Romanesc,Retailers - other,Barking and Dagenham,RM8 3HD,4,1,0.1475117,51.5603448
 2026-12-31,rating_changed,1972336,Ijinle,Takeaway/sandwich shop,Barnet,NW9 6RR,AwaitingInspection,3,-0.250905,51.587362
@@ -47,6 +63,13 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-31,rating_changed,669650,Rana Foods & Halal Meat Limited,Retailers - other,Merton,SM4 5HT,3,4,-0.1931466,51.4025095
 2026-12-31,rating_changed,439710,The Potting Shed,Restaurant/Cafe/Canteen,Merton,SM4 5JD,5,4,-0.1881342,51.4022255
 2026-12-31,rating_changed,1672875,Bhakti Foods Ltd,Restaurant/Cafe/Canteen,Newham,E13 0QU,4,0,0.032908,51.537773
+2026-12-31,rating_changed,2014632,"Cards, Candles And Gifts Ltd",Retailers - other,Newham,E13 8AQ,AwaitingInspection,5,,
+2026-12-31,rating_changed,1636957,Charminar Restaurant Ltd,Restaurant/Cafe/Canteen,Newham,E6 1EN,2,5,,
+2026-12-31,rating_changed,1661135,Church,Retailers - other,Newham,E7 8BD,4,5,,
+2026-12-31,rating_changed,1734302,Empower Youth - HAF Programme,Other catering premises,Newham,E7 9PB,4,5,,
+2026-12-31,rating_changed,2001240,Jamaica Patty Co.,Takeaway/sandwich shop,Newham,E15 1AZ,4,5,,
+2026-12-31,rating_changed,2019636,Mama Kim Kopitiam,Restaurant/Cafe/Canteen,Newham,E15 1XQ,AwaitingInspection,5,,
+2026-12-31,rating_changed,2019629,Rabia's Kitchen,Other catering premises,Newham,E6 2,AwaitingInspection,5,,
 2026-12-31,rating_changed,1684237,Hampton Court Palace Golf Club,Pub/bar/nightclub,Richmond-Upon-Thames,KT1 4AD,5,4,,
 2026-12-31,rating_changed,481960,Mimi E Coco,Restaurant/Cafe/Canteen,Sutton,SM3 8BU,5,4,-0.217565,51.357796
 2026-12-31,rating_changed,1714298,Darling's,Restaurant/Cafe/Canteen,Tower Hamlets,E3 2TB,5,3,-0.0212659,51.5345814
@@ -57,3 +80,10 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-31,removed,1984102,Marabu,Other catering premises,Bexley,DA16,AwaitingInspection,,,
 2026-12-31,removed,1552963,SJ Chicken,Restaurant/Cafe/Canteen,Bexley,DA14 5HJ,3,,0.118624,51.4186013
 2026-12-31,removed,1957619,Sweet Recipes,Other catering premises,Bexley,DA18,1,,,
+2026-12-31,removed,2019649,Feelhome Foods,Other catering premises,Newham,E6 2,AwaitingInspection,,,
+2026-12-31,removed,2014616,Hing Wok,Takeaway/sandwich shop,Newham,E12 6HL,AwaitingInspection,,0.061826,51.549075
+2026-12-31,removed,1979769,Jollof And Grill,Restaurant/Cafe/Canteen,Newham,E13 8EQ,AwaitingInspection,,0.01699106,51.51978789
+2026-12-31,removed,785603,Morrisons Cafe,Restaurant/Cafe/Canteen,Newham,E15 1EN,5,,0.004716,51.54466
+2026-12-31,removed,641181,The Winsor House P H & Travel Inn Brewster Fayre,Pub/bar/nightclub,Newham,E6 5NT,5,,0.0608937,51.5151898
+2026-12-31,removed,2005619,Trivo Group Limited,Mobile caterer,Newham,E7 8,AwaitingInspection,,,
+2026-12-31,removed,1931469,West Ham Fish And Chips,Takeaway/sandwich shop,Newham,E16 1EN,4,,0.012417,51.517515
