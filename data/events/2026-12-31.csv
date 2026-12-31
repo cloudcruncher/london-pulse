@@ -1,0 +1,59 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2026-12-31,new,2028996,Perfect Chicken  Foots Cray,Takeaway/sandwich shop,Bexley,DA14 5HJ,,AwaitingInspection,,
+2026-12-31,new,2028998,TheRollingNoshBox A/T As TheNoshBox,Retailers - other,Bexley,DA8,,AwaitingInspection,,
+2026-12-31,new,2028995,Welling Turkish Grill,Restaurant/Cafe/Canteen,Bexley,DA16 3HE,,AwaitingInspection,,
+2026-12-31,new,2028997,Zorrel,Distributors/Transporters,Bexley,DA8 1FH,,Exempt,,
+2026-12-31,new,1499827,Cocomelt London,Restaurant/Cafe/Canteen,Westminster,W1F 8ZW,,0,-0.1345322,51.5143877
+2026-12-31,rating_changed,1844392,La Popa Magazin Romanesc,Retailers - other,Barking and Dagenham,RM8 3HD,4,1,0.1475117,51.5603448
+2026-12-31,rating_changed,1972336,Ijinle,Takeaway/sandwich shop,Barnet,NW9 6RR,AwaitingInspection,3,-0.250905,51.587362
+2026-12-31,rating_changed,1979218,Beyond Braidz CIC,Other catering premises,Bexley,SE28 8NJ,AwaitingInspection,5,,
+2026-12-31,rating_changed,1975640,Legacy Nutritions,Retailers - other,Bexley,DA8,AwaitingInspection,5,,
+2026-12-31,rating_changed,1981802,Little Achievers,Caring Premises,Bexley,SE2 9XB,AwaitingInspection,5,,
+2026-12-31,rating_changed,329071,St Joseph's Catholic Primary School,School/college/university,Bexley,DA1 4DZ,5,4,,
+2026-12-31,rating_changed,1203945,Fateera w Mangoosha,Takeaway/sandwich shop,Brent,NW10 2PJ,AwaitingInspection,3,-0.2331898,51.5474162
+2026-12-31,rating_changed,357820,Cudham Primary School,Restaurant/Cafe/Canteen,Bromley,TN16 3AX,5,4,0.0547953,51.3149254
+2026-12-31,rating_changed,1567470,CAMDEN BBQ,Takeaway/sandwich shop,Camden,NW1 8AG,4,0,-0.146186,51.542207
+2026-12-31,rating_changed,1962532,COFFEE 46,Restaurant/Cafe/Canteen,Camden,WC2H 9BA,AwaitingInspection,3,-0.1247432,51.5144564
+2026-12-31,rating_changed,1975770,JAMON JAMON SOHO,Restaurant/Cafe/Canteen,Camden,WC2H 8PW,AwaitingInspection,3,,
+2026-12-31,rating_changed,1813666,Masala Essence (Previously known as Depa Tandoori),Restaurant/Cafe/Canteen,Camden,WC1H 9EW,AwaitingInspection,1,-0.1254688,51.5262665
+2026-12-31,rating_changed,1784249,"Negi & Nori, Soho Poke Camden, Mitsuki, Po-Po-Poke",Restaurant/Cafe/Canteen,Camden,NW5 3EW,3,1,-0.1431032,51.5502697
+2026-12-31,rating_changed,2009303,TARIM UYGHUR RESTAURANT,Restaurant/Cafe/Canteen,Camden,WC1B 5AN,AwaitingInspection,1,-0.1233607,51.5214397
+2026-12-31,rating_changed,667838,VQ Bloomsbury,Restaurant/Cafe/Canteen,Camden,WC1B 3NQ,5,0,-0.130415,51.517298
+2026-12-31,rating_changed,629362,Coco Di Mama,Takeaway/sandwich shop,City of London Corporation,EC3M 1BN,5,2,-0.085023,51.510891
+2026-12-31,rating_changed,1151375,Franco Manca,Restaurant/Cafe/Canteen,City of London Corporation,EC4M 8AY,5,2,-0.10028,51.513414
+2026-12-31,rating_changed,1871662,Coombe Lodge,Pub/bar/nightclub,Croydon,CR0 5RB,5,2,-0.0715274,51.362532
+2026-12-31,rating_changed,1425942,Phoenix City Chinese Takeaway,Takeaway/sandwich shop,Croydon,CR0 3JJ,0,3,-0.115162000060081,51.382495880127
+2026-12-31,rating_changed,2018014,Tropical Taste Kitchen,Restaurant/Cafe/Canteen,Croydon,CR0 3JJ,AwaitingInspection,3,-0.115162000060081,51.382495880127
+2026-12-31,rating_changed,2023806,The Red Lion,Pub/bar/nightclub,Ealing,W5 5RA,AwaitingInspection,1,-0.304985,51.508044
+2026-12-31,rating_changed,1831385,Dillz Mealz (UK) Ltd,Other catering premises,Enfield,N14 4AB,4,1,-0.142997,51.642312
+2026-12-31,rating_changed,1378212,Blackheath food centre,Retailers - supermarkets/hypermarkets,Greenwich,SE3 9DJ,5,2,0.0115970000624657,51.4570426940918
+2026-12-31,rating_changed,1610810,Q Delícia Grill LTD,Takeaway/sandwich shop,Greenwich,SE18 6AN,2,4,0.0717676,51.49049
+2026-12-31,rating_changed,1972700,St Mary Magdalene Primary School,School/college/university,Greenwich,SE18 5PW,AwaitingInspection,4,0.0612139999866486,51.4912452697754
+2026-12-31,rating_changed,1943192,AJET E&E RESTAURANT,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W12 7DA,AwaitingInspection,3,-0.2346,51.511556
+2026-12-31,rating_changed,345880,Accent Catering Services Limited,School/college/university,Hammersmith and Fulham,W12 7QT,5,4,,
+2026-12-31,rating_changed,1979240,Original Flava,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W6 0JD,AwaitingInspection,2,-0.234845995903015,51.4940605163574
+2026-12-31,rating_changed,2023463,Ove Fulham,Restaurant/Cafe/Canteen,Hammersmith and Fulham,SW6 3JJ,AwaitingInspection,4,-0.209974,51.469925
+2026-12-31,rating_changed,1970344,Round White City,Restaurant/Cafe/Canteen,Hammersmith and Fulham,W12 7FR,AwaitingInspection,4,-0.2258134,51.5106986
+2026-12-31,rating_changed,346173,The Grill Master,Takeaway/sandwich shop,Hammersmith and Fulham,W12 8DG,4,3,-0.226693,51.504387
+2026-12-31,rating_changed,1381590,Thomas Academy,School/college/university,Hammersmith and Fulham,SW6 4LY,5,4,-0.204387,51.472133
+2026-12-31,rating_changed,2010019,Cloud 9 Cafe,Restaurant/Cafe/Canteen,Havering,RM5 2BB,AwaitingInspection,4,0.1568498,51.5982345
+2026-12-31,rating_changed,897353,Costa Coffee,Restaurant/Cafe/Canteen,Havering,RM12 4RX,5,4,0.197863,51.550976
+2026-12-31,rating_changed,1696495,GP Express Grocery & Seafood Ltd,Retailers - other,Hillingdon,UB4 0RY,3,1,-0.4131058,51.5198984
+2026-12-31,rating_changed,1068758,New Wing Luck 109 LTD,Takeaway/sandwich shop,Hillingdon,UB7 7LT,1,4,-0.470929,51.507231
+2026-12-31,rating_changed,1382361,Sunrise Meat & Poultry,Retailers - other,Hillingdon,UB3 3EE,5,3,-0.416103,51.508806
+2026-12-31,rating_changed,1063045,Wagon Cafe,Restaurant/Cafe/Canteen,Islington,N5 1ND,4,3,-0.1046847,51.5532252
+2026-12-31,rating_changed,2028825,Ewell Express,Retailers - other,Kingston-Upon-Thames,KT6 7EL,AwaitingInspection,4,-0.2820903,51.382013
+2026-12-31,rating_changed,1958276,Courland Grove Baptist Church,Other catering premises,Lambeth,SW8 2PX,AwaitingInspection,3,,
+2026-12-31,rating_changed,669650,Rana Foods & Halal Meat Limited,Retailers - other,Merton,SM4 5HT,3,4,-0.1931466,51.4025095
+2026-12-31,rating_changed,439710,The Potting Shed,Restaurant/Cafe/Canteen,Merton,SM4 5JD,5,4,-0.1881342,51.4022255
+2026-12-31,rating_changed,1672875,Bhakti Foods Ltd,Restaurant/Cafe/Canteen,Newham,E13 0QU,4,0,0.032908,51.537773
+2026-12-31,rating_changed,1684237,Hampton Court Palace Golf Club,Pub/bar/nightclub,Richmond-Upon-Thames,KT1 4AD,5,4,,
+2026-12-31,rating_changed,481960,Mimi E Coco,Restaurant/Cafe/Canteen,Sutton,SM3 8BU,5,4,-0.217565,51.357796
+2026-12-31,rating_changed,1714298,Darling's,Restaurant/Cafe/Canteen,Tower Hamlets,E3 2TB,5,3,-0.0212659,51.5345814
+2026-12-31,rating_changed,1987137,Monte Bianco Coffee ltd,Restaurant/Cafe/Canteen,Wandsworth,SW11 1TD,AwaitingInspection,4,-0.1758721,51.4603988
+2026-12-31,rating_changed,1627833,St Faith's CE Primary School,School/college/university,Wandsworth,SW18 1AE,4,1,,
+2026-12-31,rating_changed,2021541,The crown,Pub/bar/nightclub,Wandsworth,SW11 5RD,AwaitingInspection,4,-0.1560052,51.4657225
+2026-12-31,rating_changed,2011106,Erbil Middle Eastern,Restaurant/Cafe/Canteen,Westminster,W2 1BS,AwaitingInspection,1,-0.1740041,51.5224187
+2026-12-31,removed,1984102,Marabu,Other catering premises,Bexley,DA16,AwaitingInspection,,,
+2026-12-31,removed,1552963,SJ Chicken,Restaurant/Cafe/Canteen,Bexley,DA14 5HJ,3,,0.118624,51.4186013
+2026-12-31,removed,1957619,Sweet Recipes,Other catering premises,Bexley,DA18,1,,,
