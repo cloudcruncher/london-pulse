@@ -5,6 +5,8 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-31,new,2028997,Zorrel,Distributors/Transporters,Bexley,DA8 1FH,,Exempt,,
 2026-12-31,new,374022,Whybridge Infants School,School/college/university,Havering,RM13 7AR,,AwaitingInspection,,
 2026-12-31,new,373924,Whybridge Junior School,School/college/university,Havering,RM13 7AH,,AwaitingInspection,,
+2026-12-31,new,2029058,Date,Other catering premises,Kensington and Chelsea,W10,,AwaitingInspection,,
+2026-12-31,new,2029057,Vivelis,Mobile caterer,Kensington and Chelsea,SW7,,AwaitingInspection,,
 2026-12-31,new,2029020,4R Nepalese Bites,Takeaway/sandwich shop,Newham,E7 9QN,,AwaitingInspection,,
 2026-12-31,new,2029019,Aroma & Bites,Other catering premises,Newham,E6 2,,AwaitingInspection,,
 2026-12-31,new,2007388,Bulve,Other catering premises,Newham,E6 5,,AwaitingInspection,,
@@ -58,6 +60,7 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-31,rating_changed,1068758,New Wing Luck 109 LTD,Takeaway/sandwich shop,Hillingdon,UB7 7LT,1,4,-0.470929,51.507231
 2026-12-31,rating_changed,1382361,Sunrise Meat & Poultry,Retailers - other,Hillingdon,UB3 3EE,5,3,-0.416103,51.508806
 2026-12-31,rating_changed,1063045,Wagon Cafe,Restaurant/Cafe/Canteen,Islington,N5 1ND,4,3,-0.1046847,51.5532252
+2026-12-31,rating_changed,910724,Elystan Street,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW3 3NT,4,5,,
 2026-12-31,rating_changed,2028825,Ewell Express,Retailers - other,Kingston-Upon-Thames,KT6 7EL,AwaitingInspection,4,-0.2820903,51.382013
 2026-12-31,rating_changed,1958276,Courland Grove Baptist Church,Other catering premises,Lambeth,SW8 2PX,AwaitingInspection,3,,
 2026-12-31,rating_changed,669650,Rana Foods & Halal Meat Limited,Retailers - other,Merton,SM4 5HT,3,4,-0.1931466,51.4025095
@@ -80,6 +83,10 @@ event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rat
 2026-12-31,removed,1984102,Marabu,Other catering premises,Bexley,DA16,AwaitingInspection,,,
 2026-12-31,removed,1552963,SJ Chicken,Restaurant/Cafe/Canteen,Bexley,DA14 5HJ,3,,0.118624,51.4186013
 2026-12-31,removed,1957619,Sweet Recipes,Other catering premises,Bexley,DA18,1,,,
+2026-12-31,removed,1694437,Artisan Eatery Ltd,Restaurant/Cafe/Canteen,Kensington and Chelsea,W10 5NE,5,,-0.209785997867584,51.5173835754395
+2026-12-31,removed,1958479,Duda,Other catering premises,Kensington and Chelsea,SW5,AwaitingInspection,,,
+2026-12-31,removed,1859136,Roamies,Manufacturers/packers,Kensington and Chelsea,W8 4,AwaitingInspection,,,
+2026-12-31,removed,1958416,Tim suya base,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW10 0LR,AwaitingInspection,,-0.1778081,51.4827393
 2026-12-31,removed,2019649,Feelhome Foods,Other catering premises,Newham,E6 2,AwaitingInspection,,,
 2026-12-31,removed,2014616,Hing Wok,Takeaway/sandwich shop,Newham,E12 6HL,AwaitingInspection,,0.061826,51.549075
 2026-12-31,removed,1979769,Jollof And Grill,Restaurant/Cafe/Canteen,Newham,E13 8EQ,AwaitingInspection,,0.01699106,51.51978789
