@@ -1,0 +1,34 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2027-01-01,rating_changed,1981190,Chai World,Restaurant/Cafe/Canteen,Bromley,BR2 9BE,AwaitingInspection,2,0.0145918,51.3907237
+2027-01-01,rating_changed,1981192,Freddy’s Pie & Mash,Takeaway/sandwich shop,Bromley,BR2 9EF,AwaitingInspection,2,,
+2027-01-01,rating_changed,2022280,Earthbeencoffee,Takeaway/sandwich shop,Camden,WC2H 8LG,AwaitingInspection,3,,
+2027-01-01,rating_changed,1721348,Shoo Loong Kan,Restaurant/Cafe/Canteen,City of London Corporation,EC1N 2LL,3,1,-0.110534,51.5178975
+2027-01-01,rating_changed,1406048,ISS Facility Services Education At Derwent Water Primary Sch,School/college/university,Ealing,W3 6SA,5,2,-0.2688217,51.5099985
+2027-01-01,rating_changed,1032988,Villiers High School,School/college/university,Ealing,UB1 3BT,5,2,-0.3734192,51.5095079
+2027-01-01,rating_changed,1781113,Wonderful Chinese Takeaway,Takeaway/sandwich shop,Ealing,UB6 7DE,5,4,-0.311131,51.539795
+2027-01-01,rating_changed,1730742,Broadway Quality Meat,Retailers - other,Enfield,N21 3RX,1,4,-0.096575,51.631245
+2027-01-01,rating_changed,2026234,Masons Local,Retailers - other,Enfield,N21 2AD,AwaitingInspection,4,-0.090791,51.63616
+2027-01-01,rating_changed,687722,Woodpecker Hall Academy,School/college/university,Enfield,N9 8DR,5,4,-0.044273,51.636501
+2027-01-01,rating_changed,866206,Zippola,Restaurant/Cafe/Canteen,Enfield,EN2 0DN,5,1,-0.081793,51.664114
+2027-01-01,rating_changed,1907809,Busaba at The O2,Restaurant/Cafe/Canteen,Greenwich,SE10 0DY,1,4,0.0043872,51.5024885
+2027-01-01,rating_changed,1751241,ABLA DALSTON,Restaurant/Cafe/Canteen,Hackney,E8 2PB,5,1,-0.0755664,51.5503585
+2027-01-01,rating_changed,2013503,Taste of Marrakech,Manufacturers/packers,Hackney,E8 2LX,AwaitingInspection,3,-0.0742646,51.5477112
+2027-01-01,rating_changed,1321572,The Prince Arthur,Restaurant/Cafe/Canteen,Hackney,E96JP,2,4,,
+2027-01-01,rating_changed,2023435,The Chelsea Dessert Atelier,Other catering premises,Hammersmith and Fulham,SW10,AwaitingInspection,4,,
+2027-01-01,rating_changed,927582,Panella London,Restaurant/Cafe/Canteen,Kensington and Chelsea,W10 5NY,5,4,-0.20614,51.523597
+2027-01-01,rating_changed,1784703,Monika Restaurant / Bar Beach Grill,Restaurant/Cafe/Canteen,Lewisham,SE8 4PA,3,4,-0.0248701,51.4749836
+2027-01-01,rating_changed,1857319,Adda Ghor,Restaurant/Cafe/Canteen,Newham,E7 9HZ,4,2,0.0237369,51.5459896
+2027-01-01,rating_changed,1218847,Franzos,Restaurant/Cafe/Canteen,Newham,E7 8LH,5,4,0.0338382,51.5383507
+2027-01-01,rating_changed,2021648,Galyons Royal Docks,Hotel/bed & breakfast/guest house,Newham,E16 2QS,AwaitingInspection,0,0.073088,51.506808
+2027-01-01,rating_changed,1616389,S4K Stanley School HAF camp,Other catering premises,Richmond-Upon-Thames,TW11 8UH,5,4,-0.3450484,51.434204
+2027-01-01,rating_changed,980453,Caravan bankside,Restaurant/Cafe/Canteen,Southwark,SE1 0HS,5,4,-0.0980539992451668,51.5045852661133
+2027-01-01,rating_changed,2026452,10 FBG UK Ltd t/a Meet Up,Restaurant/Cafe/Canteen,Tower Hamlets,E1 5HR,AwaitingInspection,4,-0.063061,51.519343
+2027-01-01,rating_changed,49808,Chicken Mahal,Restaurant/Cafe/Canteen,Tower Hamlets,E1 4QH,1,3,-0.038353,51.518051
+2027-01-01,rating_changed,1213177,Myra Grill,Restaurant/Cafe/Canteen,Tower Hamlets,E3 2SG,3,4,-0.018857,51.528551
+2027-01-01,rating_changed,1983004,Dell Boyz American Diner (unit 4-10),Restaurant/Cafe/Canteen,Wandsworth,SW17 0RJ,4,1,-0.1665332,51.4283497
+2027-01-01,rating_changed,1728452,Rainbow Halal Meat Ltd,Retailers - other,Wandsworth,SW17 0DN,3,1,-0.1662202,51.4300138
+2027-01-01,rating_changed,411093,Caffe In,Restaurant/Cafe/Canteen,Westminster,W1J 7HL,5,1,-0.1464098,51.5061858
+2027-01-01,rating_changed,2000250,Drunch,Restaurant/Cafe/Canteen,Westminster,W1W 6RB,1,0,-0.1411078,51.5192582
+2027-01-01,rating_changed,2008921,Motorino,Restaurant/Cafe/Canteen,Westminster,W1T 3BF,AwaitingInspection,2,-0.138281,51.518793
+2027-01-01,rating_changed,412081,Royals Restaurant,Restaurant/Cafe/Canteen,Westminster,WC2H 9EL,3,1,-0.1238868,51.5139032
+2027-01-01,rating_changed,1942034,Sababa,Restaurant/Cafe/Canteen,Westminster,W1T 1TQ,3,4,-0.1363334,51.5189846
