@@ -1,0 +1,32 @@
+event_date,event,fhrsid,name,business_type,authority,postcode,old_rating,new_rating,lon,lat
+2027-01-02,rating_changed,2015033,La Tazzina,Restaurant/Cafe/Canteen,Barnet,EN5 5UJ,AwaitingInspection,3,-0.1980824,51.6516967
+2027-01-02,rating_changed,357403,Freelands Tavern,Pub/bar/nightclub,Bromley,BR1 3HZ,5,3,0.0244521,51.4102658
+2027-01-02,rating_changed,2009949,Nuvola,Restaurant/Cafe/Canteen,Bromley,SE19 2TF,AwaitingInspection,1,-0.078617,51.419538
+2027-01-02,rating_changed,1125763,Attendant Cafe,Takeaway/sandwich shop,Camden,EC1N 7TJ,5,2,-0.1098554,51.5207103
+2027-01-02,rating_changed,2022224,Oak & Smoke,Restaurant/Cafe/Canteen,Camden,W1T 2LP,AwaitingInspection,2,-0.1342727,51.5182684
+2027-01-02,rating_changed,1063491,Passyunk Avenue,Restaurant/Cafe/Canteen,Camden,W1T 6NE,3,0,-0.140418,51.522035
+2027-01-02,rating_changed,1065596,Blue Ocean Fishmongers,Retailers - other,Ealing,W3 6LY,2,1,-0.2687784,51.5065807
+2027-01-02,rating_changed,1032716,Kolbe House,Caring Premises,Ealing,W5 3HH,5,2,-0.291803,51.513365
+2027-01-02,rating_changed,1948917,Old Oak Cafe,Restaurant/Cafe/Canteen,Ealing,NW10 6EG,0,2,-0.250493,51.528187
+2027-01-02,rating_changed,1916792,392 Kingsland Road,Takeaway/sandwich shop,Hackney,E8 4AA,5,4,-0.0759211,51.5412639
+2027-01-02,rating_changed,1903912,Jiaonest,Restaurant/Cafe/Canteen,Hackney,E2 8AX,1,2,-0.0766646,51.5356018
+2027-01-02,rating_changed,1584416,MU,Restaurant/Cafe/Canteen,Hackney,E8 4AA,5,4,-0.0758673,51.5421982
+2027-01-02,rating_changed,470070,Mukbap,Takeaway/sandwich shop,Hackney,EC2A 2BG,5,4,-0.0819329,51.5221093
+2027-01-02,rating_changed,914174,JRK Kitchen,Restaurant/Cafe/Canteen,Hammersmith and Fulham,SW6 1QR,5,3,-0.197656,51.482164
+2027-01-02,rating_changed,1706878,Dudii Doner Kebab,Takeaway/sandwich shop,Haringey,N15 5NN,5,3,-0.072996,51.584127
+2027-01-02,rating_changed,1797989,Maxmo,Restaurant/Cafe/Canteen,Haringey,N15 4HH,5,4,-0.0801951,51.5891295
+2027-01-02,rating_changed,423250,Tesco Staff Canteen,Restaurant/Cafe/Canteen,Haringey,N15 4AJ,5,4,-0.071394,51.585468
+2027-01-02,rating_changed,2027801,Arena Food Centre,Retailers - supermarkets/hypermarkets,Havering,RM12 4SD,AwaitingInspection,4,0.199353,51.5509482
+2027-01-02,rating_changed,2006421,Theo Ventura (HCA),Other catering premises,Islington,WC1X,AwaitingInspection,4,,
+2027-01-02,rating_changed,1980237,Zeno Labs (HCA),Mobile caterer,Islington,EC1V 8DL,AwaitingInspection,4,-0.0959041,51.5279126
+2027-01-02,rating_changed,1333350,Anya Cafe,Restaurant/Cafe/Canteen,Kensington and Chelsea,SW1X 9EJ,5,2,-0.156663,51.497282
+2027-01-02,rating_changed,1227551,Field Stores,Retailers - other,Kensington and Chelsea,W10 6EP,4,3,-0.215341,51.51943
+2027-01-02,rating_changed,981555,Dari,Mobile caterer,Lambeth,"",3,4,-0.1126811,51.4627976
+2027-01-02,rating_changed,640349,Alauddin Sweet Centre,Retailers - other,Newham,E7 8JQ,3,4,0.032259,51.542955
+2027-01-02,rating_changed,1991898,New Taz,Takeaway/sandwich shop,Newham,E13 8EB,AwaitingInspection,4,0.022377,51.523054
+2027-01-02,rating_changed,654183,Bread ahead,Retailers - other,Southwark,SE1 9AL,5,4,-0.090252,51.505428
+2027-01-02,rating_changed,1924785,Sourdough sophia,Manufacturers/packers,Southwark,SE16 4RP,AwaitingInspection,4,-0.0698604,51.4964219
+2027-01-02,rating_changed,2022529,Atlas Food Centre,Retailers - other,Waltham Forest,E4 8LP,AwaitingInspection,1,-0.0176967,51.6167129
+2027-01-02,rating_changed,1829832,Sweet1ne,Restaurant/Cafe/Canteen,Waltham Forest,E4 6AN,3,2,0.010061,51.6339112
+2027-01-02,rating_changed,1659372,Harrison Catering Services Limited,Other catering premises,Wandsworth,SW12 8DR,2,3,-0.1553023,51.442564
+2027-01-02,rating_changed,560393,Pret A Manger,Restaurant/Cafe/Canteen,Westminster,W1U 3BL,5,4,-0.155257,51.5176111
